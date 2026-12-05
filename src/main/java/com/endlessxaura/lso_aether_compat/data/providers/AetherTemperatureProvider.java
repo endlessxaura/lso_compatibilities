@@ -7,8 +7,7 @@ import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvid
 
 import java.util.concurrent.CompletableFuture;
 
-import com.endlessxaura.lso_aether_compat.utils.ArmorResistances;
-
+import com.endlessxaura.lso_aether_compat.LSOAetherCompat;
 public class AetherTemperatureProvider extends TemperatureDataProvider {
 
     public AetherTemperatureProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider,
@@ -18,7 +17,7 @@ public class AetherTemperatureProvider extends TemperatureDataProvider {
 
     @Override
     public void generate(HolderLookup.Provider provider, ExistingFileHelper existingFileHelper) {
-        dimension("the_aether").temperature(13);
+        dimension("the_aether").temperature(LSOAetherCompat.Config.aetherDimensionTemperature);
 
         // Blocks
         block("freezer")
@@ -30,13 +29,18 @@ public class AetherTemperatureProvider extends TemperatureDataProvider {
         item("ambrosium_torch").temperature(1.0f);
         
         // Armor
-        ArmorResistances.generate(this, "zanite", ArmorResistances.ResistanceType.COLD, ArmorResistances.ResistanceSize.SMALL);
-        ArmorResistances.generate(this, "gravitite", ArmorResistances.ResistanceType.COLD, ArmorResistances.ResistanceSize.SMALL);
-        ArmorResistances.generate(this, "neptune", ArmorResistances.ResistanceType.COLD, ArmorResistances.ResistanceSize.LARGE);
-        ArmorResistances.generate(this, "valkyrie", ArmorResistances.ResistanceType.BOTH, ArmorResistances.ResistanceSize.MEDIUM);
-        ArmorResistances.generate(this, "phoenix", ArmorResistances.ResistanceType.HEAT, ArmorResistances.ResistanceSize.XL);
-        ArmorResistances.generate(this, "obsidian", ArmorResistances.ResistanceType.HEAT, ArmorResistances.ResistanceSize.XL);
-        item("sentry_boots").coldResistance(0.5f);
+        LSOAetherCompat.Config.zaniteArmorResistances.apply(this);
+        LSOAetherCompat.Config.gravititeArmorResistances.apply(this);
+        LSOAetherCompat.Config.neptuneArmorResistances.apply(this);
+        LSOAetherCompat.Config.valkyrieArmorResistances.apply(this);
+        LSOAetherCompat.Config.phoenixArmorResistances.apply(this);
+        LSOAetherCompat.Config.obsidianArmorResistances.apply(this);
+        LSOAetherCompat.Config.leatherGloveResistances.apply(this);
+        LSOAetherCompat.Config.ironGloveResistances.apply(this);
+        LSOAetherCompat.Config.goldenGloveResistances.apply(this);
+        LSOAetherCompat.Config.diamondGloveResistances.apply(this);
+        LSOAetherCompat.Config.netheriteGloveResistances.apply(this);
+        LSOAetherCompat.Config.sentryBootResistance.apply(this);
 
         // Biomes (ones not included don't have a modification)
         biome("skyroot_meadow").temperature(1.0f).isDry(false);

@@ -27,17 +27,34 @@ sourceSets.main.resources {
 }
 
 repositories {
+
+    // Standard
+    mavenCentral()
     maven { url = "https://maven.neoforged.net/releases" }
     maven {
         url = "https://www.cursemaven.com"
         content { includeGroup "curse.maven" }
     }
+
+    // The Aether
     maven { url = "https://packages.aether-mod.net/The-Aether" }
     maven { url = "https://maven.shedaniel.me/" }
     maven { url = "https://maven.wispforest.io" }
     maven { url = "https://maven.wispforest.io/releases" }
     maven { url = "https://maven.su5ed.dev/releases" }
+
+    // JEI
     maven { url = "https://maven.blamejared.com/"}
+
+    // Configuration
+    maven {
+        name 'Configuration'
+        url 'https://repo.repsy.io/mvn/toma/public/'
+    }
+    maven {
+        name 'Configuration (alternative/backup)'
+        url 'https://api.repsy.io/mvn/toma/public/'
+    }
 }
 
 base {
@@ -133,6 +150,8 @@ dependencies {
     implementation "net.neoforged:neoforge:${neo_version}"
     implementation "curse.maven:legendary-survival-overhaul-840254:8597620"
     implementation "com.aetherteam.aether:aether:${minecraft_version}-${aether_version}-neoforge"
+    implementation "dev.toma.configuration:configuration-${minecraft_version}:${configuration_version}-common"
+    implementation "dev.toma.configuration:configuration-${minecraft_version}:${configuration_version}-neoforge"
     implementation "io.wispforest:accessories-neoforge:${accessories_version}+${minecraft_version}" // I think this is a bug in Aether. I shouldn't be required to do this.
 }
 

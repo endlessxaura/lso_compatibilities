@@ -9,12 +9,12 @@ import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import net.neoforged.neoforge.data.event.GatherDataEvent;
 
-import com.endlessxaura.lso_aether_compat.LegendarySurvivalOverhaulxAetherCompat;
+import com.endlessxaura.lso_aether_compat.LSOAetherCompat;
 import com.endlessxaura.lso_aether_compat.data.providers.*;
 
 import java.util.concurrent.CompletableFuture;
 
-@EventBusSubscriber(modid = LegendarySurvivalOverhaulxAetherCompat.MOD_ID)
+@EventBusSubscriber(modid = LSOAetherCompat.MOD_ID)
 public final class DataGenerators
 {
     @SubscribeEvent(priority = EventPriority.LOWEST)

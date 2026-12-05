@@ -7,8 +7,6 @@ import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvid
 
 import java.util.concurrent.CompletableFuture;
 
-import com.endlessxaura.lso_aether_compat.utils.ArmorResistances;
-
 public class DeepAetherTemperatureProvider extends TemperatureDataProvider {
 
     public DeepAetherTemperatureProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider,

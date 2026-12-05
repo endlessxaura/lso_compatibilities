@@ -1,0 +1,102 @@
+package com.endlessxaura.lso_aether_compat.config;
+import com.endlessxaura.lso_aether_compat.LSOAetherCompat;
+
+import dev.toma.configuration.config.Config;
+import dev.toma.configuration.config.Configurable;
+
+@Config(id = LSOAetherCompat.MOD_ID)
+public final class LSOAetherCompatConfig {
+    @Configurable 
+    @Configurable.Comment("This is the baseline temperature of the aether")
+    public float aetherDimensionTemperature = 13f;
+
+    @Configurable
+    @Configurable.Comment("Temperature resistances for the zanite armor set")
+    public ArmorSetResistance zaniteArmorResistances = new ArmorSetResistance(
+        "zanite",
+        new ItemResistance(0.5f, 0f),
+        new ItemResistance(1f, 0f),
+        new ItemResistance(1f, 0f),
+        new ItemResistance(0.5f, 0f),
+        new ItemResistance(0.25f, 0f)
+    );
+    
+    @Configurable
+    @Configurable.Comment("Temperature resistances for the gravitite armor set")
+    public ArmorSetResistance gravititeArmorResistances = new ArmorSetResistance(
+        "gravitite",
+        new ItemResistance(0.5f, 0f),
+        new ItemResistance(1f, 0f),
+        new ItemResistance(1f, 0f),
+        new ItemResistance(0.5f, 0f),
+        new ItemResistance(0.25f, 0f)
+    );
+    
+    @Configurable
+    @Configurable.Comment("Temperature resistances for the neptune armor set")
+    public ArmorSetResistance neptuneArmorResistances = new ArmorSetResistance(
+        "neptune",
+        new ItemResistance(1f, 0f),
+        new ItemResistance(2f, 0f),
+        new ItemResistance(2f, 0f),
+        new ItemResistance(1f, 0f),
+        new ItemResistance(0.5f, 0f)
+    );
+    
+    @Configurable
+    @Configurable.Comment("Temperature resistances for the valkyrie armor set")
+    public ArmorSetResistance valkyrieArmorResistances = new ArmorSetResistance(
+        "valkyrie",
+        new ItemResistance(0.5f, 0.5f),
+        new ItemResistance(1.5f, 1.5f),
+        new ItemResistance(1f, 1f),
+        new ItemResistance(0.5f, 0.5f),
+        new ItemResistance(0.25f, 0.25f)
+    );
+    
+    @Configurable
+    @Configurable.Comment("Temperature resistances for the phoenix armor set")
+    public ArmorSetResistance phoenixArmorResistances = new ArmorSetResistance(
+        "phoenix",
+        new ItemResistance(0.5f, 1f),
+        new ItemResistance(0.5f, 2f),
+        new ItemResistance(0.5f, 2f),
+        new ItemResistance(0.5f, 1f),
+        new ItemResistance(0.25f, 0f)
+    );
+    
+    @Configurable
+    @Configurable.Comment("Temperature resistances for the obsidian armor set")
+    public ArmorSetResistance obsidianArmorResistances = new ArmorSetResistance(
+        "obsidian",
+        new ItemResistance(0.5f, 1f),
+        new ItemResistance(0.5f, 2f),
+        new ItemResistance(0.5f, 2f),
+        new ItemResistance(0.5f, 1f),
+        new ItemResistance(0.25f, 0.5f)
+    );
+
+    @Configurable
+    @Configurable.Comment("Temperature resistance for leather gloves")
+    public NamedItemResistance leatherGloveResistances = new NamedItemResistance("leather_gloves", 0.25f, 0);
+
+    @Configurable
+    @Configurable.Comment("Temperature resistance for iron gloves")
+    public NamedItemResistance ironGloveResistances = new NamedItemResistance("iron_gloves", 0f, 0.25f);
+    
+    @Configurable
+    @Configurable.Comment("Temperature resistance for golden gloves")
+    public NamedItemResistance goldenGloveResistances = new NamedItemResistance("golden_gloves", 0.25f, 0f);
+    
+    @Configurable
+    @Configurable.Comment("Temperature resistance for diamond gloves")
+    public NamedItemResistance diamondGloveResistances = new NamedItemResistance("diamond_gloves", 0f, 0.5f);
+    
+    @Configurable
+    @Configurable.Comment("Temperature resistance for netherite gloves")
+    public NamedItemResistance netheriteGloveResistances = new NamedItemResistance("netherite_gloves", 0.5f, 0.5f);
+
+    @Configurable
+    @Configurable.Comment("Temperature resistances for the sentry boots")
+    public NamedItemResistance sentryBootResistance = new NamedItemResistance("sentry_boots", 0.5f, 0); 
+}
