@@ -1,8 +1,12 @@
-package com.endlessxaura.lso_aether_compat.config;
+package com.endlessxaura.lso_aether_compat.config.categories;
 
 import dev.toma.configuration.config.Configurable;
 import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvider;
 
+/*
+    A category for the resistances an armor set defined by material, 
+    e.g. material = zanite -> zanite_helmet, zanite_chestplate, zanite_leggings, and zanite_boots. 
+*/
 public class ArmorSetResistance {
     public String material;
 

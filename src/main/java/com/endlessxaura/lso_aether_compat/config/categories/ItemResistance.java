@@ -1,8 +1,11 @@
-package com.endlessxaura.lso_aether_compat.config;
+package com.endlessxaura.lso_aether_compat.config.categories;
 
 import dev.toma.configuration.config.Configurable;
 import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvider;
 
+/*
+    A category for the resistances on any given item
+*/
 public class ItemResistance {
     @Configurable
     public float cold;

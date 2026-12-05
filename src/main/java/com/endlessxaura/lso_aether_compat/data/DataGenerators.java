@@ -25,6 +25,8 @@ public final class DataGenerators
         ExistingFileHelper existingFileHelper = event.getExistingFileHelper();
         CompletableFuture<HolderLookup.Provider> lookupProvider = event.getLookupProvider();
         
-        gen.addProvider(event.includeServer(), new AetherTemperatureProvider(packOutput, lookupProvider, existingFileHelper));
+        if (lookupProvider != null) {
+            gen.addProvider(event.includeServer(), new AetherTemperatureProvider(packOutput, lookupProvider, existingFileHelper));
+        }
     }
 }

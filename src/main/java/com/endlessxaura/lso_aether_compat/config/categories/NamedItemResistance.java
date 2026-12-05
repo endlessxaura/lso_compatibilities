@@ -1,7 +1,10 @@
-package com.endlessxaura.lso_aether_compat.config;
+package com.endlessxaura.lso_aether_compat.config.categories;
 
 import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvider;
 
+/*
+    A cateogry for the resistances on a specific, named item
+*/
 public class NamedItemResistance extends ItemResistance {
     public String itemName;
 

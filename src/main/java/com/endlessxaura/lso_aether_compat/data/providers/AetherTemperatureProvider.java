@@ -3,20 +3,29 @@ package com.endlessxaura.lso_aether_compat.data.providers;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
-import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvider;
 
 import java.util.concurrent.CompletableFuture;
 
-import com.endlessxaura.lso_aether_compat.LSOAetherCompat;
-public class AetherTemperatureProvider extends TemperatureDataProvider {
+import javax.annotation.Nonnull;
 
-    public AetherTemperatureProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider,
-            ExistingFileHelper fileHelper) {
+import com.endlessxaura.lso_aether_compat.LSOAetherCompat;
+
+/*
+    Creates temperature data for blocks and items within Aether
+*/
+public class AetherTemperatureProvider extends ConditionalTemperatureDataProvider {
+
+    public AetherTemperatureProvider(PackOutput output, @Nonnull CompletableFuture<HolderLookup.Provider> lookupProvider,ExistingFileHelper fileHelper) {
         super("aether", output, lookupProvider, fileHelper);
     }
 
     @Override
     public void generate(HolderLookup.Provider provider, ExistingFileHelper existingFileHelper) {
+        if (!LSOAetherCompat.Config.enabled) {
+            return;
+        }
+
+        // Dimensions
         dimension("the_aether").temperature(LSOAetherCompat.Config.aetherDimensionTemperature);
 
         // Blocks
@@ -25,7 +34,7 @@ public class AetherTemperatureProvider extends TemperatureDataProvider {
                 .addTemperature(temperatureBlock(0.0f).addProperty("lit", "false"));
         block("sun_altar").addTemperature(temperatureBlock(3.0f));
 
-        // Held
+        // Held items
         item("ambrosium_torch").temperature(1.0f);
         
         // Armor

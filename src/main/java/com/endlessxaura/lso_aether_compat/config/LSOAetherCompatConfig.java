@@ -1,11 +1,21 @@
 package com.endlessxaura.lso_aether_compat.config;
 import com.endlessxaura.lso_aether_compat.LSOAetherCompat;
+import com.endlessxaura.lso_aether_compat.config.categories.ArmorSetResistance;
+import com.endlessxaura.lso_aether_compat.config.categories.ItemResistance;
+import com.endlessxaura.lso_aether_compat.config.categories.NamedItemResistance;
 
 import dev.toma.configuration.config.Config;
 import dev.toma.configuration.config.Configurable;
 
+/*
+    Provides compatibility between LSO and Aether
+*/
 @Config(id = LSOAetherCompat.MOD_ID)
 public final class LSOAetherCompatConfig {
+    @Configurable
+    @Configurable.Comment("Whether this compatibility option is enabled. Set this to false if you have another compatibility mod you prefer.")
+    public boolean enabled = true;
+
     @Configurable 
     @Configurable.Comment("This is the baseline temperature of the aether")
     public float aetherDimensionTemperature = 13f;
