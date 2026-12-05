@@ -1,0 +1,13 @@
+{
+  "itemGroup.lso.aether.compat": "Example Mod Tab",
+  "block.lso.aether.compat.example_block": "Example Block",
+  "item.lso.aether.compat.example_item": "Example Item",
+
+  "lso.aether.compat.configuration.title": "Legendary Survival Overhaul x Aether Compat Configs",
+  "lso.aether.compat.configuration.section.lso.aether.compat.common.toml": "Legendary Survival Overhaul x Aether Compat Configs",
+  "lso.aether.compat.configuration.section.lso.aether.compat.common.toml.title": "Legendary Survival Overhaul x Aether Compat Configs",
+  "lso.aether.compat.configuration.items": "Item List",
+  "lso.aether.compat.configuration.logDirtBlock": "Log Dirt Block",
+  "lso.aether.compat.configuration.magicNumberIntroduction": "Magic Number Text",
+  "lso.aether.compat.configuration.magicNumber": "Magic Number"
+}
