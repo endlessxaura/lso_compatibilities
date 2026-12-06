@@ -30,11 +30,11 @@ public class AetherTemperatureProvider extends ConditionalTemperatureDataProvide
         dimension("the_aether").temperature(AetherConfig.get().aetherDimensionTemperature);
 
         // Blocks
-        AetherConfig.get().freezerBlockTemperature.apply(this);
-        AetherConfig.get().sunAltarTemperature.apply(this);
+        AetherConfig.get().litFreezerBlock.apply(this);
+        AetherConfig.get().sunAltar.apply(this);
 
         // Held items
-        item("ambrosium_torch").temperature(1.0f);
+        AetherConfig.get().ambrosiumTorch.apply(this);
         
         // Armor
         AetherConfig.get().zaniteArmorResistances.apply(this);

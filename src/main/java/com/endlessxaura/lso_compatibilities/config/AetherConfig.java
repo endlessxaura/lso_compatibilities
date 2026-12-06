@@ -6,6 +6,7 @@ import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedBlockStateTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedBlockTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemResistance;
+import com.endlessxaura.lso_compatibilities.config.categories.NamedItemTemperature;
 import com.endlessxaura.lso_compatibilities.config.utils.ConfigUtils;
 
 import dev.toma.configuration.config.Config;
@@ -155,9 +156,13 @@ public final class AetherConfig {
 
     @Configurable 
     @Configurable.Comment("Freezer block temperature when lit")
-    public NamedBlockStateTemperature freezerBlockTemperature = new NamedBlockStateTemperature("freezer", -6f, "lit", "true");
+    public NamedBlockStateTemperature litFreezerBlock = new NamedBlockStateTemperature("freezer", -6f, "lit", "true");
 
     @Configurable 
     @Configurable.Comment("Sun altar temperature at rest")
-    public NamedBlockTemperature sunAltarTemperature = new NamedBlockTemperature("sun_altar", 1f);
+    public NamedBlockTemperature sunAltar = new NamedBlockTemperature("sun_altar", 1f);
+
+    @Configurable
+    @Configurable.Comment("The temperature of the ambrosium torch when held")
+    public NamedItemTemperature ambrosiumTorch = new NamedItemTemperature("ambrosium_torch", 1f);
 }
