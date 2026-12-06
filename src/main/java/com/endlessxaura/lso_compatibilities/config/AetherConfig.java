@@ -3,6 +3,7 @@ import com.endlessxaura.lso_compatibilities.LSOCompat;
 import com.endlessxaura.lso_compatibilities.ModIds;
 import com.endlessxaura.lso_compatibilities.config.categories.ArmorSetResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
+import com.endlessxaura.lso_compatibilities.config.categories.NamedBiomeTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedBlockTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemTemperature;
@@ -34,10 +35,26 @@ public final class AetherConfig {
     @Configurable
     @Configurable.Comment("Whether this compatibility option is enabled. Set this to false if you have another compatibility mod you prefer. You can set any individual temperature below to 0 to disable it as well.")
     public boolean enabled = true;
-
+    
     @Configurable 
     @Configurable.Comment("This is the baseline temperature of the aether")
     public float aetherDimensionTemperature = 13f;
+
+    @Configurable 
+    @Configurable.Comment("Temperature for the skyroot meadow")
+    public NamedBiomeTemperature skyrootMeadowBiome = new NamedBiomeTemperature("skyroot_meadow", 1f);
+
+    @Configurable 
+    @Configurable.Comment("Temperature for the skyroot grove")
+    public NamedBiomeTemperature skyrootGroveBiome = new NamedBiomeTemperature("skyroot_grove", 0f);
+
+    @Configurable 
+    @Configurable.Comment("Temperature for the skyroot woodland")
+    public NamedBiomeTemperature skyrootWoodlandBiome = new NamedBiomeTemperature("skyroot_woodland", 0f);
+
+    @Configurable 
+    @Configurable.Comment("Temperature for the skyroot forest")
+    public NamedBiomeTemperature skyrootForestBiome = new NamedBiomeTemperature("skyroot_forest", 0f);
 
     @Configurable
     @Configurable.Comment("Temperature resistances for the zanite armor set")

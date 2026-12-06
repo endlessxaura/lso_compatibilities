@@ -26,8 +26,11 @@ public class AetherTemperatureProvider extends ConditionalTemperatureDataProvide
             return;
         }
 
-        // Dimensions
-        dimension("the_aether").temperature(AetherConfig.get().aetherDimensionTemperature);
+        // Biomes (ones not included don't have a modification)
+        AetherConfig.get().skyrootMeadowBiome.apply(this);
+        AetherConfig.get().skyrootGroveBiome.apply(this);
+        AetherConfig.get().skyrootWoodlandBiome.apply(this);
+        AetherConfig.get().skyrootForestBiome.apply(this);
 
         // Blocks
         AetherConfig.get().litFreezerBlock.apply(this);
@@ -59,8 +62,5 @@ public class AetherTemperatureProvider extends ConditionalTemperatureDataProvide
         AetherConfig.get().swetCapeResistance.apply(this);
         AetherConfig.get().invisibilityCloakResistance.apply(this);
         AetherConfig.get().valkyrieCapeResistance.apply(this);
-
-        // Biomes (ones not included don't have a modification)
-        biome("skyroot_meadow").temperature(1.0f).isDry(false);
     }
 }
