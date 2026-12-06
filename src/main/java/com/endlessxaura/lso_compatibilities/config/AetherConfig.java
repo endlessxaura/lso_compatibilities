@@ -3,7 +3,6 @@ import com.endlessxaura.lso_compatibilities.LSOCompat;
 import com.endlessxaura.lso_compatibilities.ModIds;
 import com.endlessxaura.lso_compatibilities.config.categories.ArmorSetResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
-import com.endlessxaura.lso_compatibilities.config.categories.NamedBlockStateTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedBlockTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemTemperature;
@@ -156,7 +155,7 @@ public final class AetherConfig {
 
     @Configurable 
     @Configurable.Comment("Freezer block temperature when lit")
-    public NamedBlockStateTemperature litFreezerBlock = new NamedBlockStateTemperature("freezer", -6f, "lit", "true");
+    public NamedBlockTemperature litFreezerBlock = new NamedBlockTemperature("freezer", 0f, new String[] {"lit,true,-6"});
 
     @Configurable 
     @Configurable.Comment("Sun altar temperature at rest")

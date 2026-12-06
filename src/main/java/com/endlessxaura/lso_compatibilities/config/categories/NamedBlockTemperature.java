@@ -15,6 +15,11 @@ public class NamedBlockTemperature extends BlockTemperature {
         this.blockName = blockName;
     }
 
+    public NamedBlockTemperature(String blockName, float temperature, String[] states) {
+        super(temperature, states);
+        this.blockName = blockName;
+    }
+
     public void apply(TemperatureDataProvider provider) {
         apply(provider, blockName);
     }
