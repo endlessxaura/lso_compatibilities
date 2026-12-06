@@ -4,6 +4,7 @@ import com.endlessxaura.lso_aether_compat.LSOAetherCompat;
 import com.endlessxaura.lso_aether_compat.config.categories.ArmorSetResistance;
 import com.endlessxaura.lso_aether_compat.config.categories.ItemResistance;
 import com.endlessxaura.lso_aether_compat.config.categories.NamedItemResistance;
+import com.endlessxaura.lso_aether_compat.config.utils.ConfigUtils;
 import com.endlessxaura.lso_aether_compat.ModIds;
 
 import dev.toma.configuration.config.Config;
@@ -13,7 +14,22 @@ import dev.toma.configuration.config.Configurable;
     Provides compatibility between LSO and Deep Aether
 */
 @Config(id = LSOAetherCompat.MOD_ID + "." + ModIds.DeepAether)
-public class LSODeepAetherCompatConfig {
+public class DeepAetherConfig {
+
+    // Singleton pattern
+    private static DeepAetherConfig instance;
+    
+    /** 
+     * Retrieves a singleton instance of the config, loading the configuration if needed
+     */
+    public static DeepAetherConfig get() {
+        if (instance == null) {
+            instance = ConfigUtils.loadConfig(DeepAetherConfig.class, ModIds.DeepAether);
+        }
+        return instance;
+    }
+
+    // Configurations
     @Configurable
     @Configurable.Comment("Whether this compatibility option is enabled. Set this to false if you have another compatibility mod you prefer.")
     public boolean enabled = true;

@@ -4,6 +4,7 @@ import com.endlessxaura.lso_aether_compat.ModIds;
 import com.endlessxaura.lso_aether_compat.config.categories.ArmorSetResistance;
 import com.endlessxaura.lso_aether_compat.config.categories.ItemResistance;
 import com.endlessxaura.lso_aether_compat.config.categories.NamedItemResistance;
+import com.endlessxaura.lso_aether_compat.config.utils.ConfigUtils;
 
 import dev.toma.configuration.config.Config;
 import dev.toma.configuration.config.Configurable;
@@ -12,7 +13,22 @@ import dev.toma.configuration.config.Configurable;
     Provides compatibility between LSO and Aether
 */
 @Config(id = LSOAetherCompat.MOD_ID + "." + ModIds.Aether)
-public final class LSOAetherCompatConfig {
+public final class AetherConfig {
+
+    // Singleton pattern
+    private static AetherConfig instance;
+
+    /** 
+     * Retrieves a singleton instance of the config, loading the configuration if needed
+     */
+    public static AetherConfig get() {
+        if (instance == null) {
+            instance = ConfigUtils.loadConfig(AetherConfig.class, ModIds.Aether);
+        }
+        return instance;
+    }
+
+    // Configurations
     @Configurable
     @Configurable.Comment("Whether this compatibility option is enabled. Set this to false if you have another compatibility mod you prefer.")
     public boolean enabled = true;

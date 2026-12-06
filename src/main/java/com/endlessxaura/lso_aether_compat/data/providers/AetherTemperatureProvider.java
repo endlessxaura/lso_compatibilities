@@ -8,8 +8,8 @@ import java.util.concurrent.CompletableFuture;
 
 import javax.annotation.Nonnull;
 
-import com.endlessxaura.lso_aether_compat.LSOAetherCompat;
 import com.endlessxaura.lso_aether_compat.ModIds;
+import com.endlessxaura.lso_aether_compat.config.AetherConfig;
 
 /*
     Creates temperature data for blocks and items within Aether
@@ -22,12 +22,12 @@ public class AetherTemperatureProvider extends ConditionalTemperatureDataProvide
 
     @Override
     public void generate(HolderLookup.Provider provider, ExistingFileHelper existingFileHelper) {
-        if (!LSOAetherCompat.AetherConfig.enabled) {
+        if (!AetherConfig.get().enabled) {
             return;
         }
 
         // Dimensions
-        dimension("the_aether").temperature(LSOAetherCompat.AetherConfig.aetherDimensionTemperature);
+        dimension("the_aether").temperature(AetherConfig.get().aetherDimensionTemperature);
 
         // Blocks
         block("freezer")
@@ -39,18 +39,18 @@ public class AetherTemperatureProvider extends ConditionalTemperatureDataProvide
         item("ambrosium_torch").temperature(1.0f);
         
         // Armor
-        LSOAetherCompat.AetherConfig.zaniteArmorResistances.apply(this);
-        LSOAetherCompat.AetherConfig.gravititeArmorResistances.apply(this);
-        LSOAetherCompat.AetherConfig.neptuneArmorResistances.apply(this);
-        LSOAetherCompat.AetherConfig.valkyrieArmorResistances.apply(this);
-        LSOAetherCompat.AetherConfig.phoenixArmorResistances.apply(this);
-        LSOAetherCompat.AetherConfig.obsidianArmorResistances.apply(this);
-        LSOAetherCompat.AetherConfig.leatherGloveResistances.apply(this);
-        LSOAetherCompat.AetherConfig.ironGloveResistances.apply(this);
-        LSOAetherCompat.AetherConfig.goldenGloveResistances.apply(this);
-        LSOAetherCompat.AetherConfig.diamondGloveResistances.apply(this);
-        LSOAetherCompat.AetherConfig.netheriteGloveResistances.apply(this);
-        LSOAetherCompat.AetherConfig.sentryBootResistance.apply(this);
+        AetherConfig.get().zaniteArmorResistances.apply(this);
+        AetherConfig.get().gravititeArmorResistances.apply(this);
+        AetherConfig.get().neptuneArmorResistances.apply(this);
+        AetherConfig.get().valkyrieArmorResistances.apply(this);
+        AetherConfig.get().phoenixArmorResistances.apply(this);
+        AetherConfig.get().obsidianArmorResistances.apply(this);
+        AetherConfig.get().leatherGloveResistances.apply(this);
+        AetherConfig.get().ironGloveResistances.apply(this);
+        AetherConfig.get().goldenGloveResistances.apply(this);
+        AetherConfig.get().diamondGloveResistances.apply(this);
+        AetherConfig.get().netheriteGloveResistances.apply(this);
+        AetherConfig.get().sentryBootResistance.apply(this);
 
         // Biomes (ones not included don't have a modification)
         biome("skyroot_meadow").temperature(1.0f).isDry(false);

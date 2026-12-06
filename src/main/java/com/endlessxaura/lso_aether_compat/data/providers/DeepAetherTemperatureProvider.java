@@ -8,8 +8,8 @@ import java.util.concurrent.CompletableFuture;
 
 import javax.annotation.Nonnull;
 
-import com.endlessxaura.lso_aether_compat.LSOAetherCompat;
 import com.endlessxaura.lso_aether_compat.ModIds;
+import com.endlessxaura.lso_aether_compat.config.DeepAetherConfig;
 
 public class DeepAetherTemperatureProvider extends ConditionalTemperatureDataProvider {
 
@@ -19,17 +19,17 @@ public class DeepAetherTemperatureProvider extends ConditionalTemperatureDataPro
 
     @Override
     public void generate(HolderLookup.Provider provider, ExistingFileHelper existingFileHelper) {
-        if (!LSOAetherCompat.DeepAetherConfig.enabled) {
+        if (!DeepAetherConfig.get().enabled) {
             return;
         }
 
         // Held
-        LSOAetherCompat.DeepAetherConfig.sunCoreTemp.apply(this);
-        LSOAetherCompat.DeepAetherConfig.afterburnerTemp.apply(this);
+        DeepAetherConfig.get().sunCoreTemp.apply(this);
+        DeepAetherConfig.get().afterburnerTemp.apply(this);
 
         // Armor
-        LSOAetherCompat.DeepAetherConfig.skyjadeArmorResistances.apply(this);
-        LSOAetherCompat.DeepAetherConfig.stratusArmorResistances.apply(this);
-        LSOAetherCompat.DeepAetherConfig.stormforgedArmorResistances.apply(this);
+        DeepAetherConfig.get().skyjadeArmorResistances.apply(this);
+        DeepAetherConfig.get().stratusArmorResistances.apply(this);
+        DeepAetherConfig.get().stormforgedArmorResistances.apply(this);
     }
 }
