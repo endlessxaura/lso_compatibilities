@@ -4,11 +4,5 @@
       "lit": "true"
     },
     "temperature": -6.0
-  },
-  {
-    "properties": {
-      "lit": "false"
-    },
-    "temperature": 0.0
   }
 ]

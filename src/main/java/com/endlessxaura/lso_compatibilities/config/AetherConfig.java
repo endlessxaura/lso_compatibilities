@@ -3,7 +3,9 @@ import com.endlessxaura.lso_compatibilities.LSOCompat;
 import com.endlessxaura.lso_compatibilities.ModIds;
 import com.endlessxaura.lso_compatibilities.config.categories.ArmorSetResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
+import com.endlessxaura.lso_compatibilities.config.categories.NamedBlockTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemResistance;
+import com.endlessxaura.lso_compatibilities.config.categories.NamedItemTemperature;
 import com.endlessxaura.lso_compatibilities.config.utils.ConfigUtils;
 
 import dev.toma.configuration.config.Config;
@@ -30,7 +32,7 @@ public final class AetherConfig {
 
     // Configurations
     @Configurable
-    @Configurable.Comment("Whether this compatibility option is enabled. Set this to false if you have another compatibility mod you prefer.")
+    @Configurable.Comment("Whether this compatibility option is enabled. Set this to false if you have another compatibility mod you prefer. You can set any individual temperature below to 0 to disable it as well.")
     public boolean enabled = true;
 
     @Configurable 
@@ -150,4 +152,16 @@ public final class AetherConfig {
     @Configurable
     @Configurable.Comment("Temperature resistance for the valkyrie cape")
     public NamedItemResistance valkyrieCapeResistance = new NamedItemResistance("valkyrie_cape", 0.5f, 0.5f);
+
+    @Configurable 
+    @Configurable.Comment("Freezer block temperature when lit")
+    public NamedBlockTemperature litFreezerBlock = new NamedBlockTemperature("freezer", 0f, new String[] {"lit,true,-6"});
+
+    @Configurable 
+    @Configurable.Comment("Sun altar temperature at rest")
+    public NamedBlockTemperature sunAltar = new NamedBlockTemperature("sun_altar", 1f);
+
+    @Configurable
+    @Configurable.Comment("The temperature of the ambrosium torch when held")
+    public NamedItemTemperature ambrosiumTorch = new NamedItemTemperature("ambrosium_torch", 1f);
 }
