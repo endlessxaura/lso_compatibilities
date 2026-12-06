@@ -1,4 +1,4 @@
-package com.endlessxaura.lso_aether_compat.data.providers;
+package com.endlessxaura.lso_compatibilities.data.providers;
 
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
@@ -8,8 +8,8 @@ import java.util.concurrent.CompletableFuture;
 
 import javax.annotation.Nonnull;
 
-import com.endlessxaura.lso_aether_compat.ModIds;
-import com.endlessxaura.lso_aether_compat.config.DeepAetherConfig;
+import com.endlessxaura.lso_compatibilities.ModIds;
+import com.endlessxaura.lso_compatibilities.config.DeepAetherConfig;
 
 public class DeepAetherTemperatureProvider extends ConditionalTemperatureDataProvider {
 

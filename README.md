@@ -1,25 +1,24 @@
+# LSO Compatibilities
+This mod adds a number of compatibilities between [Legendary Survival Overhaul](https://www.curseforge.com/minecraft/mc-mods/legendary-survival-overhaul) and other mods. It adds thirst, temperature, and resistances to consumables, held items, and armor. It currently supports the following mods:
+- [The Aether](https://www.curseforge.com/minecraft/mc-mods/aether)
+- [Deep Aether](https://www.curseforge.com/minecraft/mc-mods/deep-aether)
 
-Installation information
-=======
+# Project Structure
+The project structure is fairly straightforward. Configuration files load in values for temperature and resistance of some select armors, particularly armor sets. Those configurations are read by data providers to construct those data values. The providers are loaded by a data generator in this mod.
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+## Configuration
+This project is structured around [Configuration](https://www.curseforge.com/minecraft/mc-mods/configuration), which allows easy config loading with flat class structures. Each mod has a dedidicated config class within the `config` sub-package, e.g. `com.endlessxaura.lso_comptibilities.config.AetherConfig` is for the `aether` mod. These generate YAML configuration files suffixed with the mod id, e.g. `lso_compatibilities.aether.yml`.
 
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
+Within these are some configuration category types at `config.categories`. Those define standard ways to reference a bunch of items. `ArmorSetResistances`, for example, maps a single material, like `zanite`, to their armor items, like `zanite_helmet`. They each contain an `apply` function that simplifies creation of the data values, which are used by data providers.
 
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
+Each configuration file has a singleton that controls its own loading. This is to simplify the configuration retrieval. You'll see in the data providers that the configurations are used directly, e.g. `AetherConfig.get()`.
 
-Mapping Names:
-============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
+## Data Providers
+The data providers within the `data.providers` sub-package create the values used within LSO. Like configurations, these are also prefixed with the mod id, e.g. `com.endlessxxaura.lso_compatibilities.data.providers.AetherTemperatureProvider` for the `aether` mod. These read config values to set up the actual values. This is often done through a configuration categories `apply()` function.
 
-Additional Resources: 
-==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+There are two kinds of relevant data providers in LSO: `TemperatureDataProvider` and `ThirstDataProvider`. These are subclassed to `ConditionalTemperatureDataProvider` and `ConditionalThirstDataProvider`. These subclasses simply prevent running the provider unless the given mod id is present.
+
+## Data Generation
+Finally, the `DataGenerators` class runs each of the providers. It does so by responding to the `GatherDataEvent` within the NeoForge event bus for this mod. 
+
+You'll notice that the `LSOAetherCompat` class itself is rather space. This just serves as an entry into the mod. It does not work: everything is done within each file. That is, each file is responsible for its own operations.

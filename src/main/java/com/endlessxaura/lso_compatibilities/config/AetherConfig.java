@@ -1,10 +1,10 @@
-package com.endlessxaura.lso_aether_compat.config;
-import com.endlessxaura.lso_aether_compat.LSOAetherCompat;
-import com.endlessxaura.lso_aether_compat.ModIds;
-import com.endlessxaura.lso_aether_compat.config.categories.ArmorSetResistance;
-import com.endlessxaura.lso_aether_compat.config.categories.ItemResistance;
-import com.endlessxaura.lso_aether_compat.config.categories.NamedItemResistance;
-import com.endlessxaura.lso_aether_compat.config.utils.ConfigUtils;
+package com.endlessxaura.lso_compatibilities.config;
+import com.endlessxaura.lso_compatibilities.LSOAetherCompat;
+import com.endlessxaura.lso_compatibilities.ModIds;
+import com.endlessxaura.lso_compatibilities.config.categories.ArmorSetResistance;
+import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
+import com.endlessxaura.lso_compatibilities.config.categories.NamedItemResistance;
+import com.endlessxaura.lso_compatibilities.config.utils.ConfigUtils;
 
 import dev.toma.configuration.config.Config;
 import dev.toma.configuration.config.Configurable;

@@ -1,4 +1,4 @@
-package com.endlessxaura.lso_aether_compat.data;
+package com.endlessxaura.lso_compatibilities.data;
 
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.DataGenerator;
@@ -9,10 +9,10 @@ import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import net.neoforged.neoforge.data.event.GatherDataEvent;
 
-import com.endlessxaura.lso_aether_compat.LSOAetherCompat;
-import com.endlessxaura.lso_aether_compat.data.providers.*;
-
 import java.util.concurrent.CompletableFuture;
+
+import com.endlessxaura.lso_compatibilities.LSOAetherCompat;
+import com.endlessxaura.lso_compatibilities.data.providers.*;
 
 @EventBusSubscriber(modid = LSOAetherCompat.MOD_ID)
 public final class DataGenerators
