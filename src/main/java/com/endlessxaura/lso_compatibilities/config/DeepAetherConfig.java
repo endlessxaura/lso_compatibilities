@@ -1,6 +1,6 @@
 package com.endlessxaura.lso_compatibilities.config;
 
-import com.endlessxaura.lso_compatibilities.LSOAetherCompat;
+import com.endlessxaura.lso_compatibilities.LSOCompat;
 import com.endlessxaura.lso_compatibilities.ModIds;
 import com.endlessxaura.lso_compatibilities.config.categories.ArmorSetResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
@@ -13,7 +13,7 @@ import dev.toma.configuration.config.Configurable;
 /*
     Provides compatibility between LSO and Deep Aether
 */
-@Config(id = LSOAetherCompat.MOD_ID + "." + ModIds.DeepAether)
+@Config(id = LSOCompat.MOD_ID + "." + ModIds.DeepAether)
 public class DeepAetherConfig {
 
     // Singleton pattern
@@ -69,17 +69,13 @@ public class DeepAetherConfig {
 
     @Configurable
     @Configurable.Comment("Temperature fluctuations from holding the sun core")
-    public NamedItemResistance sunCoreTemp = new NamedItemResistance(
-        "sun_core",
-        0, 
-        2f
-    );
+    public NamedItemResistance sunCoreTemp = new NamedItemResistance("sun_core", 0, 2f);
 
     @Configurable
-    @Configurable.Comment("Temperature fluctuations from holding the sun core")
-    public NamedItemResistance afterburnerTemp = new NamedItemResistance(
-        "afterburner",
-        0, 
-        2f
-    );
+    @Configurable.Comment("Temperature fluctuations from holding the afterburner, which is made of the sun core")
+    public NamedItemResistance afterburnerTemp = new NamedItemResistance("afterburner", 0, 2f);
+
+    @Configurable
+    @Configurable.Comment("Temperature resistance for the cloud cape")
+    public NamedItemResistance cloudCapeResistance = new NamedItemResistance("cloud_cape", 0.5f, 0.5f);
 }

@@ -1,4 +1,4 @@
-package com.endlessxaura.lso_aether_compat.config.categories;
+package com.endlessxaura.lso_compatibilities.config.categories;
 
 import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvider;
 

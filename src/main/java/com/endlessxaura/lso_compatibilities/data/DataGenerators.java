@@ -11,10 +11,10 @@ import net.neoforged.neoforge.data.event.GatherDataEvent;
 
 import java.util.concurrent.CompletableFuture;
 
-import com.endlessxaura.lso_compatibilities.LSOAetherCompat;
+import com.endlessxaura.lso_compatibilities.LSOCompat;
 import com.endlessxaura.lso_compatibilities.data.providers.*;
 
-@EventBusSubscriber(modid = LSOAetherCompat.MOD_ID)
+@EventBusSubscriber(modid = LSOCompat.MOD_ID)
 public final class DataGenerators
 {
     @SubscribeEvent(priority = EventPriority.LOWEST)

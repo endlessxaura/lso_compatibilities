@@ -1,4 +1,4 @@
-package com.endlessxaura.lso_aether_compat.data.providers;
+package com.endlessxaura.lso_compatibilities.data.providers;
 
 import java.util.concurrent.CompletableFuture;
 

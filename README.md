@@ -21,13 +21,14 @@ There are two kinds of relevant data providers in LSO: `TemperatureDataProvider`
 ## Data Generation
 Finally, the `DataGenerators` class runs each of the providers. It does so by responding to the `GatherDataEvent` within the NeoForge event bus for this mod. 
 
-You'll notice that the `LSOAetherCompat` class itself is rather space. This just serves as an entry into the mod. It does not work: everything is done within each file. That is, each file is responsible for its own operations.
+You'll notice that the `LSOCompat` class itself is rather space. This just serves as an entry into the mod. It does not work: everything is done within each file. That is, each file is responsible for its own operations.
 
 # Credits
 This mod would not be possible without these wonderful creators:
+- [The NeoForged community](https://github.com/neoforged) for the API we all depend on
 - [Legendary Workshop](https://www.curseforge.com/members/legendary_workshop/projects), the creators of LSO
 - [Toma](https://www.curseforge.com/members/toma/projects), who created the Configuration mod so vital to this project
 
 And of course, all of the mods this has compatibility with deserve your support:
 - [The Aether Team](https://www.curseforge.com/members/theaetherteam/projects) for such a beautiful mod
-- [Team Razor](https://www.curseforge.com/members/teamrazor/projects) for the Deep Aether expansion
+- [Team Razor](https://www.curseforge.com/members/teamrazor/projects), creators of the Deep Aether

@@ -1,5 +1,5 @@
 package com.endlessxaura.lso_compatibilities.config;
-import com.endlessxaura.lso_compatibilities.LSOAetherCompat;
+import com.endlessxaura.lso_compatibilities.LSOCompat;
 import com.endlessxaura.lso_compatibilities.ModIds;
 import com.endlessxaura.lso_compatibilities.config.categories.ArmorSetResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
@@ -12,7 +12,7 @@ import dev.toma.configuration.config.Configurable;
 /*
     Provides compatibility between LSO and Aether
 */
-@Config(id = LSOAetherCompat.MOD_ID + "." + ModIds.Aether)
+@Config(id = LSOCompat.MOD_ID + "." + ModIds.Aether)
 public final class AetherConfig {
 
     // Singleton pattern
@@ -126,4 +126,28 @@ public final class AetherConfig {
     @Configurable
     @Configurable.Comment("Temperature resistances for the sentry boots")
     public NamedItemResistance sentryBootResistance = new NamedItemResistance("sentry_boots", 0.5f, 0); 
+
+    @Configurable
+    @Configurable.Comment("Temperature resistance for all basic capes")
+    public ItemResistance basicCapeResistance = new ItemResistance(0.5f, 0.5f);
+
+
+    @Configurable
+    @Configurable.Comment("Temperature resistance for the agility cape")
+    public NamedItemResistance agilityCapeResistance = new NamedItemResistance("agility_cape", 0.5f, 0.5f);
+
+
+    @Configurable
+    @Configurable.Comment("Temperature resistance for the swet cape")
+    public NamedItemResistance swetCapeResistance = new NamedItemResistance("swet_cape", 0.5f, 0.5f);
+
+
+    @Configurable
+    @Configurable.Comment("Temperature resistance for the invisibility cloak")
+    public NamedItemResistance invisibilityCloakResistance = new NamedItemResistance("invisibility_cloak", 0.5f, 0.5f);
+
+
+    @Configurable
+    @Configurable.Comment("Temperature resistance for the valkyrie cape")
+    public NamedItemResistance valkyrieCapeResistance = new NamedItemResistance("valkyrie_cape", 0.5f, 0.5f);
 }

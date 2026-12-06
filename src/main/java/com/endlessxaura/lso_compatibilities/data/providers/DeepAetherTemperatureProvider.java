@@ -31,5 +31,8 @@ public class DeepAetherTemperatureProvider extends ConditionalTemperatureDataPro
         DeepAetherConfig.get().skyjadeArmorResistances.apply(this);
         DeepAetherConfig.get().stratusArmorResistances.apply(this);
         DeepAetherConfig.get().stormforgedArmorResistances.apply(this);
+
+        // Curios
+        DeepAetherConfig.get().cloudCapeResistance.apply(this);
     }
 }

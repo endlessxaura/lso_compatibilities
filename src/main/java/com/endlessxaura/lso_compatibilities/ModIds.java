@@ -1,4 +1,4 @@
-package com.endlessxaura.lso_aether_compat;
+package com.endlessxaura.lso_compatibilities;
 
 public final class ModIds {
     public static final String Aether = "aether";

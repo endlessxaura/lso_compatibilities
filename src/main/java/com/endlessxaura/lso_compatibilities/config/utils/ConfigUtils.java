@@ -1,4 +1,4 @@
-package com.endlessxaura.lso_aether_compat.config.utils;
+package com.endlessxaura.lso_compatibilities.config.utils;
 
 import dev.toma.configuration.Configuration;
 import dev.toma.configuration.config.ConfigHolder;

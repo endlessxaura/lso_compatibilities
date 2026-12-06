@@ -52,6 +52,16 @@ public class AetherTemperatureProvider extends ConditionalTemperatureDataProvide
         AetherConfig.get().netheriteGloveResistances.apply(this);
         AetherConfig.get().sentryBootResistance.apply(this);
 
+        // Curios
+        AetherConfig.get().basicCapeResistance.apply(this, "white_cape");
+        AetherConfig.get().basicCapeResistance.apply(this, "yellow_cape");
+        AetherConfig.get().basicCapeResistance.apply(this, "red_cape");
+        AetherConfig.get().basicCapeResistance.apply(this, "blue_cape");
+        AetherConfig.get().agilityCapeResistance.apply(this);
+        AetherConfig.get().swetCapeResistance.apply(this);
+        AetherConfig.get().invisibilityCloakResistance.apply(this);
+        AetherConfig.get().valkyrieCapeResistance.apply(this);
+
         // Biomes (ones not included don't have a modification)
         biome("skyroot_meadow").temperature(1.0f).isDry(false);
     }
