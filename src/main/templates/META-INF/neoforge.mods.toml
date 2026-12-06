@@ -46,7 +46,7 @@ authors="${mod_authors}"
 
 # The description text for the mod (multi line!) (#mandatory)
 description='''
-This mod adds thirst and temperature data to items and blocks in The Aether, Deep Aether, and Aether Additions.
+This mod adds Legendary Survival Overhaul thirst and temperature data to items and blocks in many mods.
 '''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
@@ -77,17 +77,37 @@ This mod adds thirst and temperature data to items and blocks in The Aether, Dee
     # Side this dependency is applied on - BOTH, CLIENT, or SERVER
     side="BOTH"
 
-# Here's another dependency
 [[dependencies.${mod_id}]]
     modId="minecraft"
     type="required"
-    # This version range declares a minimum of the current minecraft version up to but not including the next major version
     versionRange="${minecraft_version_range}"
     ordering="NONE"
     side="BOTH"
 
-# Features are specific properties of the game environment, that you may want to declare you require. This example declares
-# that your mod requires GL version 3.2 or higher. Other features will be added. They are side aware so declaring this won't
-# stop your mod loading on the server for example.
-#[features.${mod_id}]
-#openGLVersion="[3.2,)"
+[[dependencies.${mod_id}]]
+    modId="legendarysurvivaloverhaul"
+    type="required"
+    versionRange="[${lso_version},)"
+    ordering="BEFORE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="configuration"
+    type="required"
+    versionRange="[${configuration_version},)"
+    ordering="BEFORE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="aether"
+    type="optional"
+    versionRange="[${aether_version},)"
+    ordering="BEFORE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="deep_aether"
+    type="optional"
+    versionRange="[${deep_aether_version},)"
+    ordering="BEFORE"
+    side="BOTH"

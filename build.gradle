@@ -167,6 +167,10 @@ var generateModMetadata = tasks.register("generateModMetadata", ProcessResources
             mod_license            : mod_license,
             mod_authors            : mod_authors,
             mod_version            : mod_version,
+            aether_version         : aether_version,
+            deep_aether_version    : deep_aether_version,
+            configuration_version  : configuration_version,
+            lso_version            : lso_version
     ]
     inputs.properties replaceProperties
     expand replaceProperties
