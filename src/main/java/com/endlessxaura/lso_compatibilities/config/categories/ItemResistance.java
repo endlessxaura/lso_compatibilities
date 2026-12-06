@@ -20,10 +20,16 @@ public class ItemResistance {
 
     public void apply(TemperatureDataProvider provider, String itemName) {
         if (heat == cold) {
-            provider.item(itemName).thermalResistance(cold);
+            if (heat != 0) {
+                provider.item(itemName).thermalResistance(cold);
+            }
         } else {
-            provider.item(itemName).coldResistance(cold);
-            provider.item(itemName).heatResistance(heat);
+            if (cold != 0) {
+                provider.item(itemName).coldResistance(cold);
+            }
+            if (heat != 0) {
+                provider.item(itemName).heatResistance(heat);
+            }
         }
     }
 }
