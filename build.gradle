@@ -145,14 +145,13 @@ configurations {
 dependencies {
     // TODO: see if you can replace curse.maven dependencies with developer maven repos
     localRuntime "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"
-    // localRuntime "curse.maven:deep-aether-852465:7843283"
+    localRuntime "com.aetherteam.aether:aether:${minecraft_version}-${aether_version}-neoforge"
+    localRuntime "io.wispforest:accessories-neoforge:${accessories_version}+${minecraft_version}" 
+    localRuntime "curse.maven:deep-aether-852465:7843283"
 
     implementation "net.neoforged:neoforge:${neo_version}"
     implementation "curse.maven:legendary-survival-overhaul-840254:8597620"
-    // implementation "com.aetherteam.aether:aether:${minecraft_version}-${aether_version}-neoforge"
-    implementation "dev.toma.configuration:configuration-${minecraft_version}:${configuration_version}-common"
     implementation "dev.toma.configuration:configuration-${minecraft_version}:${configuration_version}-neoforge"
-    implementation "io.wispforest:accessories-neoforge:${accessories_version}+${minecraft_version}" // I think this is a bug in Aether. I shouldn't be required to do this.
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.

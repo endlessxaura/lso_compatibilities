@@ -1,5 +1,6 @@
 package com.endlessxaura.lso_aether_compat.config;
 import com.endlessxaura.lso_aether_compat.LSOAetherCompat;
+import com.endlessxaura.lso_aether_compat.ModIds;
 import com.endlessxaura.lso_aether_compat.config.categories.ArmorSetResistance;
 import com.endlessxaura.lso_aether_compat.config.categories.ItemResistance;
 import com.endlessxaura.lso_aether_compat.config.categories.NamedItemResistance;
@@ -10,7 +11,7 @@ import dev.toma.configuration.config.Configurable;
 /*
     Provides compatibility between LSO and Aether
 */
-@Config(id = LSOAetherCompat.MOD_ID)
+@Config(id = LSOAetherCompat.MOD_ID + "." + ModIds.Aether)
 public final class LSOAetherCompatConfig {
     @Configurable
     @Configurable.Comment("Whether this compatibility option is enabled. Set this to false if you have another compatibility mod you prefer.")
@@ -69,10 +70,10 @@ public final class LSOAetherCompatConfig {
     public ArmorSetResistance phoenixArmorResistances = new ArmorSetResistance(
         "phoenix",
         new ItemResistance(0.5f, 1f),
-        new ItemResistance(0.5f, 2f),
-        new ItemResistance(0.5f, 2f),
+        new ItemResistance(1f, 2f),
+        new ItemResistance(1f, 2f),
         new ItemResistance(0.5f, 1f),
-        new ItemResistance(0.25f, 0f)
+        new ItemResistance(0.25f, 0.5f)
     );
     
     @Configurable
@@ -80,8 +81,8 @@ public final class LSOAetherCompatConfig {
     public ArmorSetResistance obsidianArmorResistances = new ArmorSetResistance(
         "obsidian",
         new ItemResistance(0.5f, 1f),
-        new ItemResistance(0.5f, 2f),
-        new ItemResistance(0.5f, 2f),
+        new ItemResistance(1f, 2f),
+        new ItemResistance(1f, 2f),
         new ItemResistance(0.5f, 1f),
         new ItemResistance(0.25f, 0.5f)
     );

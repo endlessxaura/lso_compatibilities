@@ -4,6 +4,7 @@ import java.lang.reflect.Type;
 import java.util.Map;
 
 import com.endlessxaura.lso_aether_compat.config.LSOAetherCompatConfig;
+import com.endlessxaura.lso_aether_compat.config.LSODeepAetherCompatConfig;
 
 import dev.toma.configuration.Configuration;
 import dev.toma.configuration.config.ConfigHolder;
@@ -19,10 +20,12 @@ import net.neoforged.fml.ModList;
 @Mod(LSOAetherCompat.MOD_ID)
 public class LSOAetherCompat {
     public static final String MOD_ID = "lso_aether_compat";
-    public static LSOAetherCompatConfig Config;
+    public static LSOAetherCompatConfig AetherConfig;
+    public static LSODeepAetherCompatConfig DeepAetherConfig;
 
     public LSOAetherCompat(IEventBus modEventBus, ModContainer modContainer) {
-        Config = loadConfig(LSOAetherCompatConfig.class, "aether");
+        AetherConfig = loadConfig(LSOAetherCompatConfig.class, ModIds.Aether);
+        DeepAetherConfig = loadConfig(LSODeepAetherCompatConfig.class, ModIds.DeepAether);
     }
 
     /*
