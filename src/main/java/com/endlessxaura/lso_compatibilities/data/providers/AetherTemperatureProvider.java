@@ -33,7 +33,7 @@ public class AetherTemperatureProvider extends ConditionalTemperatureDataProvide
         AetherConfig.get().skyrootForestBiome.apply(this);
 
         // Blocks
-        AetherConfig.get().litFreezerBlock.apply(this);
+        AetherConfig.get().freezerBlock.apply(this);
         AetherConfig.get().sunAltar.apply(this);
         AetherConfig.get().coldAercloudTemperature.apply(this);
         AetherConfig.get().blueAercloudTemperature.apply(this);

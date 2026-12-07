@@ -172,8 +172,8 @@ public final class AetherConfig {
     public NamedItemResistance valkyrieCapeResistance = new NamedItemResistance("valkyrie_cape", 0.5f, 0.5f);
 
     @Configurable 
-    @Configurable.Comment("Freezer block temperature when lit")
-    public NamedBlockTemperature litFreezerBlock = new NamedBlockTemperature("freezer", 0f, new String[] {"lit,true,-6"});
+    @Configurable.Comment("Freezer block temperature at rest and when lit")
+    public NamedBlockTemperature freezerBlock = new NamedBlockTemperature("freezer", 0f, new String[] {"lit,true,-6"});
 
     @Configurable 
     @Configurable.Comment("Sun altar temperature at rest")
