@@ -23,6 +23,18 @@ public class DeepAetherTemperatureProvider extends ConditionalTemperatureDataPro
             return;
         }
 
+        // Biomes
+        DeepAetherConfig.get().cloudBiome.apply(this);
+        DeepAetherConfig.get().aerglowForestBiome.apply(this);
+        DeepAetherConfig.get().goldenGroveBiome.apply(this);
+        DeepAetherConfig.get().aerglowForestBiome.apply(this);
+        DeepAetherConfig.get().blueAerglowForestBiome.apply(this);
+        DeepAetherConfig.get().mysticAerglowForestBiome.apply(this);
+        DeepAetherConfig.get().goldenHeightsBiome.apply(this);
+        DeepAetherConfig.get().goldenGroveBiome.apply(this);
+        DeepAetherConfig.get().luminscentForestBiome.apply(this);
+        DeepAetherConfig.get().yagwoodSwampBiome.apply(this);
+
         // Held
         DeepAetherConfig.get().sunCoreTemp.apply(this);
         DeepAetherConfig.get().afterburnerTemp.apply(this);

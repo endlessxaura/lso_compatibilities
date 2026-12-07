@@ -36,4 +36,23 @@ public class BlockTemperature {
             provider.block(blockName).addTemperature(stateData);
         }
     }
+
+    public void apply(TemperatureDataProvider provider, String ... blockNames) {
+        if (temperature != 0) {
+            for (int i = 0; i < blockNames.length; i++) {
+                provider.block(blockNames[i]).addTemperature(provider.temperatureBlock(temperature));
+            }
+        }
+        for (int i = 0; i < states.length; i++) {
+            for (int j = 0; i < blockNames.length; i++) {
+                String[] state = states[i].split(",");
+                float value = Float.parseFloat(state[2]);
+                if (value != 0) {
+                    ITemperatureBlockData stateData = provider.temperatureBlock(Float.parseFloat(state[2]));
+                    stateData.addProperty(state[0], state[1]);
+                    provider.block(blockNames[j]).addTemperature(stateData);
+                }
+            }
+        }
+    }
 }

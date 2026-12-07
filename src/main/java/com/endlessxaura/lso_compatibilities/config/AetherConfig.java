@@ -2,7 +2,9 @@ package com.endlessxaura.lso_compatibilities.config;
 import com.endlessxaura.lso_compatibilities.LSOCompat;
 import com.endlessxaura.lso_compatibilities.ModIds;
 import com.endlessxaura.lso_compatibilities.config.categories.ArmorSetResistance;
+import com.endlessxaura.lso_compatibilities.config.categories.BlockTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
+import com.endlessxaura.lso_compatibilities.config.categories.NamedBiomeTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedBlockTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemTemperature;
@@ -34,10 +36,26 @@ public final class AetherConfig {
     @Configurable
     @Configurable.Comment("Whether this compatibility option is enabled. Set this to false if you have another compatibility mod you prefer. You can set any individual temperature below to 0 to disable it as well.")
     public boolean enabled = true;
-
+    
     @Configurable 
     @Configurable.Comment("This is the baseline temperature of the aether")
     public float aetherDimensionTemperature = 13f;
+
+    @Configurable 
+    @Configurable.Comment("Temperature for the skyroot meadow")
+    public NamedBiomeTemperature skyrootMeadowBiome = new NamedBiomeTemperature("skyroot_meadow", 1f);
+
+    @Configurable 
+    @Configurable.Comment("Temperature for the skyroot grove")
+    public NamedBiomeTemperature skyrootGroveBiome = new NamedBiomeTemperature("skyroot_grove", 0f);
+
+    @Configurable 
+    @Configurable.Comment("Temperature for the skyroot woodland")
+    public NamedBiomeTemperature skyrootWoodlandBiome = new NamedBiomeTemperature("skyroot_woodland", 0f);
+
+    @Configurable 
+    @Configurable.Comment("Temperature for the skyroot forest")
+    public NamedBiomeTemperature skyrootForestBiome = new NamedBiomeTemperature("skyroot_forest", 0f);
 
     @Configurable
     @Configurable.Comment("Temperature resistances for the zanite armor set")
@@ -154,8 +172,8 @@ public final class AetherConfig {
     public NamedItemResistance valkyrieCapeResistance = new NamedItemResistance("valkyrie_cape", 0.5f, 0.5f);
 
     @Configurable 
-    @Configurable.Comment("Freezer block temperature when lit")
-    public NamedBlockTemperature litFreezerBlock = new NamedBlockTemperature("freezer", 0f, new String[] {"lit,true,-6"});
+    @Configurable.Comment("Freezer block temperature at rest and when lit")
+    public NamedBlockTemperature freezerBlock = new NamedBlockTemperature("freezer", 0f, new String[] {"lit,true,-6"});
 
     @Configurable 
     @Configurable.Comment("Sun altar temperature at rest")
@@ -164,4 +182,24 @@ public final class AetherConfig {
     @Configurable
     @Configurable.Comment("The temperature of the ambrosium torch when held")
     public NamedItemTemperature ambrosiumTorch = new NamedItemTemperature("ambrosium_torch", 1f);
+
+    @Configurable
+    @Configurable.Comment("Temperature of icestone, including stairs, slabs, and walls")
+    public BlockTemperature icestoneTemperature = new BlockTemperature(-1f);
+
+    @Configurable
+    @Configurable.Comment("Temperature of hellfire stone and related blocks")
+    public BlockTemperature hellfireTemperature = new BlockTemperature(1f);
+
+    @Configurable
+    @Configurable.Comment("Temperature of cold aercloud")
+    public NamedBlockTemperature coldAercloudTemperature = new NamedBlockTemperature("cold_aercloud", -1f);
+
+    @Configurable
+    @Configurable.Comment("Temperature of blue aercloud")
+    public NamedBlockTemperature blueAercloudTemperature = new NamedBlockTemperature("blue_aercloud", 0f);
+
+    @Configurable
+    @Configurable.Comment("Temperature of golden aercloud")
+    public NamedBlockTemperature goldenAercloudTemperature = new NamedBlockTemperature("golden_aercloud", 1);
 }

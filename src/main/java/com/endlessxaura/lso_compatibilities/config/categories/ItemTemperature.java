@@ -15,6 +15,8 @@ public class ItemTemperature {
     }
 
     public void apply(TemperatureDataProvider provider, String itemName) {
-        provider.item(itemName).temperature(temperature);
+        if (temperature != 0) {
+            provider.item(itemName).temperature(temperature);
+        }
     }
 }

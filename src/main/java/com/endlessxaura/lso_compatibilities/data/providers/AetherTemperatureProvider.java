@@ -26,12 +26,41 @@ public class AetherTemperatureProvider extends ConditionalTemperatureDataProvide
             return;
         }
 
-        // Dimensions
-        dimension("the_aether").temperature(AetherConfig.get().aetherDimensionTemperature);
+        // Biomes (ones not included don't have a modification)
+        AetherConfig.get().skyrootMeadowBiome.apply(this);
+        AetherConfig.get().skyrootGroveBiome.apply(this);
+        AetherConfig.get().skyrootWoodlandBiome.apply(this);
+        AetherConfig.get().skyrootForestBiome.apply(this);
 
         // Blocks
-        AetherConfig.get().litFreezerBlock.apply(this);
+        AetherConfig.get().freezerBlock.apply(this);
         AetherConfig.get().sunAltar.apply(this);
+        AetherConfig.get().coldAercloudTemperature.apply(this);
+        AetherConfig.get().blueAercloudTemperature.apply(this);
+        AetherConfig.get().goldenAercloudTemperature.apply(this);
+        AetherConfig.get().icestoneTemperature.apply(
+            this, 
+            "icestone", 
+            "icestone_stairs", 
+            "icestone_slab", 
+            "icestone_wall"
+        );
+        AetherConfig.get().hellfireTemperature.apply(
+            this,
+            "hellfire_stone",
+            "locked_hellfire_stone",
+            "trapped_hellfire_stone",
+            "boss_doorway_hellfire_stone",
+            "treasure_doorway_hellfire_stone",
+            "hellfire_stairs",
+            "hellfire_slab",
+            "hellfire_wall",
+            "light_hellfire_stone",
+            "locked_light_hellfire_stone",
+            "trapped_light_hellfire_stone",
+            "boss_doorway_light_hellfire_stone",
+            "treasure_doorway_light_hellfire_stone"
+        );
 
         // Held items
         AetherConfig.get().ambrosiumTorch.apply(this);
@@ -59,8 +88,5 @@ public class AetherTemperatureProvider extends ConditionalTemperatureDataProvide
         AetherConfig.get().swetCapeResistance.apply(this);
         AetherConfig.get().invisibilityCloakResistance.apply(this);
         AetherConfig.get().valkyrieCapeResistance.apply(this);
-
-        // Biomes (ones not included don't have a modification)
-        biome("skyroot_meadow").temperature(1.0f).isDry(false);
     }
 }
