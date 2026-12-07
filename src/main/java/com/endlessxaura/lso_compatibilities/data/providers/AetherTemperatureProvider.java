@@ -35,6 +35,32 @@ public class AetherTemperatureProvider extends ConditionalTemperatureDataProvide
         // Blocks
         AetherConfig.get().litFreezerBlock.apply(this);
         AetherConfig.get().sunAltar.apply(this);
+        AetherConfig.get().coldAercloudTemperature.apply(this);
+        AetherConfig.get().blueAercloudTemperature.apply(this);
+        AetherConfig.get().goldenAercloudTemperature.apply(this);
+        AetherConfig.get().icestoneTemperature.apply(
+            this, 
+            "icestone", 
+            "icestone_stairs", 
+            "icestone_slab", 
+            "icestone_wall"
+        );
+        AetherConfig.get().hellfireTemperature.apply(
+            this,
+            "hellfire_stone",
+            "locked_hellfire_stone",
+            "trapped_hellfire_stone",
+            "boss_doorway_hellfire_stone",
+            "treasure_doorway_hellfire_stone",
+            "hellfire_stairs",
+            "hellfire_slab",
+            "hellfire_wall",
+            "light_hellfire_stone",
+            "locked_light_hellfire_stone",
+            "trapped_light_hellfire_stone",
+            "boss_doorway_light_hellfire_stone",
+            "treasure_doorway_light_hellfire_stone"
+        );
 
         // Held items
         AetherConfig.get().ambrosiumTorch.apply(this);

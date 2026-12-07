@@ -2,6 +2,7 @@ package com.endlessxaura.lso_compatibilities.config;
 import com.endlessxaura.lso_compatibilities.LSOCompat;
 import com.endlessxaura.lso_compatibilities.ModIds;
 import com.endlessxaura.lso_compatibilities.config.categories.ArmorSetResistance;
+import com.endlessxaura.lso_compatibilities.config.categories.BlockTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedBiomeTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedBlockTemperature;
@@ -181,4 +182,24 @@ public final class AetherConfig {
     @Configurable
     @Configurable.Comment("The temperature of the ambrosium torch when held")
     public NamedItemTemperature ambrosiumTorch = new NamedItemTemperature("ambrosium_torch", 1f);
+
+    @Configurable
+    @Configurable.Comment("Temperature of icestone, including stairs, slabs, and walls")
+    public BlockTemperature icestoneTemperature = new BlockTemperature(-1f);
+
+    @Configurable
+    @Configurable.Comment("Temperature of hellfire stone and related blocks")
+    public BlockTemperature hellfireTemperature = new BlockTemperature(1f);
+
+    @Configurable
+    @Configurable.Comment("Temperature of cold aercloud")
+    public NamedBlockTemperature coldAercloudTemperature = new NamedBlockTemperature("cold_aercloud", -1f);
+
+    @Configurable
+    @Configurable.Comment("Temperature of blue aercloud")
+    public NamedBlockTemperature blueAercloudTemperature = new NamedBlockTemperature("blue_aercloud", 0f);
+
+    @Configurable
+    @Configurable.Comment("Temperature of golden aercloud")
+    public NamedBlockTemperature goldenAercloudTemperature = new NamedBlockTemperature("golden_aercloud", 1);
 }
