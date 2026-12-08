@@ -2,7 +2,6 @@ package com.endlessxaura.lso_compatibilities.config;
 
 import com.endlessxaura.lso_compatibilities.LSOCompat;
 import com.endlessxaura.lso_compatibilities.ModIds;
-import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemResistance;
 import com.endlessxaura.lso_compatibilities.config.utils.ConfigUtils;
 import com.endlessxaura.lso_compatibilities.config.utils.NamedTemperatureCategory;
