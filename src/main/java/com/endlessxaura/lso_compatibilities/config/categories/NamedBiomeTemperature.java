@@ -4,6 +4,9 @@ import com.endlessxaura.lso_compatibilities.config.utils.INamedTemperatureCatego
 
 import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvider;
 
+/*
+    A category for a specific, named biome's temperature when you're in it
+*/
 public class NamedBiomeTemperature extends BiomeTemperature implements INamedTemperatureCategory {
     public String biomeName;
 

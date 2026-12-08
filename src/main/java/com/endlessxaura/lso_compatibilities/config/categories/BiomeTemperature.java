@@ -4,6 +4,9 @@ import com.endlessxaura.lso_compatibilities.config.utils.ITemperatureCategory;
 
 import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvider;
 
+/*
+    A category for a biome's temperature when you're in it
+*/
 public class BiomeTemperature implements ITemperatureCategory {
     public float temperature;
     public boolean isDry = false;

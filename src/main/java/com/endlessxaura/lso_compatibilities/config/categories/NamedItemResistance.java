@@ -5,7 +5,7 @@ import com.endlessxaura.lso_compatibilities.config.utils.INamedTemperatureCatego
 import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvider;
 
 /*
-    A cateogry for the resistances on a specific, named item
+    A category for the resistances on a specific, named item's resistances
 */
 public class NamedItemResistance extends ItemResistance implements INamedTemperatureCategory  {
     public String itemName;

@@ -1,10 +1,11 @@
 package com.endlessxaura.lso_compatibilities.config.categories;
 
-import com.endlessxaura.lso_compatibilities.config.utils.INamedTemperatureCategory;
-
 import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvider;
 
-public class GlovedArmorSetResistance extends ArmorSetResistance implements INamedTemperatureCategory  {
+/*
+    A category for an armor set that has gloves
+*/
+public class GlovedArmorSetResistance extends ArmorSetResistance {
     public ItemResistance gloves;
 
     public GlovedArmorSetResistance(String material, ItemResistance helmet, ItemResistance chestplate, ItemResistance leggings, ItemResistance boots, ItemResistance gloves) {

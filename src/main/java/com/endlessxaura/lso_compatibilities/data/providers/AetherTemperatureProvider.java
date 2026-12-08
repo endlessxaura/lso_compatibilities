@@ -25,7 +25,8 @@ public class AetherTemperatureProvider extends TemperatureDataProvider {
     public void generate(HolderLookup.Provider provider, ExistingFileHelper existingFileHelper) {
         AetherConfig config = new AetherConfig();
 
-        // Biomes (ones not included don't have a modification)
+        // World
+        config.aetherDimensionTemperature.apply(this);
         config.skyrootMeadowBiome.apply(this);
         config.skyrootGroveBiome.apply(this);
         config.skyrootWoodlandBiome.apply(this);

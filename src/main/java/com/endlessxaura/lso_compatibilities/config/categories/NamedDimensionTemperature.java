@@ -4,6 +4,9 @@ import com.endlessxaura.lso_compatibilities.config.utils.INamedTemperatureCatego
 
 import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvider;
 
+/*
+    A category for a specific, named dimension's temperature when you're in it
+*/
 public class NamedDimensionTemperature extends DimensionTemperature implements INamedTemperatureCategory {
     public String dimensionName;
 
