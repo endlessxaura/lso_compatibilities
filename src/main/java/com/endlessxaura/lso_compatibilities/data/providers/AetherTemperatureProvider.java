@@ -3,6 +3,7 @@ package com.endlessxaura.lso_compatibilities.data.providers;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
+import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvider;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -10,12 +11,11 @@ import javax.annotation.Nonnull;
 
 import com.endlessxaura.lso_compatibilities.ModIds;
 import com.endlessxaura.lso_compatibilities.config.AetherConfig;
-import com.endlessxaura.lso_compatibilities.data.providers.utils.ConditionalTemperatureDataProvider;
 
 /*
     Creates temperature data for blocks and items within Aether
 */
-public class AetherTemperatureProvider extends ConditionalTemperatureDataProvider {
+public class AetherTemperatureProvider extends TemperatureDataProvider {
 
     public AetherTemperatureProvider(PackOutput output, @Nonnull CompletableFuture<HolderLookup.Provider> lookupProvider,ExistingFileHelper fileHelper) {
         super(ModIds.Aether, output, lookupProvider, fileHelper);

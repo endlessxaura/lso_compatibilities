@@ -6,14 +6,14 @@ import javax.annotation.Nonnull;
 
 import com.endlessxaura.lso_compatibilities.ModIds;
 import com.endlessxaura.lso_compatibilities.config.LuckysArmoryConfig;
-import com.endlessxaura.lso_compatibilities.data.providers.utils.ConditionalTemperatureDataProvider;
 
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.HolderLookup.Provider;
 import net.minecraft.data.PackOutput;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
+import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvider;
 
-public class LuckysArmorTemperatureProvider extends ConditionalTemperatureDataProvider {
+public class LuckysArmorTemperatureProvider extends TemperatureDataProvider {
     public LuckysArmorTemperatureProvider(PackOutput output, @Nonnull CompletableFuture<HolderLookup.Provider> lookupProvider, ExistingFileHelper fileHelper) {
         super(ModIds.LuckysArmory, output, lookupProvider, fileHelper);
     }
