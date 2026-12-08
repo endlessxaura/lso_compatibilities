@@ -1,7 +1,7 @@
 package com.endlessxaura.lso_compatibilities.config;
 import com.endlessxaura.lso_compatibilities.LSOCompat;
 import com.endlessxaura.lso_compatibilities.ModIds;
-import com.endlessxaura.lso_compatibilities.config.categories.ArmorSetResistance;
+import com.endlessxaura.lso_compatibilities.config.categories.GlovedArmorSetResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.BlockTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedBiomeTemperature;
@@ -59,7 +59,7 @@ public final class AetherConfig {
 
     @Configurable
     @Configurable.Comment("Temperature resistances for the zanite armor set")
-    public ArmorSetResistance zaniteArmorResistances = new ArmorSetResistance(
+    public GlovedArmorSetResistance zaniteArmorResistances = new GlovedArmorSetResistance(
         "zanite",
         new ItemResistance(0.5f, 0f),
         new ItemResistance(1f, 0f),
@@ -70,7 +70,7 @@ public final class AetherConfig {
     
     @Configurable
     @Configurable.Comment("Temperature resistances for the gravitite armor set")
-    public ArmorSetResistance gravititeArmorResistances = new ArmorSetResistance(
+    public GlovedArmorSetResistance gravititeArmorResistances = new GlovedArmorSetResistance(
         "gravitite",
         new ItemResistance(0.5f, 0f),
         new ItemResistance(1f, 0f),
@@ -81,7 +81,7 @@ public final class AetherConfig {
     
     @Configurable
     @Configurable.Comment("Temperature resistances for the neptune armor set")
-    public ArmorSetResistance neptuneArmorResistances = new ArmorSetResistance(
+    public GlovedArmorSetResistance neptuneArmorResistances = new GlovedArmorSetResistance(
         "neptune",
         new ItemResistance(1f, 0f),
         new ItemResistance(2f, 0f),
@@ -92,7 +92,7 @@ public final class AetherConfig {
     
     @Configurable
     @Configurable.Comment("Temperature resistances for the valkyrie armor set")
-    public ArmorSetResistance valkyrieArmorResistances = new ArmorSetResistance(
+    public GlovedArmorSetResistance valkyrieArmorResistances = new GlovedArmorSetResistance(
         "valkyrie",
         new ItemResistance(0.5f, 0.5f),
         new ItemResistance(1.5f, 1.5f),
@@ -103,7 +103,7 @@ public final class AetherConfig {
     
     @Configurable
     @Configurable.Comment("Temperature resistances for the phoenix armor set")
-    public ArmorSetResistance phoenixArmorResistances = new ArmorSetResistance(
+    public GlovedArmorSetResistance phoenixArmorResistances = new GlovedArmorSetResistance(
         "phoenix",
         new ItemResistance(0.5f, 1f),
         new ItemResistance(1f, 2f),
@@ -114,7 +114,7 @@ public final class AetherConfig {
     
     @Configurable
     @Configurable.Comment("Temperature resistances for the obsidian armor set")
-    public ArmorSetResistance obsidianArmorResistances = new ArmorSetResistance(
+    public GlovedArmorSetResistance obsidianArmorResistances = new GlovedArmorSetResistance(
         "obsidian",
         new ItemResistance(0.5f, 1f),
         new ItemResistance(1f, 2f),

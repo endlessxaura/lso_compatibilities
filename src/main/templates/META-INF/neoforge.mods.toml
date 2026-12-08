@@ -69,7 +69,7 @@ This mod adds Legendary Survival Overhaul thirst and temperature data to items a
     # Optional field describing why the dependency is required or why it is incompatible
     # reason="..."
     # The version range of the dependency
-    versionRange="[${neo_version},)" #mandatory
+    versionRange="${neo_version_range}" #mandatory
     # An ordering relationship for the dependency.
     # BEFORE - This mod is loaded BEFORE the dependency
     # AFTER - This mod is loaded AFTER the dependency
@@ -111,3 +111,17 @@ This mod adds Legendary Survival Overhaul thirst and temperature data to items a
     versionRange="[${deep_aether_version},)"
     ordering="BEFORE"
     side="BOTH"
+
+[[dependencies.${mod_id}]]
+   modId="luckysarmory"
+   type="optional"
+   versionRange="[${luckys_armory_version},)"
+   ordering="BEFORE"
+   side="BOTH"
+
+[[dependencies.${mod_id}]]
+   modId="luckyswardrobe"
+   type="optional"
+   versionRange="[${luckys_wardrobe_version},)"
+   ordering="BEFORE"
+   side="BOTH"

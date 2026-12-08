@@ -148,8 +148,11 @@ dependencies {
     localRuntime "com.aetherteam.aether:aether:${minecraft_version}-${aether_version}-neoforge"
     localRuntime "io.wispforest:accessories-neoforge:${accessories_version}+${minecraft_version}" 
     localRuntime "curse.maven:deep-aether-852465:7843283"
+    localRuntime "curse.maven:curios-309927:6529130"
+    localRuntime "curse.maven:luckys-armory-1007669:6588279"
+    localRuntime "curse.maven:luckys-wardrobe-968067:6664255"
 
-    implementation "net.neoforged:neoforge:${neo_version}"
+    implementation "net.neoforged:neoforge:${neo_version_range}"
     implementation "curse.maven:legendary-survival-overhaul-840254:8597620"
     implementation "dev.toma.configuration:configuration-${minecraft_version}:${configuration_version}-neoforge"
 }
@@ -160,7 +163,7 @@ var generateModMetadata = tasks.register("generateModMetadata", ProcessResources
     var replaceProperties = [
             minecraft_version      : minecraft_version,
             minecraft_version_range: minecraft_version_range,
-            neo_version            : neo_version,
+            neo_version_range      : neo_version_range,
             loader_version_range   : loader_version_range,
             mod_id                 : mod_id,
             mod_name               : mod_name,
@@ -170,7 +173,9 @@ var generateModMetadata = tasks.register("generateModMetadata", ProcessResources
             aether_version         : aether_version,
             deep_aether_version    : deep_aether_version,
             configuration_version  : configuration_version,
-            lso_version            : lso_version
+            lso_version            : lso_version,
+            luckys_armory_version  : luckys_armory_version,
+            luckys_wardrobe_version: luckys_wardrobe_version
     ]
     inputs.properties replaceProperties
     expand replaceProperties

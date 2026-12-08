@@ -2,7 +2,7 @@ package com.endlessxaura.lso_compatibilities.config;
 
 import com.endlessxaura.lso_compatibilities.LSOCompat;
 import com.endlessxaura.lso_compatibilities.ModIds;
-import com.endlessxaura.lso_compatibilities.config.categories.ArmorSetResistance;
+import com.endlessxaura.lso_compatibilities.config.categories.GlovedArmorSetResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedBiomeTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemResistance;
@@ -73,7 +73,7 @@ public class DeepAetherConfig {
 
     @Configurable
     @Configurable.Comment("Temperature resistances for the skyjade armor set")
-    public ArmorSetResistance skyjadeArmorResistances = new ArmorSetResistance(
+    public GlovedArmorSetResistance skyjadeArmorResistances = new GlovedArmorSetResistance(
         "skyjade",
         new ItemResistance(0.5f, 0f),
         new ItemResistance(1f, 0f),
@@ -84,7 +84,7 @@ public class DeepAetherConfig {
     
     @Configurable
     @Configurable.Comment("Temperature resistances for the stratus armor set")
-    public ArmorSetResistance stratusArmorResistances = new ArmorSetResistance(
+    public GlovedArmorSetResistance stratusArmorResistances = new GlovedArmorSetResistance(
         "stratus",
         new ItemResistance(1f, 0.5f),
         new ItemResistance(2f, 1f),
@@ -95,7 +95,7 @@ public class DeepAetherConfig {
     
     @Configurable
     @Configurable.Comment("Temperature resistances for the stormforged armor set")
-    public ArmorSetResistance stormforgedArmorResistances = new ArmorSetResistance(
+    public GlovedArmorSetResistance stormforgedArmorResistances = new GlovedArmorSetResistance(
         "stormforged",
         new ItemResistance(0.5f, 0.5f),
         new ItemResistance(1.5f, 1.5f),
