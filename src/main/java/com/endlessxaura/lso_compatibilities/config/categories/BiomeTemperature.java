@@ -1,13 +1,9 @@
 package com.endlessxaura.lso_compatibilities.config.categories;
 
-import dev.toma.configuration.config.Configurable;
 import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvider;
 
 public class BiomeTemperature {
-    @Configurable
     public float temperature;
-
-    @Configurable 
     public boolean isDry = false;
 
     public BiomeTemperature(float temperature) {

@@ -154,7 +154,6 @@ dependencies {
 
     implementation "net.neoforged:neoforge:${neo_version_range}"
     implementation "curse.maven:legendary-survival-overhaul-840254:8597620"
-    implementation "dev.toma.configuration:configuration-${minecraft_version}:${configuration_version}-neoforge"
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.

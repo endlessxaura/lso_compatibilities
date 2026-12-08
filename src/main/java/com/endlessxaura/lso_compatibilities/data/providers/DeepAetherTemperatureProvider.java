@@ -20,32 +20,30 @@ public class DeepAetherTemperatureProvider extends ConditionalTemperatureDataPro
 
     @Override
     public void generate(HolderLookup.Provider provider, ExistingFileHelper existingFileHelper) {
-        if (!DeepAetherConfig.get().enabled) {
-            return;
-        }
+        DeepAetherConfig config = new DeepAetherConfig();
 
         // Biomes
-        DeepAetherConfig.get().cloudBiome.apply(this);
-        DeepAetherConfig.get().aerglowForestBiome.apply(this);
-        DeepAetherConfig.get().goldenGroveBiome.apply(this);
-        DeepAetherConfig.get().aerglowForestBiome.apply(this);
-        DeepAetherConfig.get().blueAerglowForestBiome.apply(this);
-        DeepAetherConfig.get().mysticAerglowForestBiome.apply(this);
-        DeepAetherConfig.get().goldenHeightsBiome.apply(this);
-        DeepAetherConfig.get().goldenGroveBiome.apply(this);
-        DeepAetherConfig.get().luminscentForestBiome.apply(this);
-        DeepAetherConfig.get().yagwoodSwampBiome.apply(this);
+        config.cloudBiome.apply(this);
+        config.aerglowForestBiome.apply(this);
+        config.goldenGroveBiome.apply(this);
+        config.aerglowForestBiome.apply(this);
+        config.blueAerglowForestBiome.apply(this);
+        config.mysticAerglowForestBiome.apply(this);
+        config.goldenHeightsBiome.apply(this);
+        config.goldenGroveBiome.apply(this);
+        config.luminscentForestBiome.apply(this);
+        config.yagwoodSwampBiome.apply(this);
 
         // Held
-        DeepAetherConfig.get().sunCoreTemp.apply(this);
-        DeepAetherConfig.get().afterburnerTemp.apply(this);
+        config.sunCoreTemp.apply(this);
+        config.afterburnerTemp.apply(this);
 
         // Armor
-        DeepAetherConfig.get().skyjadeArmorResistances.apply(this);
-        DeepAetherConfig.get().stratusArmorResistances.apply(this);
-        DeepAetherConfig.get().stormforgedArmorResistances.apply(this);
+        config.skyjadeArmorResistances.apply(this);
+        config.stratusArmorResistances.apply(this);
+        config.stormforgedArmorResistances.apply(this);
 
         // Curios
-        DeepAetherConfig.get().cloudCapeResistance.apply(this);
+        config.cloudCapeResistance.apply(this);
     }
 }

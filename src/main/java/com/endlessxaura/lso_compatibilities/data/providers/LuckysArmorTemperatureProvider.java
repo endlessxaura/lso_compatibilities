@@ -20,18 +20,16 @@ public class LuckysArmorTemperatureProvider extends ConditionalTemperatureDataPr
 
     @Override 
     public void generate(Provider arg0, ExistingFileHelper arg1) {
-        if (!LuckysArmoryConfig.get().enabled) {
-            return;
-        }
+        LuckysArmoryConfig config = new LuckysArmoryConfig();
 
         // Armor
-        LuckysArmoryConfig.get().heavyIronArmorResistances.apply(this);
-        LuckysArmoryConfig.get().heavyGoldenArmorResistances.apply(this);
-        LuckysArmoryConfig.get().heavyDiamondArmorResistances.apply(this);
-        LuckysArmoryConfig.get().heavyNetheriteArmorResistances.apply(this);
-        LuckysArmoryConfig.get().lightIronArmorResistances.apply(this);
-        LuckysArmoryConfig.get().lightGoldenArmorResistances.apply(this);
-        LuckysArmoryConfig.get().lightDiamondArmorResistances.apply(this);
-        LuckysArmoryConfig.get().lightNetheriteArmorResistances.apply(this);
+        config.heavyIronArmorResistances.apply(this);
+        config.heavyGoldenArmorResistances.apply(this);
+        config.heavyDiamondArmorResistances.apply(this);
+        config.heavyNetheriteArmorResistances.apply(this);
+        config.lightIronArmorResistances.apply(this);
+        config.lightGoldenArmorResistances.apply(this);
+        config.lightDiamondArmorResistances.apply(this);
+        config.lightNetheriteArmorResistances.apply(this);
     }
 }

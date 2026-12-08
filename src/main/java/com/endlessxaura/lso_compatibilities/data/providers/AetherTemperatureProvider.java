@@ -23,30 +23,28 @@ public class AetherTemperatureProvider extends ConditionalTemperatureDataProvide
 
     @Override
     public void generate(HolderLookup.Provider provider, ExistingFileHelper existingFileHelper) {
-        if (!AetherConfig.get().enabled) {
-            return;
-        }
+        AetherConfig config = new AetherConfig();
 
         // Biomes (ones not included don't have a modification)
-        AetherConfig.get().skyrootMeadowBiome.apply(this);
-        AetherConfig.get().skyrootGroveBiome.apply(this);
-        AetherConfig.get().skyrootWoodlandBiome.apply(this);
-        AetherConfig.get().skyrootForestBiome.apply(this);
+        config.skyrootMeadowBiome.apply(this);
+        config.skyrootGroveBiome.apply(this);
+        config.skyrootWoodlandBiome.apply(this);
+        config.skyrootForestBiome.apply(this);
 
         // Blocks
-        AetherConfig.get().freezerBlock.apply(this);
-        AetherConfig.get().sunAltar.apply(this);
-        AetherConfig.get().coldAercloudTemperature.apply(this);
-        AetherConfig.get().blueAercloudTemperature.apply(this);
-        AetherConfig.get().goldenAercloudTemperature.apply(this);
-        AetherConfig.get().icestoneTemperature.apply(
+        config.freezerBlock.apply(this);
+        config.sunAltar.apply(this);
+        config.coldAercloudTemperature.apply(this);
+        config.blueAercloudTemperature.apply(this);
+        config.goldenAercloudTemperature.apply(this);
+        config.icestoneTemperature.apply(
             this, 
             "icestone", 
             "icestone_stairs", 
             "icestone_slab", 
             "icestone_wall"
         );
-        AetherConfig.get().hellfireTemperature.apply(
+        config.hellfireTemperature.apply(
             this,
             "hellfire_stone",
             "locked_hellfire_stone",
@@ -64,30 +62,30 @@ public class AetherTemperatureProvider extends ConditionalTemperatureDataProvide
         );
 
         // Held items
-        AetherConfig.get().ambrosiumTorch.apply(this);
+        config.ambrosiumTorch.apply(this);
         
         // Armor
-        AetherConfig.get().zaniteArmorResistances.apply(this);
-        AetherConfig.get().gravititeArmorResistances.apply(this);
-        AetherConfig.get().neptuneArmorResistances.apply(this);
-        AetherConfig.get().valkyrieArmorResistances.apply(this);
-        AetherConfig.get().phoenixArmorResistances.apply(this);
-        AetherConfig.get().obsidianArmorResistances.apply(this);
-        AetherConfig.get().leatherGloveResistances.apply(this);
-        AetherConfig.get().ironGloveResistances.apply(this);
-        AetherConfig.get().goldenGloveResistances.apply(this);
-        AetherConfig.get().diamondGloveResistances.apply(this);
-        AetherConfig.get().netheriteGloveResistances.apply(this);
-        AetherConfig.get().sentryBootResistance.apply(this);
+        config.zaniteArmorResistances.apply(this);
+        config.gravititeArmorResistances.apply(this);
+        config.neptuneArmorResistances.apply(this);
+        config.valkyrieArmorResistances.apply(this);
+        config.phoenixArmorResistances.apply(this);
+        config.obsidianArmorResistances.apply(this);
+        config.leatherGloveResistances.apply(this);
+        config.ironGloveResistances.apply(this);
+        config.goldenGloveResistances.apply(this);
+        config.diamondGloveResistances.apply(this);
+        config.netheriteGloveResistances.apply(this);
+        config.sentryBootResistance.apply(this);
 
         // Curios
-        AetherConfig.get().basicCapeResistance.apply(this, "white_cape");
-        AetherConfig.get().basicCapeResistance.apply(this, "yellow_cape");
-        AetherConfig.get().basicCapeResistance.apply(this, "red_cape");
-        AetherConfig.get().basicCapeResistance.apply(this, "blue_cape");
-        AetherConfig.get().agilityCapeResistance.apply(this);
-        AetherConfig.get().swetCapeResistance.apply(this);
-        AetherConfig.get().invisibilityCloakResistance.apply(this);
-        AetherConfig.get().valkyrieCapeResistance.apply(this);
+        config.basicCapeResistance.apply(this, "white_cape");
+        config.basicCapeResistance.apply(this, "yellow_cape");
+        config.basicCapeResistance.apply(this, "red_cape");
+        config.basicCapeResistance.apply(this, "blue_cape");
+        config.agilityCapeResistance.apply(this);
+        config.swetCapeResistance.apply(this);
+        config.invisibilityCloakResistance.apply(this);
+        config.valkyrieCapeResistance.apply(this);
     }
 }

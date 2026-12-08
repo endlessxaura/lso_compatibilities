@@ -1,17 +1,15 @@
 # LSO Compatibilities
-This mod adds a number of compatibilities between [Legendary Survival Overhaul](https://www.curseforge.com/minecraft/mc-mods/legendary-survival-overhaul) and other mods. It adds thirst, temperature, and resistances to consumables, held items, and armor. It currently supports the following mods:
+This datapack adds a number of compatibilities between [Legendary Survival Overhaul](https://www.curseforge.com/minecraft/mc-mods/legendary-survival-overhaul) and other mods. It adds thirst, temperature, and resistances to consumables, held items, and armor. It currently supports the following mods:
 - [The Aether](https://www.curseforge.com/minecraft/mc-mods/aether)
 - [Deep Aether](https://www.curseforge.com/minecraft/mc-mods/deep-aether)
 
 # Project Structure
-The project structure is fairly straightforward. Configuration files load in values for temperature and resistance of some select armors, particularly armor sets. Those configurations are read by data providers to construct those data values. The providers are loaded by a data generator in this mod.
+The project structure is fairly straightforward. Configuration classes load in default values for temperature and resistance of some select armors, particularly armor sets. Those configurations are read by data providers to construct those data values. The providers are loaded by a data generator in this mod.
 
 ## Configuration
-This project is structured around [Configuration](https://www.curseforge.com/minecraft/mc-mods/configuration), which allows easy config loading with flat class structures. Each mod has a dedidicated config class within the `config` sub-package, e.g. `com.endlessxaura.lso_comptibilities.config.AetherConfig` is for the `aether` mod. These generate YAML configuration files suffixed with the mod id, e.g. `lso_compatibilities.aether.yml`.
+This mod has a `config` sub-package containing the default values for each mod. They are prefixed with the mod they apply to. For example, the `AetherConfig` is for the `aether` mod. Within the `AetherConfig` mod is an `aetherDimensionTemperature` that controls the base temperature of the `aether` dimension. Historically, these generated config file for a mod, but now they simply set the default values for the datapack itself.
 
 Within these are some configuration category types at `config.categories`. Those define standard ways to reference a bunch of items. `ArmorSetResistances`, for example, maps a single material, like `zanite`, to their armor items, like `zanite_helmet`. They each contain an `apply` function that simplifies creation of the data values, which are used by data providers.
-
-Each configuration file has a singleton that controls its own loading. This is to simplify the configuration retrieval. You'll see in the data providers that the configurations are used directly, e.g. `AetherConfig.get()`.
 
 ## Data Providers
 The data providers within the `data.providers` sub-package create the values used within LSO. Like configurations, these are also prefixed with the mod id, e.g. `com.endlessxxaura.lso_compatibilities.data.providers.AetherTemperatureProvider` for the `aether` mod. These read config values to set up the actual values. This is often done through a configuration categories `apply()` function.
@@ -27,7 +25,6 @@ You'll notice that the `LSOCompat` class itself is rather space. This just serve
 This mod would not be possible without these wonderful creators:
 - [The NeoForged community](https://github.com/neoforged) for the API we all depend on
 - [Legendary Workshop](https://www.curseforge.com/members/legendary_workshop/projects), the creators of LSO
-- [Toma](https://www.curseforge.com/members/toma/projects), who created the Configuration mod so vital to this project
 
 And of course, all of the mods this has compatibility with deserve your support:
 - [The Aether Team](https://www.curseforge.com/members/theaetherteam/projects) for such a beautiful mod

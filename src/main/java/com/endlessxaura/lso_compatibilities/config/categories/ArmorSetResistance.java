@@ -1,6 +1,5 @@
 package com.endlessxaura.lso_compatibilities.config.categories;
 
-import dev.toma.configuration.config.Configurable;
 import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvider;
 
 /*
@@ -9,17 +8,9 @@ import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvid
 */
 public class ArmorSetResistance {
     public String material;
-
-    @Configurable
     public ItemResistance helmet;
-
-    @Configurable
     public ItemResistance chestplate;
-
-    @Configurable
     public ItemResistance leggings;
-
-    @Configurable
     public ItemResistance boots;
 
     public ArmorSetResistance(String material, ItemResistance helmet, ItemResistance chestplate, ItemResistance leggings, ItemResistance boots) {

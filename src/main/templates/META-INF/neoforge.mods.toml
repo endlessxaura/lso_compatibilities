@@ -92,13 +92,6 @@ This mod adds Legendary Survival Overhaul thirst and temperature data to items a
     side="BOTH"
 
 [[dependencies.${mod_id}]]
-    modId="configuration"
-    type="required"
-    versionRange="[${configuration_version},)"
-    ordering="BEFORE"
-    side="BOTH"
-
-[[dependencies.${mod_id}]]
     modId="aether"
     type="optional"
     versionRange="[${aether_version},)"

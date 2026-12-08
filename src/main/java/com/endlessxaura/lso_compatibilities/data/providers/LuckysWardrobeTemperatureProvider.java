@@ -21,38 +21,36 @@ public class LuckysWardrobeTemperatureProvider extends ConditionalTemperatureDat
 
     @Override 
     public void generate(Provider arg0, ExistingFileHelper arg1) {
-        if (!LuckysWardrobeConfig.get().enabled) {
-            return;
-        }
+        LuckysWardrobeConfig config = new LuckysWardrobeConfig();
 
         // Curios
-        LuckysWardrobeConfig.get().scarfResistance.apply(this);
-        LuckysWardrobeConfig.get().leatherApronResistance.apply(this);
-        LuckysWardrobeConfig.get().hardenedLeatherApronResistance.apply(this);
-        LuckysWardrobeConfig.get().butchersApronResistance.apply(this);
-        LuckysWardrobeConfig.get().clericsApronResistance.apply(this);
-        LuckysWardrobeConfig.get().chitonResistance.apply(this);
-        LuckysWardrobeConfig.get().woolVestResistance.apply(this);
+        config.scarfResistance.apply(this);
+        config.leatherApronResistance.apply(this);
+        config.hardenedLeatherApronResistance.apply(this);
+        config.butchersApronResistance.apply(this);
+        config.clericsApronResistance.apply(this);
+        config.chitonResistance.apply(this);
+        config.woolVestResistance.apply(this);
 
         // Clothing + Armor
-        LuckysWardrobeConfig.get().hatResistance.apply(this);
-        LuckysWardrobeConfig.get().topHatResistance.apply(this);
-        LuckysWardrobeConfig.get().explorerHatResistance.apply(this);
-        LuckysWardrobeConfig.get().farmersHatResistance.apply(this);
-        LuckysWardrobeConfig.get().blacksmithsMaskResistance.apply(this);
-        LuckysWardrobeConfig.get().chefHatResistance.apply(this);
-        LuckysWardrobeConfig.get().witchHatResistance.apply(this);
-        LuckysWardrobeConfig.get().foxHatResistance.apply(this);
-        LuckysWardrobeConfig.get().snowFoxHatResistance.apply(this);
-        LuckysWardrobeConfig.get().wolfHatResistance.apply(this);
-        LuckysWardrobeConfig.get().pandaHatResistance.apply(this);
-        LuckysWardrobeConfig.get().beeHatResistance.apply(this);
-        LuckysWardrobeConfig.get().taigaSetResistances.apply(this);
-        LuckysWardrobeConfig.get().snowySetResistances.apply(this);
-        LuckysWardrobeConfig.get().savannaSetResistances.apply(this);
-        LuckysWardrobeConfig.get().swampySetResistances.apply(this);
-        LuckysWardrobeConfig.get().jungleSetResistances.apply(this);
-        LuckysWardrobeConfig.get().desertSetResistances.apply(this);
-        LuckysWardrobeConfig.get().entertainersSetResistances.apply(this);
+        config.hatResistance.apply(this);
+        config.topHatResistance.apply(this);
+        config.explorerHatResistance.apply(this);
+        config.farmersHatResistance.apply(this);
+        config.blacksmithsMaskResistance.apply(this);
+        config.chefHatResistance.apply(this);
+        config.witchHatResistance.apply(this);
+        config.foxHatResistance.apply(this);
+        config.snowFoxHatResistance.apply(this);
+        config.wolfHatResistance.apply(this);
+        config.pandaHatResistance.apply(this);
+        config.beeHatResistance.apply(this);
+        config.taigaSetResistances.apply(this);
+        config.snowySetResistances.apply(this);
+        config.savannaSetResistances.apply(this);
+        config.swampySetResistances.apply(this);
+        config.jungleSetResistances.apply(this);
+        config.desertSetResistances.apply(this);
+        config.entertainersSetResistances.apply(this);
     }
 }
