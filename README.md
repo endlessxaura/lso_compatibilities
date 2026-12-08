@@ -2,6 +2,9 @@
 This datapack adds a number of compatibilities between [Legendary Survival Overhaul](https://www.curseforge.com/minecraft/mc-mods/legendary-survival-overhaul) and other mods. It adds thirst, temperature, and resistances to consumables, held items, and armor. It currently supports the following mods:
 - [The Aether](https://www.curseforge.com/minecraft/mc-mods/aether)
 - [Deep Aether](https://www.curseforge.com/minecraft/mc-mods/deep-aether)
+- [Lucky's Armory](https://www.curseforge.com/minecraft/mc-mods/luckys-armory)
+- [Lucky's Wardrobe](https://www.curseforge.com/minecraft/mc-mods/luckys-wardrobe)
+
 
 # Project Structure
 The project structure is fairly straightforward. Configuration classes load in default values for temperature and resistance of some select armors, particularly armor sets. Those configurations are read by data providers to construct those data values. The providers are loaded by a data generator in this mod.
@@ -23,10 +26,10 @@ You'll notice that the `LSOCompat` class itself is rather space. This just serve
 
 # Credits
 This mod would not be possible without these wonderful creators:
-- [The NeoForged community](https://github.com/neoforged) for the API we all depend on
+- [The NeoForged community](https://github.com/neoforged), for the API we all depend on
 - [Legendary Workshop](https://www.curseforge.com/members/legendary_workshop/projects), the creators of LSO
 
 And of course, all of the mods this has compatibility with deserve your support:
-- [The Aether Team](https://www.curseforge.com/members/theaetherteam/projects) for such a beautiful mod
+- [The Aether Team](https://www.curseforge.com/members/theaetherteam/projects), for such a beautiful mod
 - [Team Razor](https://www.curseforge.com/members/teamrazor/projects), creators of the Deep Aether
-- [LuckyOwl](https://www.curseforge.com/members/luckyowl/projects) who makes some lovely Vanilla+ mods
+- [LuckyOwl](https://www.curseforge.com/members/luckyowl/projects), who makes some lovely Vanilla+ mods
