@@ -1,12 +1,14 @@
 package com.endlessxaura.lso_compatibilities.config.categories;
 
+import com.endlessxaura.lso_compatibilities.config.utils.INamedTemperatureCategory;
+
 import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvider;
 
 /*
     A category for the resistances an armor set defined by material, 
     e.g. material = zanite -> zanite_helmet, zanite_chestplate, zanite_leggings, and zanite_boots. 
 */
-public class ArmorSetResistance {
+public class ArmorSetResistance implements INamedTemperatureCategory {
     public String material;
     public ItemResistance helmet;
     public ItemResistance chestplate;

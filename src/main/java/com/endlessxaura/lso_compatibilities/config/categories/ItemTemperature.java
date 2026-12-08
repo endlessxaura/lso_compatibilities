@@ -1,11 +1,13 @@
 package com.endlessxaura.lso_compatibilities.config.categories;
 
+import com.endlessxaura.lso_compatibilities.config.utils.ITemperatureCategory;
+
 import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvider;
 
 /*
     A category for an item's temperature when held
 */
-public class ItemTemperature {
+public class ItemTemperature implements ITemperatureCategory {
     public float temperature;
 
     public ItemTemperature(float temperature) {

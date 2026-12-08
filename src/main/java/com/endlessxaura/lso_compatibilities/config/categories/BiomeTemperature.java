@@ -1,8 +1,10 @@
 package com.endlessxaura.lso_compatibilities.config.categories;
 
+import com.endlessxaura.lso_compatibilities.config.utils.ITemperatureCategory;
+
 import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvider;
 
-public class BiomeTemperature {
+public class BiomeTemperature implements ITemperatureCategory {
     public float temperature;
     public boolean isDry = false;
 

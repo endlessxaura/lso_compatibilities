@@ -1,11 +1,13 @@
 package com.endlessxaura.lso_compatibilities.config.categories;
 
+import com.endlessxaura.lso_compatibilities.config.utils.ITemperatureCategory;
+
 import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvider;
 
 /*
     A category for the resistances on any given item
 */
-public class ItemResistance {
+public class ItemResistance implements ITemperatureCategory {
     public float cold;
     public float heat;
 
