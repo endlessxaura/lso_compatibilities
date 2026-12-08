@@ -29,9 +29,26 @@ jobs:
       - name: Build with Gradle
         run: ./gradlew build
 
-      - name: Publish artifact
+      - name: Generate Data
+        run: ./gradlew runData
+
+      - name: Create Datapack
+        run: |
+          mkdir datapack
+          cp -R src/generated/resources/data datapack
+          cp pack.png datapack
+          cp pack.mcmeta datapack
+
+      - name: Publish Jar
         uses: actions/upload-artifact@v7
         with:
           name: lso_compatibilities_jar
           path: build/libs/*
+          if-no-files-found: error
+
+      - name: Publich Datpack
+        uses: actions/upload-artifact@v7
+        with:
+          name: lso_compatibilities_datapack
+          path: datapack
           if-no-files-found: error
