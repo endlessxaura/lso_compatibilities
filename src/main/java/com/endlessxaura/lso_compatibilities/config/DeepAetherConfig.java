@@ -32,6 +32,10 @@ public class DeepAetherConfig {
 
     // Configurations
     @Configurable
+    @Configurable.Comment("Whether this compatibility option is enabled. Set this to false if you have another compatibility mod you prefer.")
+    public boolean enabled = true;
+    
+    @Configurable
     @Configurable.Comment("Temperature for the cloud biome")
     public NamedBiomeTemperature cloudBiome = new NamedBiomeTemperature("cloud", -1f);
 
@@ -66,10 +70,6 @@ public class DeepAetherConfig {
     @Configurable 
     @Configurable.Comment("Temperature for the yagwoodSwamp")
     public NamedBiomeTemperature yagwoodSwampBiome = new NamedBiomeTemperature("yagroot_swamp", -1f);
-    
-    @Configurable
-    @Configurable.Comment("Whether this compatibility option is enabled. Set this to false if you have another compatibility mod you prefer.")
-    public boolean enabled = true;
 
     @Configurable
     @Configurable.Comment("Temperature resistances for the skyjade armor set")

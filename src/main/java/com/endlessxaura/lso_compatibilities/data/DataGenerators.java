@@ -29,6 +29,7 @@ public final class DataGenerators
             gen.addProvider(event.includeServer(), new AetherTemperatureProvider(packOutput, lookupProvider, existingFileHelper));
             gen.addProvider(event.includeServer(), new DeepAetherTemperatureProvider(packOutput, lookupProvider, existingFileHelper));
             gen.addProvider(event.includeServer(), new LuckysArmorTemperatureProvider(packOutput, lookupProvider, existingFileHelper));
+            gen.addProvider(event.includeServer(), new LuckysWardrobeTemperatureProvider(packOutput, lookupProvider, existingFileHelper));
         }
-    }
+    } 
 }

@@ -1,4 +1,4 @@
-package com.endlessxaura.lso_compatibilities.data.providers;
+package com.endlessxaura.lso_compatibilities.data.providers.utils;
 
 import java.util.concurrent.CompletableFuture;
 

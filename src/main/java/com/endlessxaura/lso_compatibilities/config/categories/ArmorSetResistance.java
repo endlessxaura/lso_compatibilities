@@ -30,6 +30,9 @@ public class ArmorSetResistance {
         this.boots = boots;
     }
 
+    /*
+        Applies the resistances across the armor set. Again, they must have standard Minecraft names.
+    */
     public void apply(TemperatureDataProvider provider) {
         helmet.apply(provider, material + "_helmet");
         chestplate.apply(provider, material + "_chestplate");

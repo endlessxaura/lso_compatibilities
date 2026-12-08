@@ -10,6 +10,7 @@ import javax.annotation.Nonnull;
 
 import com.endlessxaura.lso_compatibilities.ModIds;
 import com.endlessxaura.lso_compatibilities.config.AetherConfig;
+import com.endlessxaura.lso_compatibilities.data.providers.utils.ConditionalTemperatureDataProvider;
 
 /*
     Creates temperature data for blocks and items within Aether

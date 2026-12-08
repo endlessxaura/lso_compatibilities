@@ -13,17 +13,17 @@ import dev.toma.configuration.config.Configurable;
     Provides compatibility between LSO and Lucky's Armory
 */
 @Config(id = LSOCompat.MOD_ID + "." + ModIds.LuckysArmory)
-public class LuckysArmorConfig {
+public class LuckysArmoryConfig {
 
     // Singleton pattern
-    private static LuckysArmorConfig instance;
+    private static LuckysArmoryConfig instance;
     
     /** 
      * Retrieves a singleton instance of the config, loading the configuration if needed
      */
-    public static LuckysArmorConfig get() {
+    public static LuckysArmoryConfig get() {
         if (instance == null) {
-            instance = ConfigUtils.loadConfig(LuckysArmorConfig.class, ModIds.LuckysArmory);
+            instance = ConfigUtils.loadConfig(LuckysArmoryConfig.class, ModIds.LuckysArmory);
         }
         return instance;
     }

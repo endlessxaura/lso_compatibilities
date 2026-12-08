@@ -10,6 +10,7 @@ import javax.annotation.Nonnull;
 
 import com.endlessxaura.lso_compatibilities.ModIds;
 import com.endlessxaura.lso_compatibilities.config.DeepAetherConfig;
+import com.endlessxaura.lso_compatibilities.data.providers.utils.ConditionalTemperatureDataProvider;
 
 public class DeepAetherTemperatureProvider extends ConditionalTemperatureDataProvider {
 
