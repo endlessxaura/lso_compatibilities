@@ -1,6 +1,6 @@
 package com.endlessxaura.lso_compatibilities.config;
 
-import com.endlessxaura.lso_compatibilities.config.categories.GlovedArmorSetResistance;
+import com.endlessxaura.lso_compatibilities.config.categories.ArmorSetResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedBiomeTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedBlockTemperature;
@@ -12,7 +12,6 @@ import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvid
 
 /*
     Provides compatibility between LSO and The Twilight Forest.
-    It also works with The Aether x Twilight Forest Compat, should they decide to upgrade to 1.21.1.
 */
 public class TwilightForestConfig {
     // World
@@ -34,76 +33,68 @@ public class TwilightForestConfig {
     public NamedBlockTemperature fieryBlock = new NamedBlockTemperature("fiery_block", 1f);
     
     // Armor    
-    public GlovedArmorSetResistance ironwoodSet = new GlovedArmorSetResistance(
+    public ArmorSetResistance ironwoodSet = new ArmorSetResistance(
         "ironwood", 
         new ItemResistance(.5f, .5f), 
         new ItemResistance(1, 1),
         new ItemResistance(1, 1),
-        new ItemResistance(.5f, .5f),
-        new ItemResistance(.25f, .25f)
+        new ItemResistance(.5f, .5f)
     );
 
-    public GlovedArmorSetResistance steeleafSet = new GlovedArmorSetResistance(
+    public ArmorSetResistance steeleafSet = new ArmorSetResistance(
         "steeleaf", 
         new ItemResistance(0, 1f), 
         new ItemResistance(0, 1.5f), 
         new ItemResistance(0, 1f), 
-        new ItemResistance(0, .5f), 
-        new ItemResistance(0, .25f)
+        new ItemResistance(0, .5f)
     );
 
-    public GlovedArmorSetResistance knightmetalSet = new GlovedArmorSetResistance(
+    public ArmorSetResistance knightmetalSet = new ArmorSetResistance(
         "knightmetal", 
         new ItemResistance(0, .5f), 
         new ItemResistance(0, 1.5f),
         new ItemResistance(0, 1.5f),
-        new ItemResistance(0, .5f),
-        new ItemResistance(0, .25f)
+        new ItemResistance(0, .5f)
     );
 
-    public GlovedArmorSetResistance fierySet = new GlovedArmorSetResistance(
+    public ArmorSetResistance fierySet = new ArmorSetResistance(
         "fiery",
         new ItemResistance( 1f, 0.5f),
         new ItemResistance(2f, 1f),
         new ItemResistance(2f, 1f),
-        new ItemResistance(1f, .5f),
-        new ItemResistance(0.5f, 0.25f)
+        new ItemResistance(1f, .5f)
     );
 
-    public GlovedArmorSetResistance arcticSet = new GlovedArmorSetResistance(
+    public ArmorSetResistance arcticSet = new ArmorSetResistance(
         "arctic", 
         new ItemResistance(1.5f, 0),
         new ItemResistance(3f, 0),
         new ItemResistance(2.5f, 0),
-        new ItemResistance(.5f, 0),
-        new ItemResistance(.75f, 0)
+        new ItemResistance(.5f, 0)
     );
 
-    public GlovedArmorSetResistance yetiSet = new GlovedArmorSetResistance(
+    public ArmorSetResistance yetiSet = new ArmorSetResistance(
         "yeti", 
         new ItemResistance(1.5f, 0),
         new ItemResistance(3f, 0),
         new ItemResistance(2.5f, 0),
-        new ItemResistance(.5f, 0),
-        new ItemResistance(.75f, 0)
+        new ItemResistance(.5f, 0)
     );
 
-    public GlovedArmorSetResistance phantomSet = new GlovedArmorSetResistance(
+    public ArmorSetResistance phantomSet = new ArmorSetResistance(
         "phantom", 
         new ItemResistance(0, .5f), 
         new ItemResistance(0, 1.5f),
         new ItemResistance(0, 1.5f),
-        new ItemResistance(0, .5f),
-        new ItemResistance(0, .25f)
+        new ItemResistance(0, .5f)
     );
 
-    public GlovedArmorSetResistance nagaSet = new GlovedArmorSetResistance(
+    public ArmorSetResistance nagaSet = new ArmorSetResistance(
         "naga", 
         new ItemResistance(0, 1f),
         new ItemResistance(0, 2f),
         new ItemResistance(0, 2f),
-        new ItemResistance(0, 1f),
-        new ItemResistance(0, 0.5f)
+        new ItemResistance(0, 1f)
     );
 
     public NamedItemResistance mysticCrown = new NamedItemResistance("mystic_crown", 0.5f, 0.5f);
