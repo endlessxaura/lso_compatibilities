@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- The Aether's dimension now has a temperature of 13 degrees celcius.
+
 ## [1.0.0] - 2026-12-08
 
 ### Added
