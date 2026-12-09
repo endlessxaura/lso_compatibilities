@@ -20,6 +20,16 @@ public class TwilightForestTemperatureProvider extends TemperatureDataProvider {
     public void generate(Provider arg0, ExistingFileHelper arg1) {
         TwilightForestConfig config = new TwilightForestConfig();
 
+        // World
+        config.twilightForest.apply(this);
+        config.swamp.apply(this);
+        config.fireSwamp.apply(this);
+        config.darkForest.apply(this);
+        config.darkForestCenter.apply(this);
+        config.snowyForest.apply(this);
+        config.glacier.apply(this);
+        config.thornlands.apply(this);
+
         // Armor
         config.ironwoodSet.apply(this);
         config.steeleafSet.apply(this);

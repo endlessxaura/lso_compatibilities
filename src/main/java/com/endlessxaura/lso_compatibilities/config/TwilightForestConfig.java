@@ -2,6 +2,8 @@ package com.endlessxaura.lso_compatibilities.config;
 
 import com.endlessxaura.lso_compatibilities.config.categories.GlovedArmorSetResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
+import com.endlessxaura.lso_compatibilities.config.categories.NamedBiomeTemperature;
+import com.endlessxaura.lso_compatibilities.config.categories.NamedDimensionTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemResistance;
 import com.endlessxaura.lso_compatibilities.config.utils.INamedTemperatureCategory;
 
@@ -12,6 +14,17 @@ import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvid
     It also works with The Aether x Twilight Forest Compat, should they decide to upgrade to 1.21.1.
 */
 public class TwilightForestConfig {
+    // World
+    public NamedDimensionTemperature twilightForest = new NamedDimensionTemperature("twilight_forest", 20f);
+    public NamedBiomeTemperature swamp = new NamedBiomeTemperature("swamp", .5f);
+    public NamedBiomeTemperature fireSwamp = new NamedBiomeTemperature("fire_swamp", 1f);
+    public NamedBiomeTemperature darkForest = new NamedBiomeTemperature("dark_forest", 0f);
+    public NamedBiomeTemperature darkForestCenter = new NamedBiomeTemperature("dark_forest_center", 0f);
+    public NamedBiomeTemperature snowyForest = new NamedBiomeTemperature("snowy_forest", -.5f);
+    public NamedBiomeTemperature glacier = new NamedBiomeTemperature("glacier", -1f);
+    public NamedBiomeTemperature thornlands = new NamedBiomeTemperature("thornlands", .5f);  // The thornlands should be a comfortable temperature
+
+    // Armor    
     public GlovedArmorSetResistance ironwoodSet = new GlovedArmorSetResistance(
         "ironwood", 
         new ItemResistance(.5f, .5f), 
