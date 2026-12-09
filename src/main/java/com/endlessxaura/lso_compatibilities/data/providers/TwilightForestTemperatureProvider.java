@@ -41,6 +41,8 @@ public class TwilightForestTemperatureProvider extends TemperatureDataProvider {
         config.nagaSet.apply(this);
         config.mysticCrown.apply(this);
         config.travellersSet.apply(this);
+
+        // Blocks
     }
     
 }

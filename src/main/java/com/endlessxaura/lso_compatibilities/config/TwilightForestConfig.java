@@ -3,8 +3,10 @@ package com.endlessxaura.lso_compatibilities.config;
 import com.endlessxaura.lso_compatibilities.config.categories.GlovedArmorSetResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedBiomeTemperature;
+import com.endlessxaura.lso_compatibilities.config.categories.NamedBlockTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedDimensionTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemResistance;
+import com.endlessxaura.lso_compatibilities.config.categories.NamedItemTemperature;
 import com.endlessxaura.lso_compatibilities.config.utils.INamedTemperatureCategory;
 
 import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvider;
@@ -24,6 +26,12 @@ public class TwilightForestConfig {
     public NamedBiomeTemperature glacier = new NamedBiomeTemperature("glacier", -1f);
     public NamedBiomeTemperature thornlands = new NamedBiomeTemperature("thornlands", .5f);  // The thornlands should be a comfortable temperature
 
+    // Blocks
+    public NamedBlockTemperature smoker = new NamedBlockTemperature("smoker", 1f);
+    public NamedBlockTemperature firejet = new NamedBlockTemperature("fire_jet", 0f, new String[] {"state,POPPING,1", "state,FLAME,2"});
+    public NamedBlockTemperature encasedFirejet = new NamedBlockTemperature("encased_fire_jet", 0f, new String[] {"state,POPPING,1", "state,FLAME,2"});
+    public NamedBlockTemperature fieryBlock = new NamedBlockTemperature("fiery_block", 1f);
+    
     // Armor    
     public GlovedArmorSetResistance ironwoodSet = new GlovedArmorSetResistance(
         "ironwood", 
@@ -120,6 +128,5 @@ public class TwilightForestConfig {
             boots.apply(provider);
             gloves.apply(provider);
         }
-        
     }
 }
