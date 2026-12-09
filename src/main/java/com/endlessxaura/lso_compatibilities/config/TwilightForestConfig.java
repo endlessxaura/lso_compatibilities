@@ -63,11 +63,11 @@ public class TwilightForestConfig {
 
     public GlovedArmorSetResistance fierySet = new GlovedArmorSetResistance(
         "fiery",
-        new ItemResistance(0.5f, 1f),
-        new ItemResistance(1f, 2f),
-        new ItemResistance(1f, 2f),
-        new ItemResistance(0.5f, 1f),
-        new ItemResistance(0.25f, 0.5f)
+        new ItemResistance( 1f, 0.5f),
+        new ItemResistance(2f, 1f),
+        new ItemResistance(2f, 1f),
+        new ItemResistance(1f, .5f),
+        new ItemResistance(0.5f, 0.25f)
     );
 
     public GlovedArmorSetResistance arcticSet = new GlovedArmorSetResistance(
