@@ -43,6 +43,11 @@ public class TwilightForestTemperatureProvider extends TemperatureDataProvider {
         config.travellersSet.apply(this);
 
         // Blocks
+        config.smoker.apply(this);
+        config.encasedSmoker.apply(this);
+        config.firejet.apply(this);
+        config.encasedFirejet.apply(this);
+        config.fieryBlock.apply(this);
     }
     
 }
