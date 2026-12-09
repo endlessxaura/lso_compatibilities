@@ -19,8 +19,8 @@ public class DeepAetherThirstProvider extends ThirstDataProvider {
 
     @Override
     public void generate(Provider arg0, ExistingFileHelper arg1) {
-        GeneralConfig.fruit.apply(this, "goldenleaf_berries");
-        GeneralConfig.potion.apply(this, "antidote");
-        GeneralConfig.potion.apply(this, "enchanted_antidote");
+        GeneralConfig.fruitThirst.apply(this, "goldenleaf_berries");
+        GeneralConfig.potionThirst.apply(this, "antidote");
+        GeneralConfig.potionThirst.apply(this, "enchanted_antidote");
     }
 }

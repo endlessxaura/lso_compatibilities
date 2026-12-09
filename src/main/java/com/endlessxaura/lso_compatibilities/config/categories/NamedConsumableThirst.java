@@ -4,10 +4,10 @@ import com.endlessxaura.lso_compatibilities.config.utils.INamedThirstCategory;
 
 import sfiomn.legendarysurvivaloverhaul.api.data.providers.ThirstDataProvider;
 
-public class NamedItemThirst extends ItemThirst implements INamedThirstCategory {
+public class NamedConsumableThirst extends ConsumableThirst implements INamedThirstCategory {
     String itemName;
 
-    public NamedItemThirst(String itemName, int hydration, float saturation) {
+    public NamedConsumableThirst(String itemName, int hydration, float saturation) {
         super(hydration, saturation);
         this.itemName = itemName;
     }

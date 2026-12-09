@@ -7,7 +7,6 @@ import com.endlessxaura.lso_compatibilities.config.categories.NamedBlockTemperat
 import com.endlessxaura.lso_compatibilities.config.categories.NamedDimensionTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemTemperature;
-import com.endlessxaura.lso_compatibilities.config.categories.NamedItemThirst;
 
 /*
     Provides compatibility between LSO and Aether

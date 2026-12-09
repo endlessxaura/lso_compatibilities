@@ -18,7 +18,7 @@ public class AetherThirstProvider extends ThirstDataProvider {
 
     @Override
     public void generate(Provider arg0, ExistingFileHelper arg1) {
-        GeneralConfig.fruit.apply(this, "blue_berry", "enchanted_berry");
+        GeneralConfig.fruitThirst.apply(this, "blue_berry", "enchanted_berry");
     }
     
 }

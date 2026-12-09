@@ -4,7 +4,6 @@ import com.endlessxaura.lso_compatibilities.config.categories.GlovedArmorSetResi
 import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedBiomeTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemResistance;
-import com.endlessxaura.lso_compatibilities.config.categories.NamedItemThirst;
 
 /*
     Provides compatibility between LSO and Deep Aether

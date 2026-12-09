@@ -14,9 +14,11 @@ public class DimensionTemperature implements ITemperatureCategory {
         this.temperature = temperature;
     }
 
-    public void apply(TemperatureDataProvider provider, String dimensionName) {
-        if (temperature != 0) {
-            provider.dimension(dimensionName).temperature(temperature);
+    public void apply(TemperatureDataProvider provider, String ... dimensionNames) {
+        for (String dimensionName : dimensionNames) {
+            if (temperature != 0) {
+                provider.dimension(dimensionName).temperature(temperature);
+            }
         }
     }
 }

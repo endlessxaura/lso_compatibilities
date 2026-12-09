@@ -14,9 +14,11 @@ public class ItemTemperature implements ITemperatureCategory {
         this.temperature = temperature;
     }
 
-    public void apply(TemperatureDataProvider provider, String itemName) {
-        if (temperature != 0) {
-            provider.item(itemName).temperature(temperature);
+    public void apply(TemperatureDataProvider provider, String ... itemNames) {
+        for (String itemName : itemNames) {
+            if (temperature != 0) {
+                provider.item(itemName).temperature(temperature);
+            }
         }
     }
 }

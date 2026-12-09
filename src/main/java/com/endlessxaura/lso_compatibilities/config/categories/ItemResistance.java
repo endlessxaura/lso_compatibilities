@@ -16,17 +16,19 @@ public class ItemResistance implements ITemperatureCategory {
         this.heat = heat;
     }
 
-    public void apply(TemperatureDataProvider provider, String itemName) {
-        if (heat == cold) {
-            if (heat != 0) {
-                provider.item(itemName).thermalResistance(cold);
-            }
-        } else {
-            if (cold != 0) {
-                provider.item(itemName).coldResistance(cold);
-            }
-            if (heat != 0) {
-                provider.item(itemName).heatResistance(heat);
+    public void apply(TemperatureDataProvider provider, String ... itemNames) {
+        for (String itemName : itemNames) {
+            if (heat == cold) {
+                if (heat != 0) {
+                    provider.item(itemName).thermalResistance(cold);
+                }
+            } else {
+                if (cold != 0) {
+                    provider.item(itemName).coldResistance(cold);
+                }
+                if (heat != 0) {
+                    provider.item(itemName).heatResistance(heat);
+                }
             }
         }
     }

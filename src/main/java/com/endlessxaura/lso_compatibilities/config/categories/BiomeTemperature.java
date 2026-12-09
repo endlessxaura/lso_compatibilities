@@ -15,9 +15,11 @@ public class BiomeTemperature implements ITemperatureCategory {
         this.temperature = temperature;
     }
 
-    public void apply(TemperatureDataProvider provider, String biomeName) {
-        if (temperature != 0) {
-            provider.biome(biomeName).temperature(temperature).isDry(isDry);
+    public void apply(TemperatureDataProvider provider, String ... biomeNames) {
+        for (String biomeName : biomeNames) {
+            if (temperature != 0) {
+                provider.biome(biomeName).temperature(temperature).isDry(isDry);
+            }
         }
     }
 }
