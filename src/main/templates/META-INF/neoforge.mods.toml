@@ -118,3 +118,10 @@ This mod adds Legendary Survival Overhaul thirst and temperature data to items a
    versionRange="[${luckys_wardrobe_version},)"
    ordering="BEFORE"
    side="BOTH"
+
+[[dependencies.${mod_id}]]
+   modId="twilightforest"
+   type="optional"
+   versionRange="[${twilight_forest_version},)"
+   ordering="BEFORE"
+   side="BOTH"

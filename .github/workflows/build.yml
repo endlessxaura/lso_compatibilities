@@ -128,6 +128,11 @@ jobs:
                 "projectId": 852465,
                 "type": "optionalDependency"
               },
+              {
+                "slug": "the-twilight-forest"
+                "projectId": 227639,
+                "type": "optionalDependency"
+              },
               { 
                 "slug": "luckys-wardrobe",
                 "projectId": 968067,
@@ -136,11 +141,6 @@ jobs:
               { 
                 "slug": "luckys-armory",
                 "projectId": 1007669,
-                "type": "optionalDependency"
-              },
-              {
-                "slug": "the-twilight-forest"
-                "projectId": 227639,
                 "type": "optionalDependency"
               }
             ]

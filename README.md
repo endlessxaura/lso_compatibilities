@@ -2,9 +2,9 @@
 This datapack adds a number of compatibilities between [Legendary Survival Overhaul](https://www.curseforge.com/minecraft/mc-mods/legendary-survival-overhaul) and other mods. It adds thirst, temperature, and resistances to consumables, held items, and armor. It currently supports the following mods:
 - [The Aether](https://www.curseforge.com/minecraft/mc-mods/aether)
 - [Deep Aether](https://www.curseforge.com/minecraft/mc-mods/deep-aether)
+- [Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
 - [Lucky's Armory](https://www.curseforge.com/minecraft/mc-mods/luckys-armory)
 - [Lucky's Wardrobe](https://www.curseforge.com/minecraft/mc-mods/luckys-wardrobe)
-
 
 # Project Structure
 The project structure is fairly straightforward. Configuration classes load in default values for temperature and resistance of some select armors, particularly armor sets. Those configurations are read by data providers to construct those data values. The providers are loaded by a data generator in this mod.
@@ -31,5 +31,6 @@ This mod would not be possible without these wonderful creators:
 
 And of course, all of the mods this has compatibility with deserve your support:
 - [The Aether Team](https://www.curseforge.com/members/theaetherteam/projects), for such a beautiful mod
+- [TeamTwilight], for the most popular dimension mod in Minecraft
 - [Team Razor](https://www.curseforge.com/members/teamrazor/projects), creators of the Deep Aether
 - [LuckyOwl](https://www.curseforge.com/members/luckyowl/projects), who makes some lovely Vanilla+ mods
