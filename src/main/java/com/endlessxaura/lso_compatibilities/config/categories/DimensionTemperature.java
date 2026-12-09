@@ -16,7 +16,7 @@ public class DimensionTemperature implements ITemperatureCategory {
 
     public void apply(TemperatureDataProvider provider, String dimensionName) {
         if (temperature != 0) {
-            provider.biome(dimensionName).temperature(temperature);
+            provider.dimension(dimensionName).temperature(temperature);
         }
     }
 }
