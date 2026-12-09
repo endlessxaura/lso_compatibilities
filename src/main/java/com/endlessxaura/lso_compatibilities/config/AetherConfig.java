@@ -7,6 +7,7 @@ import com.endlessxaura.lso_compatibilities.config.categories.NamedBlockTemperat
 import com.endlessxaura.lso_compatibilities.config.categories.NamedDimensionTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemTemperature;
+import com.endlessxaura.lso_compatibilities.config.categories.NamedItemThirst;
 
 /*
     Provides compatibility between LSO and Aether
@@ -84,4 +85,6 @@ public final class AetherConfig {
     public NamedBlockTemperature coldAercloudTemperature = new NamedBlockTemperature("cold_aercloud", -1f);
     public NamedBlockTemperature blueAercloudTemperature = new NamedBlockTemperature("blue_aercloud", 0f);
     public NamedBlockTemperature goldenAercloudTemperature = new NamedBlockTemperature("golden_aercloud", 1);
+    public NamedItemThirst blueberry = new NamedItemThirst("blue_berry", 2, .5f);
+    public NamedItemThirst enchantedBerry = new NamedItemThirst("enchanted_berry", 2, .5f);
 }

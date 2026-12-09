@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- Twilight Forest mod support
+- Thirst for the food within the existing mods and Twilight Forest
+
 ### Fixed
 - The Aether's dimension now has a temperature of 13 degrees celcius.
 
