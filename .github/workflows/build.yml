@@ -91,6 +91,14 @@ jobs:
         with:
           name: lso_compatibilities_${{needs.build.outputs.mod_version}}
           skip-decompress: true
+
+      - name: Create GitHub release
+        uses: ncipollo/release-action@v1
+        with:
+          name: lso_compatibilities_${{needs.build.outputs.mod_version}}.zip
+          tag: ${{needs.build.outputs.mod_version}}
+          artifacts: "${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{needs.build.outputs.mod_version}}.zip"
+          body: ${{ steps.changelog_reader.outputs.changes }}
       
       - name: Upload to CurseForge
         uses: AlmanaX-21/curseforge-upload@main
@@ -100,6 +108,8 @@ jobs:
           project-id: 1860491
           release-type: release
           token: ${{ secrets.LSO_COMPATIBILITIES_TOKEN }}
+          changelog: ${{ steps.changelog_reader.outputs.changes }}
+          dry-run: false
           relations: |-
             [
               { 
@@ -128,8 +138,6 @@ jobs:
                 type: "optionalDependency"
               }
             ]
-          changelog: ${{ steps.changelog_reader.outputs.changes }}
-          dry-run: false
 
       - name: 
         uses: cloudnode-pro/modrinth-publish@v2
@@ -140,6 +148,7 @@ jobs:
           loaders: neoforge,forge
           game-versions: 1.21.1
           files: "${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{needs.build.outputs.mod_version}}.zip"
+          changelog: ${{ steps.changelog_reader.outputs.changes }}
           dependencies: |-
             [
               {
