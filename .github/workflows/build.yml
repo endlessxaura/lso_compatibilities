@@ -1,10 +1,17 @@
 name: Build
 
-on: [push, pull_request]
+on:
+  pull_request:
+  push:
+    branches:
+      - 'main'
+      - 'releases/**'
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      mod_version: ${{ steps.read_property.outputs.mod_version }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -53,9 +60,116 @@ jobs:
           path: build/libs/*
           if-no-files-found: error
 
-      - name: Publich Datpack
+      - name: Publish Datpack
         uses: actions/upload-artifact@v7
         with:
           name: lso_compatibilities_${{ steps.read_property.outputs.mod_version }}
           path: datapack
           if-no-files-found: error
+
+  deploy:
+    if: startsWith(github.ref, 'refs/head/release')
+    needs: [build]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          fetch-tags: true
+          
+      - name: Get Changelog Entry
+        id: changelog_reader
+        uses: mindsers/changelog-reader-action@v2
+        with:
+          validation_level: warn
+          version: ${{ needs.build.outputs.mod_version }}
+          path: ./CHANGELOG.md
+
+      - name: Pull Datapack
+        id: fetch
+        uses: actions/download-artifact@v8
+        with:
+          name: lso_compatibilities_${{needs.build.outputs.mod_version}}
+          skip-decompress: true
+
+      - name: Create GitHub release
+        uses: ncipollo/release-action@v1
+        with:
+          name: lso_compatibilities_${{needs.build.outputs.mod_version}}.zip
+          tag: ${{needs.build.outputs.mod_version}}
+          artifacts: "${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{needs.build.outputs.mod_version}}.zip"
+          body: ${{ steps.changelog_reader.outputs.changes }}
+      
+      - name: Upload to CurseForge
+        uses: AlmanaX-21/curseforge-upload@main
+        with:
+          file: "${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{needs.build.outputs.mod_version}}.zip"
+          game-version-names: "1.21.1,NeoForge"
+          project-id: 1860491
+          release-type: release
+          token: ${{ secrets.LSO_COMPATIBILITIES_TOKEN }}
+          changelog: ${{ steps.changelog_reader.outputs.changes }}
+          dry-run: false
+          relations: |-
+            [
+              { 
+                slug: "legendary-survival-overhaul"
+                projectId: 840254
+                type: "requiredDependency"
+              },
+              { 
+                slug: "aether"
+                projectId: 255308
+                type: "optionalDependency"
+              },
+              { 
+                slug: "deep-aether"
+                projectId: 852465
+                type: "optionalDependency"
+              },
+              { 
+                slug: "luckys-wardrobe"
+                projectId: 968067
+                type: "optionalDependency"
+              },
+              { 
+                slug: "luckys-armory"
+                projectId: 1007669
+                type: "optionalDependency"
+              }
+            ]
+
+      - name: 
+        uses: cloudnode-pro/modrinth-publish@v2
+        with:
+          token: ${{ secrets.LSO_COMPATIBILITIES_TOKEN_MODRINTH }}
+          project: 37JH2r5h
+          version: ${{needs.build.outputs.mod_version}}
+          loaders: neoforge,forge
+          game-versions: 1.21.1
+          files: "${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{needs.build.outputs.mod_version}}.zip"
+          changelog: ${{ steps.changelog_reader.outputs.changes }}
+          dependencies: |-
+            [
+              {
+                "project_id": "TQr3t8Sb",
+                "dependency_type": "Required"
+              },
+              {
+                "project_id": "YhmgMVyu",
+                "dependency_type": "optional"
+              },
+              {
+                "project_id": "gcHIih5B",
+                "dependency_type": "optional"
+              },
+              {
+                "project_id": "5k8NxwWG",
+                "dependency_type": "optional"
+              },
+              {
+                "project_id": "zhIupQBu",
+                "dependency_type": "optional"
+              }
+            ]

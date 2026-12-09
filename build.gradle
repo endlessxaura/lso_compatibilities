@@ -171,7 +171,6 @@ var generateModMetadata = tasks.register("generateModMetadata", ProcessResources
             mod_version            : mod_version,
             aether_version         : aether_version,
             deep_aether_version    : deep_aether_version,
-            configuration_version  : configuration_version,
             lso_version            : lso_version,
             luckys_armory_version  : luckys_armory_version,
             luckys_wardrobe_version: luckys_wardrobe_version

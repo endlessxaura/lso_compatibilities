@@ -1,7 +1,7 @@
 package com.endlessxaura.lso_compatibilities.config;
 
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemResistance;
-import com.endlessxaura.lso_compatibilities.config.utils.NamedTemperatureCategory;
+import com.endlessxaura.lso_compatibilities.config.utils.INamedTemperatureCategory;
 
 import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvider;
 
@@ -38,7 +38,7 @@ public class LuckysWardrobeConfig {
     public DesertSetResistances desertSetResistances = new DesertSetResistances();
     public EntertainersSetResistances entertainersSetResistances = new EntertainersSetResistances();
 
-    public static class TaigaSetResistances extends NamedTemperatureCategory {
+    public static class TaigaSetResistances implements INamedTemperatureCategory {
         public NamedItemResistance hood = new NamedItemResistance("taiga_hood", 1.5f, 0);
         public NamedItemResistance coat = new NamedItemResistance("taiga_coat", 3f, 0);
         public NamedItemResistance pants = new NamedItemResistance("taiga_pants", 2.5f, 0);
@@ -52,7 +52,7 @@ public class LuckysWardrobeConfig {
         }
     }
     
-    public static class SnowySetResistances extends NamedTemperatureCategory {
+    public static class SnowySetResistances implements INamedTemperatureCategory {
         public NamedItemResistance hat = new NamedItemResistance("snowy_hat", 1.5f, 0);
         public NamedItemResistance hood = new NamedItemResistance("snowy_hood", 1.5f, 0);
         public NamedItemResistance coat = new NamedItemResistance("snowy_coat", 3f, 0);
@@ -68,7 +68,7 @@ public class LuckysWardrobeConfig {
         }
     }
     
-    public static class SavannaSetResistances extends NamedTemperatureCategory {
+    public static class SavannaSetResistances implements INamedTemperatureCategory {
         public NamedItemResistance crown = new NamedItemResistance("savanna_floral_crown", 0f, 1.5f);
         public NamedItemResistance robe = new NamedItemResistance("savanna_robe", 0f, 3f);
         public NamedItemResistance pants = new NamedItemResistance("savanna_pants", 0f, 2.5f);
@@ -82,7 +82,7 @@ public class LuckysWardrobeConfig {
         }
     }
     
-    public static class SwampySetResistances extends NamedTemperatureCategory {
+    public static class SwampySetResistances implements INamedTemperatureCategory {
         public NamedItemResistance hat = new NamedItemResistance("swampy_hat", 0f, 1.5f);
         public NamedItemResistance robe = new NamedItemResistance("swampy_robe", 0f, 3f);
         public NamedItemResistance pants = new NamedItemResistance("swampy_pants", 0f, 2.5f);
@@ -96,7 +96,7 @@ public class LuckysWardrobeConfig {
         }
     }
     
-    public static class JungleSetResistances extends NamedTemperatureCategory {
+    public static class JungleSetResistances implements INamedTemperatureCategory {
         public NamedItemResistance robe = new NamedItemResistance("jungle_robe", 0f, 3f);
         public NamedItemResistance pants = new NamedItemResistance("jungle_pants", 0f, 2.5f);
         public NamedItemResistance sandals = new NamedItemResistance("jungle_sandals", 0f, .5f);
@@ -108,7 +108,7 @@ public class LuckysWardrobeConfig {
         }
     }
     
-    public static class DesertSetResistances extends NamedTemperatureCategory {
+    public static class DesertSetResistances implements INamedTemperatureCategory {
         public NamedItemResistance hat = new NamedItemResistance("desert_hat", 0f, 1.5f);
         public NamedItemResistance robe = new NamedItemResistance("desert_robe", 0f, 3f);
         public NamedItemResistance pants = new NamedItemResistance("desert_pants", 0f, 2.5f);
@@ -122,7 +122,7 @@ public class LuckysWardrobeConfig {
         }
     }
     
-    public static class EntertainersSetResistances extends NamedTemperatureCategory {
+    public static class EntertainersSetResistances implements INamedTemperatureCategory {
         public NamedItemResistance hat = new NamedItemResistance("entertainers_hat", .5f, .5f);
         public NamedItemResistance shirt = new NamedItemResistance("entertainers_shirt", 1f, 1f);
         public NamedItemResistance pants = new NamedItemResistance("entertainers_pants", 1f, 1f);

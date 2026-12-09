@@ -1,12 +1,14 @@
 package com.endlessxaura.lso_compatibilities.config.categories;
 
+import com.endlessxaura.lso_compatibilities.config.utils.ITemperatureCategory;
+
 import sfiomn.legendarysurvivaloverhaul.api.data.builder.ITemperatureBlockData;
 import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvider;
 
 /*
     A category for the temperature of a block at rest
 */
-public class BlockTemperature {
+public class BlockTemperature implements ITemperatureCategory {
     public float temperature;
     public String[] states = new String[0];
 

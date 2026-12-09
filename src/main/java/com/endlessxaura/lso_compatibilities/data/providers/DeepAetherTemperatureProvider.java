@@ -3,6 +3,7 @@ package com.endlessxaura.lso_compatibilities.data.providers;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
+import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvider;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -10,9 +11,8 @@ import javax.annotation.Nonnull;
 
 import com.endlessxaura.lso_compatibilities.ModIds;
 import com.endlessxaura.lso_compatibilities.config.DeepAetherConfig;
-import com.endlessxaura.lso_compatibilities.data.providers.utils.ConditionalTemperatureDataProvider;
 
-public class DeepAetherTemperatureProvider extends ConditionalTemperatureDataProvider {
+public class DeepAetherTemperatureProvider extends TemperatureDataProvider {
 
     public DeepAetherTemperatureProvider(PackOutput output, @Nonnull CompletableFuture<HolderLookup.Provider> lookupProvider, ExistingFileHelper fileHelper) {
         super(ModIds.DeepAether, output, lookupProvider, fileHelper);
