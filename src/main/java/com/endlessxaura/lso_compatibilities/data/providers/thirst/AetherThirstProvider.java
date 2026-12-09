@@ -3,7 +3,7 @@ package com.endlessxaura.lso_compatibilities.data.providers.thirst;
 import java.util.concurrent.CompletableFuture;
 
 import com.endlessxaura.lso_compatibilities.ModIds;
-import com.endlessxaura.lso_compatibilities.config.AetherConfig;
+import com.endlessxaura.lso_compatibilities.config.GeneralConfig;
 
 import net.minecraft.core.HolderLookup.Provider;
 import net.minecraft.data.PackOutput;
@@ -18,9 +18,7 @@ public class AetherThirstProvider extends ThirstDataProvider {
 
     @Override
     public void generate(Provider arg0, ExistingFileHelper arg1) {
-        AetherConfig config = new AetherConfig();
-        config.blueberry.apply(this);
-        config.enchantedBerry.apply(this);
+        GeneralConfig.fruit.apply(this, "blue_berry", "enchanted_berry");
     }
     
 }

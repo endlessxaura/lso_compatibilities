@@ -19,6 +19,7 @@ import com.endlessxaura.lso_compatibilities.data.providers.temperature.LuckysArm
 import com.endlessxaura.lso_compatibilities.data.providers.temperature.LuckysWardrobeTemperatureProvider;
 import com.endlessxaura.lso_compatibilities.data.providers.temperature.TwilightForestTemperatureProvider;
 import com.endlessxaura.lso_compatibilities.data.providers.thirst.AetherThirstProvider;
+import com.endlessxaura.lso_compatibilities.data.providers.thirst.DeepAetherThirstProvider;
 
 @EventBusSubscriber(modid = LSOCompat.MOD_ID)
 public final class DataGenerators
@@ -36,6 +37,7 @@ public final class DataGenerators
                 new AetherTemperatureProvider(packOutput, lookupProvider, existingFileHelper),
                 new AetherThirstProvider(packOutput, lookupProvider, existingFileHelper),
                 new DeepAetherTemperatureProvider(packOutput, lookupProvider, existingFileHelper),
+                new DeepAetherThirstProvider(packOutput, lookupProvider, existingFileHelper),
                 new LuckysArmorTemperatureProvider(packOutput, lookupProvider, existingFileHelper),
                 new LuckysWardrobeTemperatureProvider(packOutput, lookupProvider, existingFileHelper),
                 new TwilightForestTemperatureProvider(packOutput, lookupProvider, existingFileHelper)
