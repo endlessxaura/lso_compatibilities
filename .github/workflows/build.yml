@@ -98,54 +98,19 @@ jobs:
       #     artifacts: "${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{needs.build.outputs.mod_version}}.zip"
       #     body: ${{ steps.changelog_reader.outputs.changes }}
       #     token: ${{ secrets.LSO_COMPAT_GITHUB_TOKEN }}
-      
-      - name: Upload to CurseForge
-        uses: AlmanaX-21/curseforge-upload@main
-        with:
-          file: "${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{needs.build.outputs.mod_version}}.zip"
-          game-version-names: "1.21.1,NeoForge"
-          project-id: 1860491
-          release-type: release
-          token: ${{ secrets.LSO_COMPATIBILITIES_TOKEN }}
-          changelog: ${{ steps.changelog_reader.outputs.changes }}
-          dry-run: false
-          relations: |-
-            {
-              projects: [
-                { 
-                  slug: "legendary-survival-overhaul",
-                  projectId: "840254",
-                  type: "requiredDependency"
-                },
-                { 
-                  slug: "aether",
-                  projectId: "255308",
-                  type: "optionalDependency"
-                },
-                { 
-                  slug: "deep-aether",
-                  projectId: "852465",
-                  type: "optionalDependency"
-                },
-                {
-                  slug: "the-twilight-forest"
-                  projectId: "227639",
-                  type: "optionalDependency"
-                },
-                { 
-                  slug: "luckys-wardrobe",
-                  projectId: "968067",
-                  type: "optionalDependency"
-                },
-                { 
-                  slug: "luckys-armory",
-                  projectId: "1007669",
-                  type: "optionalDependency"
-                }
-              ]
-            }
 
-      - name: 
+      - name: "Upload to CurseForge"
+        uses: itsmeow/curseforge-upload@v3
+        with:
+          file_path: "${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{needs.build.outputs.mod_version}}.zip"
+          game_endpoint: "minecraft"
+          relations: "legendary-survival-overhaul:requiredDependency,aether:optionalDependency,deep-aether:optionalDependency,the-twilight-forest:optionalDependency,luckys-wardrobe:optionalDependency,luckys-armory:optionalDependency"
+          game_versions: "Minecraft 1.21:1.21.1,Java 21,NeoForge"
+          project_id: "1860491"
+          token: "${{ secrets.LSO_COMPATIBILITIES_TOKEN }}"
+          changelog: ${{ steps.changelog_reader.outputs.changes }}
+
+      - name: "Upload to Modrinth"
         uses: cloudnode-pro/modrinth-publish@v2
         with:
           token: ${{ secrets.LSO_COMPATIBILITIES_TOKEN_MODRINTH }}
