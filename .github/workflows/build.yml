@@ -97,6 +97,7 @@ jobs:
           tag: ${{needs.build.outputs.mod_version}}
           artifacts: "${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{needs.build.outputs.mod_version}}.zip"
           body: ${{ steps.changelog_reader.outputs.changes }}
+          token: ${{ secrets.LSO_COMPAT_GITHUB_TOKEN }}
       
       - name: Upload to CurseForge
         uses: AlmanaX-21/curseforge-upload@main
