@@ -81,7 +81,7 @@ jobs:
         with:
           validation_level: warn
           version: ${{ needs.build.outputs.mod_version }}
-          path: ./CHANGELOG.md
+          path: ./changelog.md
 
       - name: Pull Datapack
         id: fetch
