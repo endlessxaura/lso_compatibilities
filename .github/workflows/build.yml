@@ -90,14 +90,14 @@ jobs:
           name: lso_compatibilities_${{needs.build.outputs.mod_version}}
           skip-decompress: true
 
-      # - name: Create GitHub release
-      #   uses: ncipollo/release-action@v1
-      #   with:
-      #     name: lso_compatibilities_${{needs.build.outputs.mod_version}}.zip
-      #     tag: ${{needs.build.outputs.mod_version}}
-      #     artifacts: "${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{needs.build.outputs.mod_version}}.zip"
-      #     body: ${{ steps.changelog_reader.outputs.changes }}
-      #     token: ${{ secrets.LSO_COMPAT_GITHUB_TOKEN }}
+      - name: Create GitHub release
+        uses: ncipollo/release-action@v1
+        with:
+          name: lso_compatibilities_${{needs.build.outputs.mod_version}}.zip
+          tag: ${{needs.build.outputs.mod_version}}
+          artifacts: "${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{needs.build.outputs.mod_version}}.zip"
+          body: ${{ steps.changelog_reader.outputs.changes }}
+          token: ${{ secrets.LSO_COMPAT_GITHUB_TOKEN }}
 
       - name: "Upload to CurseForge"
         uses: itsmeow/curseforge-upload@v3
