@@ -15,6 +15,11 @@ public class NamedBiomeTemperature extends BiomeTemperature implements INamedTem
         this.biomeName = biomeName;
     }
 
+    public NamedBiomeTemperature(String biomeName, float temperature, boolean isDry) {
+        super(temperature);
+        this.biomeName = biomeName;
+    }
+
     public void apply(TemperatureDataProvider provider) {
         apply(provider, biomeName);
     }

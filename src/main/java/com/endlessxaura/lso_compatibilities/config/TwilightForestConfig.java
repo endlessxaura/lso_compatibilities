@@ -2,9 +2,7 @@ package com.endlessxaura.lso_compatibilities.config;
 
 import com.endlessxaura.lso_compatibilities.config.categories.ArmorSetResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
-import com.endlessxaura.lso_compatibilities.config.categories.NamedBiomeTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedBlockTemperature;
-import com.endlessxaura.lso_compatibilities.config.categories.NamedDimensionTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemResistance;
 import com.endlessxaura.lso_compatibilities.config.utils.INamedTemperatureCategory;
 
@@ -14,15 +12,6 @@ import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvid
     Provides compatibility between LSO and The Twilight Forest.
 */
 public class TwilightForestConfig {
-    // World (biome temps apply at like 20x)
-    public NamedDimensionTemperature twilightForest = new NamedDimensionTemperature("twilight_forest", 20f);
-    public NamedBiomeTemperature swamp = new NamedBiomeTemperature("swamp", .5f);
-    public NamedBiomeTemperature fireSwamp = new NamedBiomeTemperature("fire_swamp", 1f);
-    public NamedBiomeTemperature darkForest = new NamedBiomeTemperature("dark_forest", 0f);
-    public NamedBiomeTemperature darkForestCenter = new NamedBiomeTemperature("dark_forest_center", 0f);
-    public NamedBiomeTemperature snowyForest = new NamedBiomeTemperature("snowy_forest", -.1f);
-    public NamedBiomeTemperature glacier = new NamedBiomeTemperature("glacier", -.25f);
-    public NamedBiomeTemperature thornlands = new NamedBiomeTemperature("thornlands", .5f);  // The thornlands should be a comfortable temperature
 
     // Blocks
     // Make Aurora blocks cold?

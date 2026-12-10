@@ -2,7 +2,6 @@ package com.endlessxaura.lso_compatibilities.config;
 import com.endlessxaura.lso_compatibilities.config.categories.GlovedArmorSetResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.BlockTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
-import com.endlessxaura.lso_compatibilities.config.categories.NamedBiomeTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedBlockTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedDimensionTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemResistance;
@@ -12,11 +11,7 @@ import com.endlessxaura.lso_compatibilities.config.categories.NamedItemTemperatu
     Provides compatibility between LSO and Aether
 */
 public final class AetherConfig {
-    public NamedDimensionTemperature aetherDimensionTemperature = new NamedDimensionTemperature("aether", 13f);
-    public NamedBiomeTemperature skyrootMeadowBiome = new NamedBiomeTemperature("skyroot_meadow", 1f);
-    public NamedBiomeTemperature skyrootGroveBiome = new NamedBiomeTemperature("skyroot_grove", 0f);
-    public NamedBiomeTemperature skyrootWoodlandBiome = new NamedBiomeTemperature("skyroot_woodland", 0f);
-    public NamedBiomeTemperature skyrootForestBiome = new NamedBiomeTemperature("skyroot_forest", 0f);
+    public NamedDimensionTemperature aetherDimensionTemperature = new NamedDimensionTemperature("the_aether", 13f);
     public GlovedArmorSetResistance zaniteArmorResistances = new GlovedArmorSetResistance(
         "zanite",
         new ItemResistance(0.5f, 0f),
