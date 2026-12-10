@@ -10,15 +10,9 @@ import com.endlessxaura.lso_compatibilities.config.categories.NamedItemResistanc
 */
 public class DeepAetherConfig {
     public boolean enabled = true;
-    public NamedBiomeTemperature cloudBiome = new NamedBiomeTemperature("cloud", -1f);
-    public NamedBiomeTemperature aerlanvenderFieldsBiome = new NamedBiomeTemperature("aerlavender_fields", 1f);
-    public NamedBiomeTemperature aerglowForestBiome = new NamedBiomeTemperature("aerglow_forest", 0f);
-    public NamedBiomeTemperature blueAerglowForestBiome = new NamedBiomeTemperature("blue_aerglow_forest", 0f);
-    public NamedBiomeTemperature mysticAerglowForestBiome = new NamedBiomeTemperature("mystic_aerglow_forest", 0f);
-    public NamedBiomeTemperature goldenHeightsBiome = new NamedBiomeTemperature("golden_heights", 1f);
-    public NamedBiomeTemperature goldenGroveBiome = new NamedBiomeTemperature("golden_grove", 1f);
-    public NamedBiomeTemperature luminscentForestBiome = new NamedBiomeTemperature("luminescent_forest", 0f);
-    public NamedBiomeTemperature yagwoodSwampBiome = new NamedBiomeTemperature("yagroot_swamp", -1f);
+    public NamedBiomeTemperature cloudBiome = new NamedBiomeTemperature("cloud", .5f, false);
+    public NamedBiomeTemperature goldenHeightsBiome = new NamedBiomeTemperature("golden_heights", .95f, false);
+    public NamedBiomeTemperature goldenGroveBiome = new NamedBiomeTemperature("golden_grove", .95f, false);
     public GlovedArmorSetResistance skyjadeArmorResistances = new GlovedArmorSetResistance(
         "skyjade",
         new ItemResistance(0.5f, 0f),

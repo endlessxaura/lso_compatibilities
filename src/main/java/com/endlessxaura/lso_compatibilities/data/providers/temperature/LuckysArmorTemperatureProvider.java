@@ -1,4 +1,4 @@
-package com.endlessxaura.lso_compatibilities.data.providers;
+package com.endlessxaura.lso_compatibilities.data.providers.temperature;
 
 import java.util.concurrent.CompletableFuture;
 

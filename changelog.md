@@ -7,8 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- Twilight Forest mod support
+- Thirst for the food within the existing mods and Twilight Forest
+
 ### Fixed
 - The Aether's dimension now has a temperature of 13 degrees celcius.
+- Tweaking The Aether's biomes to have a little variance
+
+### Known issues
+- For some reason, the Yagroot Swamp always comes out extremely cold. This is likely a bug within Legendary Survival Overhaul or The Deep Aether, but I could find it in neither.
 
 ## [1.0.0] - 2026-12-08
 

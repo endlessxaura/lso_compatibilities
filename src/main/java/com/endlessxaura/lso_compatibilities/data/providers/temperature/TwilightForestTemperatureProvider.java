@@ -1,8 +1,9 @@
-package com.endlessxaura.lso_compatibilities.data.providers;
+package com.endlessxaura.lso_compatibilities.data.providers.temperature;
 
 import java.util.concurrent.CompletableFuture;
 
 import com.endlessxaura.lso_compatibilities.ModIds;
+import com.endlessxaura.lso_compatibilities.config.GeneralConfig;
 import com.endlessxaura.lso_compatibilities.config.TwilightForestConfig;
 
 import net.minecraft.core.HolderLookup.Provider;
@@ -19,16 +20,6 @@ public class TwilightForestTemperatureProvider extends TemperatureDataProvider {
     @Override
     public void generate(Provider arg0, ExistingFileHelper arg1) {
         TwilightForestConfig config = new TwilightForestConfig();
-
-        // World
-        config.twilightForest.apply(this);
-        config.swamp.apply(this);
-        config.fireSwamp.apply(this);
-        config.darkForest.apply(this);
-        config.darkForestCenter.apply(this);
-        config.snowyForest.apply(this);
-        config.glacier.apply(this);
-        config.thornlands.apply(this);
 
         // Armor
         config.ironwoodSet.apply(this);
@@ -48,6 +39,9 @@ public class TwilightForestTemperatureProvider extends TemperatureDataProvider {
         config.firejet.apply(this);
         config.encasedFirejet.apply(this);
         config.fieryBlock.apply(this);
+
+        // Consumables
+        GeneralConfig.hotSoupTemperature.apply(this, "moss_soup");
     }
     
 }

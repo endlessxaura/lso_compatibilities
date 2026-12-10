@@ -1,4 +1,4 @@
-package com.endlessxaura.lso_compatibilities.data.providers;
+package com.endlessxaura.lso_compatibilities.data.providers.temperature;
 
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
@@ -11,6 +11,7 @@ import javax.annotation.Nonnull;
 
 import com.endlessxaura.lso_compatibilities.ModIds;
 import com.endlessxaura.lso_compatibilities.config.AetherConfig;
+import com.endlessxaura.lso_compatibilities.config.GeneralConfig;
 
 /*
     Creates temperature data for blocks and items within Aether
@@ -27,10 +28,16 @@ public class AetherTemperatureProvider extends TemperatureDataProvider {
 
         // World
         config.aetherDimensionTemperature.apply(this);
-        config.skyrootMeadowBiome.apply(this);
-        config.skyrootGroveBiome.apply(this);
-        config.skyrootWoodlandBiome.apply(this);
-        config.skyrootForestBiome.apply(this);
+        GeneralConfig.Biome.plains.apply(
+            this,
+            "skyroot_meadow"
+        );
+        GeneralConfig.Biome.forest.apply(
+            this,
+            "skyroot_woodland", 
+            "skyroot_forest",
+            "skyroot_grove"
+        );
 
         // Blocks
         config.freezerBlock.apply(this);

@@ -1,4 +1,4 @@
-package com.endlessxaura.lso_compatibilities.data.providers;
+package com.endlessxaura.lso_compatibilities.data.providers.temperature;
 
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
@@ -11,6 +11,7 @@ import javax.annotation.Nonnull;
 
 import com.endlessxaura.lso_compatibilities.ModIds;
 import com.endlessxaura.lso_compatibilities.config.DeepAetherConfig;
+import com.endlessxaura.lso_compatibilities.config.GeneralConfig;
 
 public class DeepAetherTemperatureProvider extends TemperatureDataProvider {
 
@@ -24,15 +25,20 @@ public class DeepAetherTemperatureProvider extends TemperatureDataProvider {
 
         // Biomes
         config.cloudBiome.apply(this);
-        config.aerglowForestBiome.apply(this);
+        GeneralConfig.Biome.plains.apply(this, 
+            "aerlavender_fields"
+        );
+        GeneralConfig.Biome.forest.apply(this,
+            "aerglow_forest",
+            "blue_aerglow_forest",
+            "mystic_aerglow_forest",
+            "luminescent_forest"
+        );
+        GeneralConfig.Biome.swamp.apply(this, 
+            "yagroot_swamp"
+        );
         config.goldenGroveBiome.apply(this);
-        config.aerglowForestBiome.apply(this);
-        config.blueAerglowForestBiome.apply(this);
-        config.mysticAerglowForestBiome.apply(this);
         config.goldenHeightsBiome.apply(this);
-        config.goldenGroveBiome.apply(this);
-        config.luminscentForestBiome.apply(this);
-        config.yagwoodSwampBiome.apply(this);
 
         // Held
         config.sunCoreTemp.apply(this);
