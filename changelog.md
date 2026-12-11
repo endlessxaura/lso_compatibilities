@@ -9,9 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 - Evertyhing Is Copper mod support
+- Hexalia mod support
 
 ### Changed
 - Armor set resistances are now built using a [builder pattern](https://refactoring.guru/design-patterns/builder). This makes the code a lot more readable and extensible. However, dependent projects will need to update their configs to work with the most recent version.
+- Block temperatures also now use a builder pattern for states.
 
 ## [1.0.1] - 2026-12-10
 

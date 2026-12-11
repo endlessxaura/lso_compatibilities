@@ -132,3 +132,10 @@ This mod adds Legendary Survival Overhaul thirst and temperature data to items a
    versionRange="[${minecraft_version}-${everything_copper_version},)"
    ordering="BEFORE"
    side="BOTH"
+
+[[dependencies.${mod_id}]]
+   modId="hexalia"
+   type="optional"
+   versionRange="[${hexalia_version},)"
+   ordering="BEFORE"
+   side="BOTH"

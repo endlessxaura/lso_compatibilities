@@ -14,9 +14,14 @@ public class TwilightForestConfig {
     // Blocks
     // Make Aurora blocks cold?
     public NamedBlockTemperature smoker = new NamedBlockTemperature("smoker", 1f);
-    public NamedBlockTemperature encasedSmoker = new NamedBlockTemperature("smoker", 0f, new String[] { "active,true,1" });
-    public NamedBlockTemperature firejet = new NamedBlockTemperature("fire_jet", 0f, new String[] {"state,popping,1", "state,flame,2"});
-    public NamedBlockTemperature encasedFirejet = new NamedBlockTemperature("encased_fire_jet", 0f, new String[] {"state,popping,1", "state,flame,2"});
+    public NamedBlockTemperature encasedSmoker = new NamedBlockTemperature("smoker", 0f)
+        .withState("active", "true", 1);
+    public NamedBlockTemperature firejet = new NamedBlockTemperature("fire_jet", 0f)
+        .withState("state", "popping", 1)
+        .withState("state", "flame", 2);
+    public NamedBlockTemperature encasedFirejet = new NamedBlockTemperature("encased_fire_jet", 0f)
+        .withState("state", "popping", 1)
+        .withState("state", "flame", 2);
     public NamedBlockTemperature fieryBlock = new NamedBlockTemperature("fiery_block", 2f);
     
     // Armor    
