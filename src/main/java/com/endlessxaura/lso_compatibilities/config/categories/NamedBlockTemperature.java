@@ -15,9 +15,9 @@ public class NamedBlockTemperature extends BlockTemperature implements INamedTem
         this.blockName = blockName;
     }
 
-    public NamedBlockTemperature(String blockName, float temperature, String[] states) {
-        super(temperature, states);
-        this.blockName = blockName;
+    public NamedBlockTemperature withState(String name, String value, float temperature) {
+        super.withState(name, value, temperature);
+        return this;
     }
 
     public void apply(TemperatureDataProvider provider) {

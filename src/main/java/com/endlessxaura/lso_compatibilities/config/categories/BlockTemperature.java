@@ -1,5 +1,8 @@
 package com.endlessxaura.lso_compatibilities.config.categories;
 
+import java.util.LinkedList;
+import java.util.List;
+
 import com.endlessxaura.lso_compatibilities.config.utils.ITemperatureCategory;
 
 import sfiomn.legendarysurvivaloverhaul.api.data.builder.ITemperatureBlockData;
@@ -10,27 +13,15 @@ import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvid
 */
 public class BlockTemperature implements ITemperatureCategory {
     public float temperature;
-    public String[] states = new String[0];
+    public List<State> states = new LinkedList<State>();
 
     public BlockTemperature(float temperature) {
         this.temperature = temperature;
     }
 
-    public BlockTemperature(float temperature, String[] states) {
-        this.temperature = temperature;
-        this.states = states;
-    }
-
-    public void apply(TemperatureDataProvider provider, String blockName) {
-        if (temperature != 0) {
-            provider.block(blockName).addTemperature(provider.temperatureBlock(temperature));
-        }
-        for (int i = 0; i < states.length; i++) {
-            String[] state = states[i].split(",");
-            ITemperatureBlockData stateData = provider.temperatureBlock(Float.parseFloat(state[2]));
-            stateData.addProperty(state[0], state[1]);
-            provider.block(blockName).addTemperature(stateData);
-        }
+    public BlockTemperature withState(String name, String value, float temperature) {
+        this.states.add(new State(name, value,temperature));
+        return this;
     }
 
     public void apply(TemperatureDataProvider provider, String ... blockNames) {
@@ -39,16 +30,24 @@ public class BlockTemperature implements ITemperatureCategory {
                 provider.block(blockNames[i]).addTemperature(provider.temperatureBlock(temperature));
             }
         }
-        for (int i = 0; i < states.length; i++) {
-            for (int j = 0; i < blockNames.length; i++) {
-                String[] state = states[i].split(",");
-                float value = Float.parseFloat(state[2]);
-                if (value != 0) {
-                    ITemperatureBlockData stateData = provider.temperatureBlock(Float.parseFloat(state[2]));
-                    stateData.addProperty(state[0], state[1]);
-                    provider.block(blockNames[j]).addTemperature(stateData);
-                }
+        for (State state: states) {
+            for (String blockName : blockNames) {
+                ITemperatureBlockData stateData = provider.temperatureBlock(state.temperature);
+                stateData.addProperty(state.name, state.value);
+                provider.block(blockName).addTemperature(stateData);
             }
+        }
+    }
+
+    public static class State {
+        public String name;
+        public String value;
+        public float temperature;
+
+        public State(String stateName, String stateValue, float temperature) {
+            this.name = stateName;
+            this.value = stateValue;
+            this.temperature = temperature;
         }
     }
 }

@@ -60,7 +60,8 @@ public final class AetherConfig {
     public NamedItemResistance swetCapeResistance = new NamedItemResistance("swet_cape", 0.5f, 0.5f);
     public NamedItemResistance invisibilityCloakResistance = new NamedItemResistance("invisibility_cloak", 0.5f, 0.5f);
     public NamedItemResistance valkyrieCapeResistance = new NamedItemResistance("valkyrie_cape", 0.5f, 0.5f);
-    public NamedBlockTemperature freezerBlock = new NamedBlockTemperature("freezer", 0f, new String[] {"lit,true,-6"});
+    public NamedBlockTemperature freezerBlock = new NamedBlockTemperature("freezer", 0f)
+        .withState("lit", "true", -6);
     public NamedBlockTemperature sunAltar = new NamedBlockTemperature("sun_altar", 1f);
     public NamedItemTemperature ambrosiumTorch = new NamedItemTemperature("ambrosium_torch", 1f);
     public BlockTemperature icestoneTemperature = new BlockTemperature(-1f);

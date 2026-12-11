@@ -144,7 +144,11 @@ configurations {
 
 dependencies {
     // TODO: see if you can replace curse.maven dependencies with developer maven repos
+    localRuntime "curse.maven:appleskin-248787:7854442"
+    localRuntime "curse.maven:architectury-api-419699:9608861"
+    localRuntime "curse.maven:geckolib-388172:9939003"
     localRuntime "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"
+    
     localRuntime "com.aetherteam.aether:aether:${minecraft_version}-${aether_version}-neoforge"
     localRuntime "io.wispforest:accessories-neoforge:${accessories_version}+${minecraft_version}" 
     localRuntime "curse.maven:deep-aether-852465:7843283"
@@ -154,8 +158,6 @@ dependencies {
     localRuntime "curse.maven:the-twilight-forest-227639:7797302"
     localRuntime "curse.maven:everythingcopper-579545:6958511"
     localRuntime "curse.maven:hexalia-962878:9819891"
-    localRuntime "curse.maven:architectury-api-419699:9608861"
-    localRuntime "curse.maven:geckolib-388172:9939003"
 
     implementation "net.neoforged:neoforge:${neo_version_range}"
     implementation "curse.maven:legendary-survival-overhaul-840254:8597620"
