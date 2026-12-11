@@ -65,5 +65,10 @@ public class GeneralConfig {
             .withPiece(StandardNames.Chestplate, 0, 1f)
             .withPiece(StandardNames.Leggings, 0, 1f)
             .withPiece(StandardNames.Boots, 0, 0.5f);
+        public static ArmorSetResistance snow =  new ArmorSetResistance()
+            .withPiece(StandardNames.Helmet, 1.5f, 0f)
+            .withPiece(StandardNames.Chestplate, 3f, 0f)
+            .withPiece(StandardNames.Leggings, 2.5f, 0f)
+            .withPiece(StandardNames.Boots, .5f, 0f);
     }
 }

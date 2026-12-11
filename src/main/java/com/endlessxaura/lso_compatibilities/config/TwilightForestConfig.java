@@ -7,6 +7,7 @@ import com.endlessxaura.lso_compatibilities.config.categories.NamedItemResistanc
 
 /*
     Provides compatibility between LSO and The Twilight Forest.
+    Note: these are custom values. Some values are drawn from the General Config.
 */
 public class TwilightForestConfig {
 
@@ -42,18 +43,6 @@ public class TwilightForestConfig {
         .withPiece(StandardNames.Chestplate, 2f, 1f)
         .withPiece(StandardNames.Leggings, 2f, 1f)
         .withPiece(StandardNames.Boots, 1f, .5f);
-
-    public NamedArmorSetResistance arcticSet = new NamedArmorSetResistance("arctic")
-        .withPiece(StandardNames.Helmet, 1.5f, 0f)
-        .withPiece(StandardNames.Chestplate, 3f, 0f)
-        .withPiece(StandardNames.Leggings, 2.5f, 0f)
-        .withPiece(StandardNames.Boots, .5f, 0f);
-
-    public NamedArmorSetResistance yetiSet = new NamedArmorSetResistance("yeti")
-        .withPiece(StandardNames.Helmet, 1.5f, 0f)
-        .withPiece(StandardNames.Chestplate, 3f, 0f)
-        .withPiece(StandardNames.Leggings, 2.5f, 0f)
-        .withPiece(StandardNames.Boots, .5f, 0f);
 
     public NamedArmorSetResistance phantomSet = new NamedArmorSetResistance("phantom")
         .withPiece(StandardNames.Helmet, 0f, 0.5f)
