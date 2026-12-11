@@ -9,11 +9,23 @@ import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvid
     e.g. material = zanite -> zanite_helmet, zanite_chestplate, zanite_leggings, and zanite_boots. 
 */
 public class NamedArmorSetResistance extends ArmorSetResistance implements INamedTemperatureCategory {
-    public String material;
+    private String material;
 
-    public NamedArmorSetResistance(String material, ItemResistance helmet, ItemResistance chestplate, ItemResistance leggings, ItemResistance boots) {
-        super(helmet, chestplate, leggings, boots);
+    public NamedArmorSetResistance(String material) {
+        super();
         this.material = material;
+    }
+
+    public NamedArmorSetResistance withPiece(String name, float cold, float heat) {
+        super.withPiece(name, cold, heat);
+        return this;
+    }
+
+    /*
+        Returns the material for this armor set
+    */
+    public String getMaterial() {
+        return material;
     }
 
     /*

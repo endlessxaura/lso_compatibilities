@@ -1,5 +1,6 @@
 package com.endlessxaura.lso_compatibilities.config;
 
+import com.endlessxaura.lso_compatibilities.StandardNames;
 import com.endlessxaura.lso_compatibilities.config.categories.ArmorSetResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.BiomeTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.ConsumableTemperature;
@@ -60,11 +61,10 @@ public class GeneralConfig {
 
     // Use these to emulate LSO's base armor values
     public static class Armor {
-        public static ArmorSetResistance iron = new ArmorSetResistance(
-            new ItemResistance(0, .5f), 
-            new ItemResistance(0, 1),
-            new ItemResistance(0, 1), 
-            new ItemResistance(0, .5f)
-        );
+        public static ArmorSetResistance iron = new ArmorSetResistance()
+            .withPiece(StandardNames.Helmet, 0, .5f)
+            .withPiece(StandardNames.Chestplate, 0, 1f)
+            .withPiece(StandardNames.Leggings, 0, 1f)
+            .withPiece(StandardNames.Boots, 0, 0.5f);
     }
 }
