@@ -26,8 +26,8 @@ public class TwilightForestTemperatureProvider extends TemperatureDataProvider {
         config.steeleafSet.apply(this);
         config.knightmetalSet.apply(this);
         config.fierySet.apply(this);
-        config.arcticSet.apply(this);
-        config.yetiSet.apply(this);
+        GeneralConfig.Armor.snow.apply(this, "arctic");
+        GeneralConfig.Armor.snow.apply(this, "yeti");
         config.phantomSet.apply(this);
         config.nagaSet.apply(this);
         config.mysticCrown.apply(this);

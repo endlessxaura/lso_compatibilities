@@ -1,9 +1,7 @@
 package com.endlessxaura.lso_compatibilities.config;
 
+import com.endlessxaura.lso_compatibilities.config.categories.NamedArmorSetResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemResistance;
-import com.endlessxaura.lso_compatibilities.config.utils.INamedTemperatureCategory;
-
-import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvider;
 
 /*
     Provides compatibility between LSO and Lucky's Wardrobe
@@ -30,109 +28,39 @@ public class LuckysWardrobeConfig {
     public NamedItemResistance chitonResistance = new NamedItemResistance("chiton", 0f, 0f);
     public NamedItemResistance masonsApronResistance = new NamedItemResistance("masons_apron", 0f, 0f);
     public NamedItemResistance woolVestResistance = new NamedItemResistance("wool_vest", .5f, 0f);
-    public TaigaSetResistances taigaSetResistances = new TaigaSetResistances();
-    public SnowySetResistances snowySetResistances = new SnowySetResistances();
-    public SavannaSetResistances savannaSetResistances = new SavannaSetResistances();
-    public SwampySetResistances swampySetResistances = new SwampySetResistances();
-    public JungleSetResistances jungleSetResistances = new JungleSetResistances();
-    public DesertSetResistances desertSetResistances = new DesertSetResistances();
-    public EntertainersSetResistances entertainersSetResistances = new EntertainersSetResistances();
-
-    public static class TaigaSetResistances implements INamedTemperatureCategory {
-        public NamedItemResistance hood = new NamedItemResistance("taiga_hood", 1.5f, 0);
-        public NamedItemResistance coat = new NamedItemResistance("taiga_coat", 3f, 0);
-        public NamedItemResistance pants = new NamedItemResistance("taiga_pants", 2.5f, 0);
-        public NamedItemResistance boots = new NamedItemResistance("taiga_boots", .5f, 0);
-
-        public void apply(TemperatureDataProvider provider) {
-            hood.apply(provider);
-            coat.apply(provider);
-            pants.apply(provider);
-            boots.apply(provider);
-        }
-    }
-    
-    public static class SnowySetResistances implements INamedTemperatureCategory {
-        public NamedItemResistance hat = new NamedItemResistance("snowy_hat", 1.5f, 0);
-        public NamedItemResistance hood = new NamedItemResistance("snowy_hood", 1.5f, 0);
-        public NamedItemResistance coat = new NamedItemResistance("snowy_coat", 3f, 0);
-        public NamedItemResistance pants = new NamedItemResistance("snowy_pants", 2.5f, 0);
-        public NamedItemResistance boots = new NamedItemResistance("snowy_boots", .5f, 0);
-
-        public void apply(TemperatureDataProvider provider) {
-            hat.apply(provider);
-            hood.apply(provider);
-            coat.apply(provider);
-            pants.apply(provider);
-            boots.apply(provider);
-        }
-    }
-    
-    public static class SavannaSetResistances implements INamedTemperatureCategory {
-        public NamedItemResistance crown = new NamedItemResistance("savanna_floral_crown", 0f, 1.5f);
-        public NamedItemResistance robe = new NamedItemResistance("savanna_robe", 0f, 3f);
-        public NamedItemResistance pants = new NamedItemResistance("savanna_pants", 0f, 2.5f);
-        public NamedItemResistance sandals = new NamedItemResistance("savanna_sandals", 0f, .5f);
-
-        public void apply(TemperatureDataProvider provider) {
-            crown.apply(provider);
-            robe.apply(provider);
-            pants.apply(provider);
-            sandals.apply(provider);
-        }
-    }
-    
-    public static class SwampySetResistances implements INamedTemperatureCategory {
-        public NamedItemResistance hat = new NamedItemResistance("swampy_hat", 0f, 1.5f);
-        public NamedItemResistance robe = new NamedItemResistance("swampy_robe", 0f, 3f);
-        public NamedItemResistance pants = new NamedItemResistance("swampy_pants", 0f, 2.5f);
-        public NamedItemResistance shoes = new NamedItemResistance("swampy_shoes", 0f, .5f);
-
-        public void apply(TemperatureDataProvider provider) {
-            hat.apply(provider);
-            robe.apply(provider);
-            pants.apply(provider);
-            shoes.apply(provider);
-        }
-    }
-    
-    public static class JungleSetResistances implements INamedTemperatureCategory {
-        public NamedItemResistance robe = new NamedItemResistance("jungle_robe", 0f, 3f);
-        public NamedItemResistance pants = new NamedItemResistance("jungle_pants", 0f, 2.5f);
-        public NamedItemResistance sandals = new NamedItemResistance("jungle_sandals", 0f, .5f);
-
-        public void apply(TemperatureDataProvider provider) {
-            robe.apply(provider);
-            pants.apply(provider);
-            sandals.apply(provider);
-        }
-    }
-    
-    public static class DesertSetResistances implements INamedTemperatureCategory {
-        public NamedItemResistance hat = new NamedItemResistance("desert_hat", 0f, 1.5f);
-        public NamedItemResistance robe = new NamedItemResistance("desert_robe", 0f, 3f);
-        public NamedItemResistance pants = new NamedItemResistance("desert_pants", 0f, 2.5f);
-        public NamedItemResistance sandals = new NamedItemResistance("desert_sandals", 0f, .5f);
-
-        public void apply(TemperatureDataProvider provider) {
-            hat.apply(provider);
-            robe.apply(provider);
-            pants.apply(provider);
-            sandals.apply(provider);
-        }
-    }
-    
-    public static class EntertainersSetResistances implements INamedTemperatureCategory {
-        public NamedItemResistance hat = new NamedItemResistance("entertainers_hat", .5f, .5f);
-        public NamedItemResistance shirt = new NamedItemResistance("entertainers_shirt", 1f, 1f);
-        public NamedItemResistance pants = new NamedItemResistance("entertainers_pants", 1f, 1f);
-        public NamedItemResistance shoes = new NamedItemResistance("entertainers_shoes", .5f, .5f);
-
-        public void apply(TemperatureDataProvider provider) {
-            hat.apply(provider);
-            shirt.apply(provider);
-            pants.apply(provider);
-            shoes.apply(provider);
-        }
-    }
+    public NamedArmorSetResistance taigaSetResistances = new NamedArmorSetResistance("taiga")
+        .withPiece("hood", 1.5f, 0)
+        .withPiece("coat", 3f, 0)
+        .withPiece("pants", 2.5f, 0)
+        .withPiece("boots", .5f, 0);
+    public NamedArmorSetResistance snowySetResistances = new NamedArmorSetResistance("snowy")
+        .withPiece("hat", 1.5f, 0)
+        .withPiece("hood", 1.5f, 0)
+        .withPiece("coat", 3f, 0)
+        .withPiece("pants", 2.5f, 0)
+        .withPiece("boots", .5f, 0);
+    public NamedArmorSetResistance savannaSetResistances = new NamedArmorSetResistance("savanna")
+        .withPiece("floral_crown", 0f, 1.5f)
+        .withPiece("robe", 0f, 3f)
+        .withPiece("pants", 0f, 2.5f)
+        .withPiece("sandals", 0f, .5f);
+    public NamedArmorSetResistance swampySetResistances = new NamedArmorSetResistance("swampy")
+        .withPiece("hat", 0, 1.5f)
+        .withPiece("robe", 0, 3f)
+        .withPiece("pants", 0, 2.5f)
+        .withPiece("shoes", 0, .5f);
+    public NamedArmorSetResistance jungleSetResistances = new NamedArmorSetResistance("jungle")
+        .withPiece("robe", 0, 3f)
+        .withPiece("pants", 0, 2.5f)
+        .withPiece("sandals", 0, .5f);
+    public NamedArmorSetResistance desertSetResistances = new NamedArmorSetResistance("desert")
+        .withPiece("hat", 0, 1.5f)
+        .withPiece("robe", 0, 3f)
+        .withPiece("pants", 0, 2.5f)
+        .withPiece("sandals", 0, .5f);
+    public NamedArmorSetResistance entertainersSetResistances = new NamedArmorSetResistance("entertainers")
+        .withPiece("hat", .5f, .5f)
+        .withPiece("shirt", 1f, 1f)
+        .withPiece("pants", 1f, 1f)
+        .withPiece("shoes", .5f, .5f);
 }

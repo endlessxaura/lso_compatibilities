@@ -1,10 +1,10 @@
 package com.endlessxaura.lso_compatibilities.config;
 
+import com.endlessxaura.lso_compatibilities.StandardNames;
 import com.endlessxaura.lso_compatibilities.config.categories.ArmorSetResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.BiomeTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.ConsumableTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.ConsumableThirst;
-import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
 
 import sfiomn.legendarysurvivaloverhaul.api.temperature.TemporaryModifierGroupEnum;
 import sfiomn.legendarysurvivaloverhaul.registry.MobEffectRegistry;
@@ -60,11 +60,15 @@ public class GeneralConfig {
 
     // Use these to emulate LSO's base armor values
     public static class Armor {
-        public static ArmorSetResistance iron = new ArmorSetResistance(
-            new ItemResistance(0, .5f), 
-            new ItemResistance(0, 1),
-            new ItemResistance(0, 1), 
-            new ItemResistance(0, .5f)
-        );
+        public static ArmorSetResistance iron = new ArmorSetResistance()
+            .withPiece(StandardNames.Helmet, 0, .5f)
+            .withPiece(StandardNames.Chestplate, 0, 1f)
+            .withPiece(StandardNames.Leggings, 0, 1f)
+            .withPiece(StandardNames.Boots, 0, 0.5f);
+        public static ArmorSetResistance snow =  new ArmorSetResistance()
+            .withPiece(StandardNames.Helmet, 1.5f, 0f)
+            .withPiece(StandardNames.Chestplate, 3f, 0f)
+            .withPiece(StandardNames.Leggings, 2.5f, 0f)
+            .withPiece(StandardNames.Boots, .5f, 0f);
     }
 }

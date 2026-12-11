@@ -1,9 +1,10 @@
 package com.endlessxaura.lso_compatibilities.config;
+import com.endlessxaura.lso_compatibilities.StandardNames;
 import com.endlessxaura.lso_compatibilities.config.categories.BlockTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
+import com.endlessxaura.lso_compatibilities.config.categories.NamedArmorSetResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedBlockTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedDimensionTemperature;
-import com.endlessxaura.lso_compatibilities.config.categories.NamedGlovedArmorSetResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemTemperature;
 
@@ -12,54 +13,42 @@ import com.endlessxaura.lso_compatibilities.config.categories.NamedItemTemperatu
 */
 public final class AetherConfig {
     public NamedDimensionTemperature aetherDimensionTemperature = new NamedDimensionTemperature("the_aether", 13f);
-    public NamedGlovedArmorSetResistance zaniteArmorResistances = new NamedGlovedArmorSetResistance(
-        "zanite",
-        new ItemResistance(0.5f, 0f),
-        new ItemResistance(1f, 0f),
-        new ItemResistance(1f, 0f),
-        new ItemResistance(0.5f, 0f),
-        new ItemResistance(0.25f, 0f)
-    );
-    public NamedGlovedArmorSetResistance gravititeArmorResistances = new NamedGlovedArmorSetResistance(
-        "gravitite",
-        new ItemResistance(0.5f, 0f),
-        new ItemResistance(1f, 0f),
-        new ItemResistance(1f, 0f),
-        new ItemResistance(0.5f, 0f),
-        new ItemResistance(0.25f, 0f)
-    );
-    public NamedGlovedArmorSetResistance neptuneArmorResistances = new NamedGlovedArmorSetResistance(
-        "neptune",
-        new ItemResistance(1f, 0f),
-        new ItemResistance(2f, 0f),
-        new ItemResistance(2f, 0f),
-        new ItemResistance(1f, 0f),
-        new ItemResistance(0.5f, 0f)
-    );
-    public NamedGlovedArmorSetResistance valkyrieArmorResistances = new NamedGlovedArmorSetResistance(
-        "valkyrie",
-        new ItemResistance(0.5f, 0.5f),
-        new ItemResistance(1.5f, 1.5f),
-        new ItemResistance(1f, 1f),
-        new ItemResistance(0.5f, 0.5f),
-        new ItemResistance(0.25f, 0.25f)
-    );
-    public NamedGlovedArmorSetResistance phoenixArmorResistances = new NamedGlovedArmorSetResistance(
-        "phoenix",
-        new ItemResistance(0.5f, 1f),
-        new ItemResistance(1f, 2f),
-        new ItemResistance(1f, 2f),
-        new ItemResistance(0.5f, 1f),
-        new ItemResistance(0.25f, 0.5f)
-    );
-    public NamedGlovedArmorSetResistance obsidianArmorResistances = new NamedGlovedArmorSetResistance(
-        "obsidian",
-        new ItemResistance(0.5f, 1f),
-        new ItemResistance(1f, 2f),
-        new ItemResistance(1f, 2f),
-        new ItemResistance(0.5f, 1f),
-        new ItemResistance(0.25f, 0.5f)
-    );
+    public NamedArmorSetResistance zaniteArmorResistances = new NamedArmorSetResistance("zanite")
+        .withPiece(StandardNames.Helmet, .5f, 0f)
+        .withPiece(StandardNames.Chestplate, 1f, 0f)
+        .withPiece(StandardNames.Leggings, 1f, 0f)
+        .withPiece(StandardNames.Boots, .5f, 0f)
+        .withPiece(StandardNames.Gloves, .25f, 0f);
+    public NamedArmorSetResistance gravititeArmorResistances = new NamedArmorSetResistance("gravitite")
+        .withPiece(StandardNames.Helmet, .5f, 0f)
+        .withPiece(StandardNames.Chestplate, 1f, 0f)
+        .withPiece(StandardNames.Leggings, 1f, 0f)
+        .withPiece(StandardNames.Boots, .5f, 0f)
+        .withPiece(StandardNames.Gloves, .25f, 0f);
+    public NamedArmorSetResistance neptuneArmorResistances = new NamedArmorSetResistance("neptune")
+        .withPiece(StandardNames.Helmet, 1f, 0f)
+        .withPiece(StandardNames.Chestplate, 2f, 0f)
+        .withPiece(StandardNames.Leggings, 2f, 0f)
+        .withPiece(StandardNames.Boots, 1f, 0f)
+        .withPiece(StandardNames.Gloves, .5f, 0f);
+    public NamedArmorSetResistance valkyrieArmorResistances = new NamedArmorSetResistance("valkyrie")
+        .withPiece(StandardNames.Helmet, .5f, .5f)
+        .withPiece(StandardNames.Chestplate, 1.5f, 1.5f)
+        .withPiece(StandardNames.Leggings, 1f, 1f)
+        .withPiece(StandardNames.Boots, .5f, .5f)
+        .withPiece(StandardNames.Gloves, .25f, .25f);
+    public NamedArmorSetResistance phoenixArmorResistances = new NamedArmorSetResistance("phoenix")
+        .withPiece(StandardNames.Helmet, .5f, 1f)
+        .withPiece(StandardNames.Chestplate, 1f, 2f)
+        .withPiece(StandardNames.Leggings, 1f, 2f)
+        .withPiece(StandardNames.Boots, .5f, 1f)
+        .withPiece(StandardNames.Gloves, .25f, .5f);
+    public NamedArmorSetResistance obsidianArmorResistances = new NamedArmorSetResistance("obsidian")
+        .withPiece(StandardNames.Helmet, .5f, 1f)
+        .withPiece(StandardNames.Chestplate, 1f, 2f)
+        .withPiece(StandardNames.Leggings, 1f, 2f)
+        .withPiece(StandardNames.Boots, .5f, 1f)
+        .withPiece(StandardNames.Gloves, .25f, .5f);
     public NamedItemResistance leatherGloveResistances = new NamedItemResistance("leather_gloves", 0.25f, 0);
     public NamedItemResistance ironGloveResistances = new NamedItemResistance("iron_gloves", 0f, 0.25f);
     public NamedItemResistance goldenGloveResistances = new NamedItemResistance("golden_gloves", 0.25f, 0f);
