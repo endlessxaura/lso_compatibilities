@@ -1,6 +1,6 @@
 package com.endlessxaura.lso_compatibilities.config;
 
-import com.endlessxaura.lso_compatibilities.config.categories.ArmorSetResistance;
+import com.endlessxaura.lso_compatibilities.config.categories.NamedArmorSetResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedBlockTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemResistance;
@@ -22,7 +22,7 @@ public class TwilightForestConfig {
     public NamedBlockTemperature fieryBlock = new NamedBlockTemperature("fiery_block", 2f);
     
     // Armor    
-    public ArmorSetResistance ironwoodSet = new ArmorSetResistance(
+    public NamedArmorSetResistance ironwoodSet = new NamedArmorSetResistance(
         "ironwood", 
         new ItemResistance(.5f, .5f), 
         new ItemResistance(1, 1),
@@ -30,7 +30,7 @@ public class TwilightForestConfig {
         new ItemResistance(.5f, .5f)
     );
 
-    public ArmorSetResistance steeleafSet = new ArmorSetResistance(
+    public NamedArmorSetResistance steeleafSet = new NamedArmorSetResistance(
         "steeleaf", 
         new ItemResistance(0, 1f), 
         new ItemResistance(0, 1.5f), 
@@ -38,7 +38,7 @@ public class TwilightForestConfig {
         new ItemResistance(0, .5f)
     );
 
-    public ArmorSetResistance knightmetalSet = new ArmorSetResistance(
+    public NamedArmorSetResistance knightmetalSet = new NamedArmorSetResistance(
         "knightmetal", 
         new ItemResistance(0, .5f), 
         new ItemResistance(0, 1.5f),
@@ -46,7 +46,7 @@ public class TwilightForestConfig {
         new ItemResistance(0, .5f)
     );
 
-    public ArmorSetResistance fierySet = new ArmorSetResistance(
+    public NamedArmorSetResistance fierySet = new NamedArmorSetResistance(
         "fiery",
         new ItemResistance( 1f, 0.5f),
         new ItemResistance(2f, 1f),
@@ -54,7 +54,7 @@ public class TwilightForestConfig {
         new ItemResistance(1f, .5f)
     );
 
-    public ArmorSetResistance arcticSet = new ArmorSetResistance(
+    public NamedArmorSetResistance arcticSet = new NamedArmorSetResistance(
         "arctic", 
         new ItemResistance(1.5f, 0),
         new ItemResistance(3f, 0),
@@ -62,7 +62,7 @@ public class TwilightForestConfig {
         new ItemResistance(.5f, 0)
     );
 
-    public ArmorSetResistance yetiSet = new ArmorSetResistance(
+    public NamedArmorSetResistance yetiSet = new NamedArmorSetResistance(
         "yeti", 
         new ItemResistance(1.5f, 0),
         new ItemResistance(3f, 0),
@@ -70,7 +70,7 @@ public class TwilightForestConfig {
         new ItemResistance(.5f, 0)
     );
 
-    public ArmorSetResistance phantomSet = new ArmorSetResistance(
+    public NamedArmorSetResistance phantomSet = new NamedArmorSetResistance(
         "phantom", 
         new ItemResistance(0, .5f), 
         new ItemResistance(0, 1.5f),
@@ -78,7 +78,7 @@ public class TwilightForestConfig {
         new ItemResistance(0, .5f)
     );
 
-    public ArmorSetResistance nagaSet = new ArmorSetResistance(
+    public NamedArmorSetResistance nagaSet = new NamedArmorSetResistance(
         "naga", 
         new ItemResistance(0, 1f),
         new ItemResistance(0, 2f),

@@ -125,3 +125,10 @@ This mod adds Legendary Survival Overhaul thirst and temperature data to items a
    versionRange="[${twilight_forest_version},)"
    ordering="BEFORE"
    side="BOTH"
+
+[[dependencies.${mod_id}]]
+   modId="everythingcopper"
+   type="optional"
+   versionRange="[${minecraft_version}-${everything_copper_version},)"
+   ordering="BEFORE"
+   side="BOTH"

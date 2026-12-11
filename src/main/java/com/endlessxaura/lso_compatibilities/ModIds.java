@@ -6,4 +6,5 @@ public final class ModIds {
     public static final String LuckysArmory = "luckysarmory";
     public static final String LuckysWardrobe = "luckyswardrobe";
     public static final String TwilightForest = "twilightforest";
+    public static final String EverythingCopper = "everythingcopper";
 }

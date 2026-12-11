@@ -1,8 +1,8 @@
 package com.endlessxaura.lso_compatibilities.config;
 
-import com.endlessxaura.lso_compatibilities.config.categories.GlovedArmorSetResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedBiomeTemperature;
+import com.endlessxaura.lso_compatibilities.config.categories.NamedGlovedArmorSetResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemResistance;
 
 /*
@@ -13,7 +13,7 @@ public class DeepAetherConfig {
     public NamedBiomeTemperature cloudBiome = new NamedBiomeTemperature("cloud", .5f, false);
     public NamedBiomeTemperature goldenHeightsBiome = new NamedBiomeTemperature("golden_heights", .95f, false);
     public NamedBiomeTemperature goldenGroveBiome = new NamedBiomeTemperature("golden_grove", .95f, false);
-    public GlovedArmorSetResistance skyjadeArmorResistances = new GlovedArmorSetResistance(
+    public NamedGlovedArmorSetResistance skyjadeArmorResistances = new NamedGlovedArmorSetResistance(
         "skyjade",
         new ItemResistance(0.5f, 0f),
         new ItemResistance(1f, 0f),
@@ -21,7 +21,7 @@ public class DeepAetherConfig {
         new ItemResistance(0.5f, 0f),
         new ItemResistance(0.25f, 0f)
     );
-    public GlovedArmorSetResistance stratusArmorResistances = new GlovedArmorSetResistance(
+    public NamedGlovedArmorSetResistance stratusArmorResistances = new NamedGlovedArmorSetResistance(
         "stratus",
         new ItemResistance(1f, 0.5f),
         new ItemResistance(2f, 1f),
@@ -29,7 +29,7 @@ public class DeepAetherConfig {
         new ItemResistance(1f, 0.5f),
         new ItemResistance(0.5f, 0.25f)
     );
-    public GlovedArmorSetResistance stormforgedArmorResistances = new GlovedArmorSetResistance(
+    public NamedGlovedArmorSetResistance stormforgedArmorResistances = new NamedGlovedArmorSetResistance(
         "stormforged",
         new ItemResistance(0.5f, 0.5f),
         new ItemResistance(1.5f, 1.5f),

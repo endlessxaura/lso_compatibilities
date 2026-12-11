@@ -1,8 +1,10 @@
 package com.endlessxaura.lso_compatibilities.config;
 
+import com.endlessxaura.lso_compatibilities.config.categories.ArmorSetResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.BiomeTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.ConsumableTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.ConsumableThirst;
+import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
 
 import sfiomn.legendarysurvivaloverhaul.api.temperature.TemporaryModifierGroupEnum;
 import sfiomn.legendarysurvivaloverhaul.registry.MobEffectRegistry;
@@ -27,7 +29,7 @@ public class GeneralConfig {
     public static ConsumableThirst dirtyWater = new ConsumableThirst(3, 0)
         .withEffect(new ConsumableThirst.OnConsume(MobEffectRegistry.THIRST.get(), 300, .75f));
 
-    // Use these for emulate minecraft biomes
+    // Use these to emulate minecraft biomes
     public static class Biome {
         public static BiomeTemperature ocean = new BiomeTemperature(.5f, false);
         public static BiomeTemperature frozenOcean = new BiomeTemperature(0f, false);
@@ -54,5 +56,15 @@ public class GeneralConfig {
         public static BiomeTemperature desert = new BiomeTemperature(2f, true);
         public static BiomeTemperature savannah = new BiomeTemperature(2f, true);
         public static BiomeTemperature badlands = new BiomeTemperature(2f, false);
+    }
+
+    // Use these to emulate LSO's base armor values
+    public static class Armor {
+        public static ArmorSetResistance iron = new ArmorSetResistance(
+            new ItemResistance(0, .5f), 
+            new ItemResistance(0, 1),
+            new ItemResistance(0, 1), 
+            new ItemResistance(0, .5f)
+        );
     }
 }
