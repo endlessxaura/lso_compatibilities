@@ -33,7 +33,7 @@ This mod would not be possible without these wonderful creators:
 
 And of course, all of the mods this has compatibility with deserve your support:
 - [The Aether Team](https://www.curseforge.com/members/theaetherteam/projects), for such a beautiful mod
-- [TeamTwilight], for the most popular dimension mod in Minecraft
+- [TeamTwilight](https://github.com/TeamTwilight), for the most popular dimension mod in Minecraft
 - [Team Razor](https://www.curseforge.com/members/teamrazor/projects), creators of the Deep Aether
 - [LuckyOwl](https://www.curseforge.com/members/luckyowl/projects), who makes some lovely Vanilla+ mods
 - [LobsertJohn](https://www.curseforge.com/members/lobsterjonn/projects) with a slew of small QOL mods
