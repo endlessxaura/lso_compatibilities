@@ -1,9 +1,9 @@
 package com.endlessxaura.lso_compatibilities.config;
-import com.endlessxaura.lso_compatibilities.config.categories.GlovedArmorSetResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.BlockTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedBlockTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedDimensionTemperature;
+import com.endlessxaura.lso_compatibilities.config.categories.NamedGlovedArmorSetResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemTemperature;
 
@@ -12,7 +12,7 @@ import com.endlessxaura.lso_compatibilities.config.categories.NamedItemTemperatu
 */
 public final class AetherConfig {
     public NamedDimensionTemperature aetherDimensionTemperature = new NamedDimensionTemperature("the_aether", 13f);
-    public GlovedArmorSetResistance zaniteArmorResistances = new GlovedArmorSetResistance(
+    public NamedGlovedArmorSetResistance zaniteArmorResistances = new NamedGlovedArmorSetResistance(
         "zanite",
         new ItemResistance(0.5f, 0f),
         new ItemResistance(1f, 0f),
@@ -20,7 +20,7 @@ public final class AetherConfig {
         new ItemResistance(0.5f, 0f),
         new ItemResistance(0.25f, 0f)
     );
-    public GlovedArmorSetResistance gravititeArmorResistances = new GlovedArmorSetResistance(
+    public NamedGlovedArmorSetResistance gravititeArmorResistances = new NamedGlovedArmorSetResistance(
         "gravitite",
         new ItemResistance(0.5f, 0f),
         new ItemResistance(1f, 0f),
@@ -28,7 +28,7 @@ public final class AetherConfig {
         new ItemResistance(0.5f, 0f),
         new ItemResistance(0.25f, 0f)
     );
-    public GlovedArmorSetResistance neptuneArmorResistances = new GlovedArmorSetResistance(
+    public NamedGlovedArmorSetResistance neptuneArmorResistances = new NamedGlovedArmorSetResistance(
         "neptune",
         new ItemResistance(1f, 0f),
         new ItemResistance(2f, 0f),
@@ -36,7 +36,7 @@ public final class AetherConfig {
         new ItemResistance(1f, 0f),
         new ItemResistance(0.5f, 0f)
     );
-    public GlovedArmorSetResistance valkyrieArmorResistances = new GlovedArmorSetResistance(
+    public NamedGlovedArmorSetResistance valkyrieArmorResistances = new NamedGlovedArmorSetResistance(
         "valkyrie",
         new ItemResistance(0.5f, 0.5f),
         new ItemResistance(1.5f, 1.5f),
@@ -44,7 +44,7 @@ public final class AetherConfig {
         new ItemResistance(0.5f, 0.5f),
         new ItemResistance(0.25f, 0.25f)
     );
-    public GlovedArmorSetResistance phoenixArmorResistances = new GlovedArmorSetResistance(
+    public NamedGlovedArmorSetResistance phoenixArmorResistances = new NamedGlovedArmorSetResistance(
         "phoenix",
         new ItemResistance(0.5f, 1f),
         new ItemResistance(1f, 2f),
@@ -52,7 +52,7 @@ public final class AetherConfig {
         new ItemResistance(0.5f, 1f),
         new ItemResistance(0.25f, 0.5f)
     );
-    public GlovedArmorSetResistance obsidianArmorResistances = new GlovedArmorSetResistance(
+    public NamedGlovedArmorSetResistance obsidianArmorResistances = new NamedGlovedArmorSetResistance(
         "obsidian",
         new ItemResistance(0.5f, 1f),
         new ItemResistance(1f, 2f),
