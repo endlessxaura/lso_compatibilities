@@ -153,6 +153,9 @@ dependencies {
     localRuntime "curse.maven:luckys-wardrobe-968067:6664255"
     localRuntime "curse.maven:the-twilight-forest-227639:7797302"
     localRuntime "curse.maven:everythingcopper-579545:6958511"
+    localRuntime "curse.maven:hexalia-962878:9819891"
+    localRuntime "curse.maven:architectury-api-419699:9608861"
+    localRuntime "curse.maven:geckolib-388172:9939003"
 
     implementation "net.neoforged:neoforge:${neo_version_range}"
     implementation "curse.maven:legendary-survival-overhaul-840254:8597620"
@@ -177,7 +180,8 @@ var generateModMetadata = tasks.register("generateModMetadata", ProcessResources
             luckys_armory_version       : luckys_armory_version,
             luckys_wardrobe_version     : luckys_wardrobe_version,
             twilight_forest_version     : twilight_forest_version,
-            everything_copper_version   : everything_copper_version
+            everything_copper_version   : everything_copper_version,
+            hexalia_version             : hexalia_version
     ]
     inputs.properties replaceProperties
     expand replaceProperties
