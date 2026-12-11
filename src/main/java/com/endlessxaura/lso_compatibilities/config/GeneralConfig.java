@@ -5,7 +5,6 @@ import com.endlessxaura.lso_compatibilities.config.categories.ArmorSetResistance
 import com.endlessxaura.lso_compatibilities.config.categories.BiomeTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.ConsumableTemperature;
 import com.endlessxaura.lso_compatibilities.config.categories.ConsumableThirst;
-import com.endlessxaura.lso_compatibilities.config.categories.ItemResistance;
 
 import sfiomn.legendarysurvivaloverhaul.api.temperature.TemporaryModifierGroupEnum;
 import sfiomn.legendarysurvivaloverhaul.registry.MobEffectRegistry;

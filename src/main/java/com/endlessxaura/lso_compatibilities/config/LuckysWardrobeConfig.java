@@ -2,9 +2,6 @@ package com.endlessxaura.lso_compatibilities.config;
 
 import com.endlessxaura.lso_compatibilities.config.categories.NamedArmorSetResistance;
 import com.endlessxaura.lso_compatibilities.config.categories.NamedItemResistance;
-import com.endlessxaura.lso_compatibilities.config.utils.INamedTemperatureCategory;
-
-import sfiomn.legendarysurvivaloverhaul.api.data.providers.TemperatureDataProvider;
 
 /*
     Provides compatibility between LSO and Lucky's Wardrobe
