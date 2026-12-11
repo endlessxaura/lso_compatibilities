@@ -152,6 +152,7 @@ dependencies {
     localRuntime "curse.maven:luckys-armory-1007669:6588279"
     localRuntime "curse.maven:luckys-wardrobe-968067:6664255"
     localRuntime "curse.maven:the-twilight-forest-227639:7797302"
+    localRuntime "curse.maven:everythingcopper-579545:6958511"
 
     implementation "net.neoforged:neoforge:${neo_version_range}"
     implementation "curse.maven:legendary-survival-overhaul-840254:8597620"
@@ -161,21 +162,22 @@ dependencies {
 // A missing property will result in an error. Properties are expanded using ${} Groovy notation.
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
     var replaceProperties = [
-            minecraft_version      : minecraft_version,
-            minecraft_version_range: minecraft_version_range,
-            neo_version_range      : neo_version_range,
-            loader_version_range   : loader_version_range,
-            mod_id                 : mod_id,
-            mod_name               : mod_name,
-            mod_license            : mod_license,
-            mod_authors            : mod_authors,
-            mod_version            : mod_version,
-            aether_version         : aether_version,
-            deep_aether_version    : deep_aether_version,
-            lso_version            : lso_version,
-            luckys_armory_version  : luckys_armory_version,
-            luckys_wardrobe_version: luckys_wardrobe_version,
-            twilight_forest_version: twilight_forest_version
+            minecraft_version           : minecraft_version,
+            minecraft_version_range     : minecraft_version_range,
+            neo_version_range           : neo_version_range,
+            loader_version_range        : loader_version_range,
+            mod_id                      : mod_id,
+            mod_name                    : mod_name,
+            mod_license                 : mod_license,
+            mod_authors                 : mod_authors,
+            mod_version                 : mod_version,
+            aether_version              : aether_version,
+            deep_aether_version         : deep_aether_version,
+            lso_version                 : lso_version,
+            luckys_armory_version       : luckys_armory_version,
+            luckys_wardrobe_version     : luckys_wardrobe_version,
+            twilight_forest_version     : twilight_forest_version,
+            everything_copper_version   : everything_copper_version
     ]
     inputs.properties replaceProperties
     expand replaceProperties
