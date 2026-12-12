@@ -97,50 +97,63 @@ jobs:
           tag: ${{needs.build.outputs.mod_version}}
           artifacts: "${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{needs.build.outputs.mod_version}}.zip"
           body: ${{ steps.changelog_reader.outputs.changes }}
-      
+          token: ${{ secrets.LSO_COMPAT_GITHUB_TOKEN }}
+
       - name: Upload to CurseForge
-        uses: AlmanaX-21/curseforge-upload@main
-        with:
-          file: "${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{needs.build.outputs.mod_version}}.zip"
-          game-version-names: "1.21.1,NeoForge"
-          project-id: 1860491
-          release-type: release
-          token: ${{ secrets.LSO_COMPATIBILITIES_TOKEN }}
-          changelog: ${{ steps.changelog_reader.outputs.changes }}
-          dry-run: false
-          relations: |-
-            [
-              { 
-                "slug": "legendary-survival-overhaul",
-                "projectId": 840254,
-                "type": "requiredDependency"
-              },
-              { 
-                "slug": "aether",
-                "projectId": 255308,
-                "type": "optionalDependency"
-              },
-              { 
-                "slug": "deep-aether",
-                "projectId": 852465,
-                "type": "optionalDependency"
-              },
-              {
-                "slug": "the-twilight-forest"
-                "projectId": 227639,
-                "type": "optionalDependency"
-              },
-              { 
-                "slug": "luckys-wardrobe",
-                "projectId": 968067,
-                "type": "optionalDependency"
-              },
-              { 
-                "slug": "luckys-armory",
-                "projectId": 1007669,
-                "type": "optionalDependency"
-              }
-            ]
+        run: >
+          curl -H 'X-Api-Token: ${{ secrets.LSO_COMPATIBILITIES_TOKEN}}'
+          -X POST  https://minecraft.curseforge.com/api/projects/1860491/update-file 
+          -F 'file=@${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{needs.build.outputs.mod_version}}.zip'
+          -F 'metadata={
+            "changelog": "${{ steps.changelog_reader.outputs.changes }}",
+            "changelogType": "markdown",
+            "gameVersionNames": ["1.21.1", "Neoforge"],
+            "releaseType": "release",
+            "relations": {
+              "projects": [
+                { 
+                  "slug": "legendary-survival-overhaul",
+                  "projectId": 840254,
+                  "type": "requiredDependency"
+                },
+                { 
+                  "slug": "aether",
+                  "projectId": 255308,
+                  "type": "optionalDependency"
+                },
+                { 
+                  "slug": "deep-aether",
+                  "projectId": 852465,
+                  "type": "optionalDependency"
+                },
+                {
+                  "slug": "the-twilight-forest"
+                  "projectId": 227639,
+                  "type": "optionalDependency"
+                },
+                { 
+                  "slug": "luckys-wardrobe",
+                  "projectId": 968067,
+                  "type": "optionalDependency"
+                },
+                { 
+                  "slug": "luckys-armory",
+                  "projectId": 1007669,
+                  "type": "optionalDependency"
+                },
+                { 
+                  "slug": "everythingcopper",
+                  "projectId": 579545,
+                  "type": "optionalDependency"
+                },
+                { 
+                  "slug": "hexalia",
+                  "projectId": 962878,
+                  "type": "optionalDependency"
+                }
+              ]  
+            }
+          }'
 
       - name: 
         uses: cloudnode-pro/modrinth-publish@v2
@@ -155,23 +168,38 @@ jobs:
           dependencies: |-
             [
               {
+                "name": "legendary-survival-overhaul"
                 "project_id": "TQr3t8Sb",
                 "dependency_type": "Required"
               },
               {
+                "name": "aether"
                 "project_id": "YhmgMVyu",
                 "dependency_type": "optional"
               },
               {
+                "name": "deep-aether"
                 "project_id": "gcHIih5B",
                 "dependency_type": "optional"
               },
               {
+                "name": "luckysarmory"
                 "project_id": "5k8NxwWG",
                 "dependency_type": "optional"
               },
               {
+                "name": "luckyswardrobe"
                 "project_id": "zhIupQBu",
+                "dependency_type": "optional"
+              },
+              {
+                "name": "everythingcopper"
+                "project_id": "73MCa9Po",
+                "dependency_type": "optional"
+              },
+              {
+                "name": "Hexalia"
+                "project_id": "bkz5C0dQ",
                 "dependency_type": "optional"
               }
             ]
