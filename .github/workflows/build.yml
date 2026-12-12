@@ -99,61 +99,61 @@ jobs:
       #     body: ${{ steps.changelog_reader.outputs.changes }}
       #     token: ${{ secrets.LSO_COMPAT_GITHUB_TOKEN }}
 
-      - name: Upload to CurseForge
-        run: >
-          curl -H 'X-Api-Token: ${{ secrets.LSO_COMPATIBILITIES_TOKEN}}'
-          -X POST  https://minecraft.curseforge.com/api/projects/1860491/upload-file
-          -F 'file=@${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{needs.build.outputs.mod_version}}.zip'
-          -F 'metadata={
-            "changelog": "${{ steps.changelog_reader.outputs.changes }}",
-            "changelogType": "markdown",
-            "gameVersionNames": ["1.21.1", "Neoforge"],
-            "releaseType": "release",
-            "relations": {
-              "projects": [
-                { 
-                  "slug": "legendary-survival-overhaul",
-                  "projectId": 840254,
-                  "type": "requiredDependency"
-                },
-                { 
-                  "slug": "aether",
-                  "projectId": 255308,
-                  "type": "optionalDependency"
-                },
-                { 
-                  "slug": "deep-aether",
-                  "projectId": 852465,
-                  "type": "optionalDependency"
-                },
-                {
-                  "slug": "the-twilight-forest",
-                  "projectId": 227639,
-                  "type": "optionalDependency"
-                },
-                { 
-                  "slug": "luckys-wardrobe",
-                  "projectId": 968067,
-                  "type": "optionalDependency"
-                },
-                { 
-                  "slug": "luckys-armory",
-                  "projectId": 1007669,
-                  "type": "optionalDependency"
-                },
-                { 
-                  "slug": "everythingcopper",
-                  "projectId": 579545,
-                  "type": "optionalDependency"
-                },
-                { 
-                  "slug": "hexalia",
-                  "projectId": 962878,
-                  "type": "optionalDependency"
-                }
-              ]  
-            }
-          }'
+      # - name: Upload to CurseForge
+      #   run: >
+      #     curl -H 'X-Api-Token: ${{ secrets.LSO_COMPATIBILITIES_TOKEN}}'
+      #     -X POST  https://minecraft.curseforge.com/api/projects/1860491/upload-file
+      #     -F 'file=@${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{needs.build.outputs.mod_version}}.zip'
+      #     -F 'metadata={
+      #       "changelog": "${{ steps.changelog_reader.outputs.changes }}",
+      #       "changelogType": "markdown",
+      #       "gameVersionNames": ["1.21.1", "Neoforge"],
+      #       "releaseType": "release",
+      #       "relations": {
+      #         "projects": [
+      #           { 
+      #             "slug": "legendary-survival-overhaul",
+      #             "projectId": 840254,
+      #             "type": "requiredDependency"
+      #           },
+      #           { 
+      #             "slug": "aether",
+      #             "projectId": 255308,
+      #             "type": "optionalDependency"
+      #           },
+      #           { 
+      #             "slug": "deep-aether",
+      #             "projectId": 852465,
+      #             "type": "optionalDependency"
+      #           },
+      #           {
+      #             "slug": "the-twilight-forest",
+      #             "projectId": 227639,
+      #             "type": "optionalDependency"
+      #           },
+      #           { 
+      #             "slug": "luckys-wardrobe",
+      #             "projectId": 968067,
+      #             "type": "optionalDependency"
+      #           },
+      #           { 
+      #             "slug": "luckys-armory",
+      #             "projectId": 1007669,
+      #             "type": "optionalDependency"
+      #           },
+      #           { 
+      #             "slug": "everythingcopper",
+      #             "projectId": 579545,
+      #             "type": "optionalDependency"
+      #           },
+      #           { 
+      #             "slug": "hexalia",
+      #             "projectId": 962878,
+      #             "type": "optionalDependency"
+      #           }
+      #         ]  
+      #       }
+      #     }'
 
       - name: 
         uses: cloudnode-pro/modrinth-publish@v2
@@ -161,7 +161,7 @@ jobs:
           token: ${{ secrets.LSO_COMPATIBILITIES_TOKEN_MODRINTH }}
           project: 37JH2r5h
           version: ${{needs.build.outputs.mod_version}}
-          loaders: '["neoforge", "forge"]'
+          loaders: '["datapack"]'
           game-versions: 1.21.1
           files: "${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{needs.build.outputs.mod_version}}.zip"
           changelog: ${{ steps.changelog_reader.outputs.changes }}
