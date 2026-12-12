@@ -90,14 +90,14 @@ jobs:
           name: lso_compatibilities_${{needs.build.outputs.mod_version}}
           skip-decompress: true
 
-      - name: Create GitHub release
-        uses: ncipollo/release-action@v1
-        with:
-          name: lso_compatibilities_${{needs.build.outputs.mod_version}}.zip
-          tag: ${{needs.build.outputs.mod_version}}
-          artifacts: "${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{needs.build.outputs.mod_version}}.zip"
-          body: ${{ steps.changelog_reader.outputs.changes }}
-          token: ${{ secrets.LSO_COMPAT_GITHUB_TOKEN }}
+      # - name: Create GitHub release
+      #   uses: ncipollo/release-action@v1
+      #   with:
+      #     name: lso_compatibilities_${{needs.build.outputs.mod_version}}.zip
+      #     tag: ${{needs.build.outputs.mod_version}}
+      #     artifacts: "${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{needs.build.outputs.mod_version}}.zip"
+      #     body: ${{ steps.changelog_reader.outputs.changes }}
+      #     token: ${{ secrets.LSO_COMPAT_GITHUB_TOKEN }}
 
       - name: Upload to CurseForge
         run: >
@@ -127,7 +127,7 @@ jobs:
                   "type": "optionalDependency"
                 },
                 {
-                  "slug": "the-twilight-forest"
+                  "slug": "the-twilight-forest",
                   "projectId": 227639,
                   "type": "optionalDependency"
                 },
@@ -152,8 +152,7 @@ jobs:
                   "type": "optionalDependency"
                 }
               ]  
-            }
-          }'
+            }'
 
       - name: 
         uses: cloudnode-pro/modrinth-publish@v2
@@ -168,37 +167,37 @@ jobs:
           dependencies: |-
             [
               {
-                "name": "legendary-survival-overhaul"
+                "name": "legendary-survival-overhaul",
                 "project_id": "TQr3t8Sb",
                 "dependency_type": "Required"
               },
               {
-                "name": "aether"
+                "name": "aether",
                 "project_id": "YhmgMVyu",
                 "dependency_type": "optional"
               },
               {
-                "name": "deep-aether"
+                "name": "deep-aether",
                 "project_id": "gcHIih5B",
                 "dependency_type": "optional"
               },
               {
-                "name": "luckysarmory"
+                "name": "luckysarmory",
                 "project_id": "5k8NxwWG",
                 "dependency_type": "optional"
               },
               {
-                "name": "luckyswardrobe"
+                "name": "luckyswardrobe",
                 "project_id": "zhIupQBu",
                 "dependency_type": "optional"
               },
               {
-                "name": "everythingcopper"
+                "name": "everythingcopper",
                 "project_id": "73MCa9Po",
                 "dependency_type": "optional"
               },
               {
-                "name": "Hexalia"
+                "name": "Hexalia",
                 "project_id": "bkz5C0dQ",
                 "dependency_type": "optional"
               }
