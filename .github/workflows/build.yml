@@ -102,7 +102,7 @@ jobs:
       - name: Upload to CurseForge
         run: >
           curl -H 'X-Api-Token: ${{ secrets.LSO_COMPATIBILITIES_TOKEN}}'
-          -X POST  https://minecraft.curseforge.com/api/projects/1860491/update-file 
+          -X POST  https://minecraft.curseforge.com/api/projects/1860491/upload-file
           -F 'file=@${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{needs.build.outputs.mod_version}}.zip'
           -F 'metadata={
             "changelog": "${{ steps.changelog_reader.outputs.changes }}",
@@ -161,7 +161,7 @@ jobs:
           token: ${{ secrets.LSO_COMPATIBILITIES_TOKEN_MODRINTH }}
           project: 37JH2r5h
           version: ${{needs.build.outputs.mod_version}}
-          loaders: neoforge,forge
+          loaders: '["neoforge", "forge"]'
           game-versions: 1.21.1
           files: "${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{needs.build.outputs.mod_version}}.zip"
           changelog: ${{ steps.changelog_reader.outputs.changes }}
