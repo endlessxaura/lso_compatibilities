@@ -65,7 +65,7 @@ jobs:
           if-no-files-found: error
 
   deploy:
-    if: startsWith(github.ref, 'refs/head/release')
+    if: ${{ startsWith(github.ref, 'refs/heads/release') }}
     needs: [build]
     runs-on: ubuntu-latest
     steps:
