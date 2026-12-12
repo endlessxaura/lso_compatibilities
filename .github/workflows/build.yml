@@ -152,7 +152,8 @@ jobs:
                   "type": "optionalDependency"
                 }
               ]  
-            }'
+            }
+          }'
 
       - name: 
         uses: cloudnode-pro/modrinth-publish@v2
@@ -169,7 +170,7 @@ jobs:
               {
                 "name": "legendary-survival-overhaul",
                 "project_id": "TQr3t8Sb",
-                "dependency_type": "Required"
+                "dependency_type": "required"
               },
               {
                 "name": "aether",
