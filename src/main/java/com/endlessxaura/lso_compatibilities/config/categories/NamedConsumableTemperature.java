@@ -14,7 +14,7 @@ public class NamedConsumableTemperature extends ConsumableTemperature implements
     }
 
 
-    public NamedConsumableTemperature(String itemName, TemporaryModifierGroupEnum type, int level, float duration) {
+    public NamedConsumableTemperature(String itemName, TemporaryModifierGroupEnum type, int level, int duration) {
         super(type, level, duration);
         this.itemName = itemName;
     }

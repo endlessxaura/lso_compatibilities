@@ -19,10 +19,12 @@ import com.endlessxaura.lso_compatibilities.data.providers.temperature.Everythin
 import com.endlessxaura.lso_compatibilities.data.providers.temperature.HexaliaTemperatureProvider;
 import com.endlessxaura.lso_compatibilities.data.providers.temperature.LuckysArmorTemperatureProvider;
 import com.endlessxaura.lso_compatibilities.data.providers.temperature.LuckysWardrobeTemperatureProvider;
+import com.endlessxaura.lso_compatibilities.data.providers.temperature.MinecoloniesTemperatureProvider;
 import com.endlessxaura.lso_compatibilities.data.providers.temperature.TwilightForestTemperatureProvider;
 import com.endlessxaura.lso_compatibilities.data.providers.thirst.AetherThirstProvider;
 import com.endlessxaura.lso_compatibilities.data.providers.thirst.DeepAetherThirstProvider;
 import com.endlessxaura.lso_compatibilities.data.providers.thirst.HexaliaThirstProvider;
+import com.endlessxaura.lso_compatibilities.data.providers.thirst.MinecoloniesThirstProvider;
 import com.endlessxaura.lso_compatibilities.data.providers.thirst.TwilightForestThirstProvider;
 
 @EventBusSubscriber(modid = LSOCompat.MOD_ID)
@@ -48,7 +50,9 @@ public final class DataGenerators
                 new TwilightForestThirstProvider(packOutput, lookupProvider, existingFileHelper),
                 new EverythingCopperProvider(packOutput, lookupProvider, existingFileHelper),
                 new HexaliaTemperatureProvider(packOutput, lookupProvider, existingFileHelper),
-                new HexaliaThirstProvider(packOutput, lookupProvider, existingFileHelper)
+                new HexaliaThirstProvider(packOutput, lookupProvider, existingFileHelper),
+                new MinecoloniesTemperatureProvider(packOutput, lookupProvider, existingFileHelper),
+                new MinecoloniesThirstProvider(packOutput, lookupProvider, existingFileHelper)
             };
             for (DataProvider provider : providers) {
                 if (provider != null) {

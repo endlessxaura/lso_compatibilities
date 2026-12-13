@@ -6,6 +6,7 @@ This datapack adds a number of compatibilities between [Legendary Survival Overh
 - [Hexalia](https://www.curseforge.com/minecraft/mc-mods/hexalia)
 - [Lucky's Armory](https://www.curseforge.com/minecraft/mc-mods/luckys-armory)
 - [Lucky's Wardrobe](https://www.curseforge.com/minecraft/mc-mods/luckys-wardrobe)
+- [Minecolonies](https://www.curseforge.com/minecraft/mc-mods/minecolonies)
 - [Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
 
 # Project Structure
@@ -33,8 +34,9 @@ This mod would not be possible without these wonderful creators:
 
 And of course, all of the mods this has compatibility with deserve your support:
 - [The Aether Team](https://www.curseforge.com/members/theaetherteam/projects), for such a beautiful mod
-- [TeamTwilight](https://github.com/TeamTwilight), for the most popular dimension mod in Minecraft
+- [Team Twilight](https://github.com/TeamTwilight), for the most popular dimension mod in Minecraft
 - [Team Razor](https://www.curseforge.com/members/teamrazor/projects), creators of the Deep Aether
-- [LuckyOwl](https://www.curseforge.com/members/luckyowl/projects), who makes some lovely Vanilla+ mods
-- [LobsertJohn](https://www.curseforge.com/members/lobsterjonn/projects) with a slew of small QOL mods
-- [AstralyaStudios](https://www.curseforge.com/members/astralyastudios/projects), authors of Hexalia and other lovely nature mods
+- [Lucky Owl](https://www.curseforge.com/members/luckyowl/projects), who makes some lovely Vanilla+ mods
+- [Lobsert John](https://www.curseforge.com/members/lobsterjonn/projects) with a slew of small QOL mods
+- [Astralya Studios](https://www.curseforge.com/members/astralyastudios/projects), authors of Hexalia and other lovely nature mods
+- [LDT TEAM](https://github.com/ldtteam) for Minecolonies, my favorite mod

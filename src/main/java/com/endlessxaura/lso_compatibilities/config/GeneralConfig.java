@@ -22,12 +22,13 @@ public class GeneralConfig {
 
     // Use this for all soups
     public static ConsumableThirst soupThirst = new ConsumableThirst(4, 2);
-    public static ConsumableTemperature hotSoupTemperature = new ConsumableTemperature(TemporaryModifierGroupEnum.DRINK, 2, 3600);
+    public static ConsumableTemperature hotSoupTemperature = new ConsumableTemperature(TemporaryModifierGroupEnum.FOOD, 1, 1200);
 
     // Use this to emulate water
     public static ConsumableThirst water = new ConsumableThirst(3, 0);
     public static ConsumableThirst dirtyWater = new ConsumableThirst(3, 0)
         .withEffect(new ConsumableThirst.OnConsume(MobEffectRegistry.THIRST.get(), 300, .75f));
+    public static ConsumableTemperature tea = new ConsumableTemperature(TemporaryModifierGroupEnum.DRINK, 1, 1200);
 
     // Use these to emulate minecraft biomes
     public static class Biome {

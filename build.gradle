@@ -55,6 +55,12 @@ repositories {
         name 'Configuration (alternative/backup)'
         url 'https://api.repsy.io/mvn/toma/public/'
     }
+
+    // Minecolonies + Dependencies
+    maven {
+        name 'LDTTeam - Modding'
+        url 'https://ldtteam.jfrog.io/ldtteam/modding/'
+    }
 }
 
 base {
@@ -148,6 +154,11 @@ dependencies {
     localRuntime "curse.maven:architectury-api-419699:9608861"
     localRuntime "curse.maven:geckolib-388172:9939003"
     localRuntime "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"
+    localRuntime "curse.maven:domum-ornamentum-527361:7789217"
+    localRuntime "com.ldtteam:datagenerators:${domumDataGeneratorVersion}"
+    localRuntime "com.ldtteam:blockui:${blockUIVersion}"
+    localRuntime "com.ldtteam:multipiston:${multipistonVersion}"
+    localRuntime "com.ldtteam:structurize:${structurizeVersion}"
     
     localRuntime "com.aetherteam.aether:aether:${minecraft_version}-${aether_version}-neoforge"
     localRuntime "io.wispforest:accessories-neoforge:${accessories_version}+${minecraft_version}" 
@@ -158,6 +169,7 @@ dependencies {
     localRuntime "curse.maven:the-twilight-forest-227639:7797302"
     localRuntime "curse.maven:everythingcopper-579545:6958511"
     localRuntime "curse.maven:hexalia-962878:9819891"
+    localRuntime "com.ldtteam:minecolonies:${minecoloniesVersion}"
 
     implementation "net.neoforged:neoforge:${neo_version_range}"
     implementation "curse.maven:legendary-survival-overhaul-840254:8597620"
