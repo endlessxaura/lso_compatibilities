@@ -17,6 +17,7 @@ import com.endlessxaura.lso_compatibilities.data.providers.temperature.AetherTem
 import com.endlessxaura.lso_compatibilities.data.providers.temperature.DeepAetherTemperatureProvider;
 import com.endlessxaura.lso_compatibilities.data.providers.temperature.EverythingCopperProvider;
 import com.endlessxaura.lso_compatibilities.data.providers.temperature.HexaliaTemperatureProvider;
+import com.endlessxaura.lso_compatibilities.data.providers.temperature.ImmersiveArmorsTemperatureProvider;
 import com.endlessxaura.lso_compatibilities.data.providers.temperature.LuckysArmorTemperatureProvider;
 import com.endlessxaura.lso_compatibilities.data.providers.temperature.LuckysWardrobeTemperatureProvider;
 import com.endlessxaura.lso_compatibilities.data.providers.temperature.MinecoloniesTemperatureProvider;
@@ -52,7 +53,8 @@ public final class DataGenerators
                 new HexaliaTemperatureProvider(packOutput, lookupProvider, existingFileHelper),
                 new HexaliaThirstProvider(packOutput, lookupProvider, existingFileHelper),
                 new MinecoloniesTemperatureProvider(packOutput, lookupProvider, existingFileHelper),
-                new MinecoloniesThirstProvider(packOutput, lookupProvider, existingFileHelper)
+                new MinecoloniesThirstProvider(packOutput, lookupProvider, existingFileHelper),
+                new ImmersiveArmorsTemperatureProvider(packOutput, lookupProvider, existingFileHelper)
             };
             for (DataProvider provider : providers) {
                 if (provider != null) {
