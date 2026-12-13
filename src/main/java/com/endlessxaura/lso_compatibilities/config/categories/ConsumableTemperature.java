@@ -9,14 +9,14 @@ import sfiomn.legendarysurvivaloverhaul.api.temperature.TemporaryModifierGroupEn
 public class ConsumableTemperature implements ITemperatureCategory {
     public TemporaryModifierGroupEnum type;
     public int level;
-    public float duration = 3600;
+    public int duration = 3600;
 
     public ConsumableTemperature(TemporaryModifierGroupEnum type, int level) {
         this.type = type;
         this.level = level;
     }
 
-    public ConsumableTemperature(TemporaryModifierGroupEnum type, int level, float duration) {
+    public ConsumableTemperature(TemporaryModifierGroupEnum type, int level, int duration) {
         this.type = type;
         this.level = level;
         this.duration = duration;
@@ -25,7 +25,7 @@ public class ConsumableTemperature implements ITemperatureCategory {
     @Override
     public void apply(TemperatureDataProvider provider, String... appliesTo) {
         for (String itemName : appliesTo) {
-            ITemperatureConsumableData data = provider.temperatureConsumable(type).temperatureLevel(level).duration(3600);
+            ITemperatureConsumableData data = provider.temperatureConsumable(type).temperatureLevel(level).duration(duration);
             provider.consumable(itemName).addTemperature(data);
         }
     }
