@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 - Minecolonies mod support
+- Immersive Armors mod support
 
 ### Changed
 - The hot soup was misconfigured. LSO's soups tend to be Hot Food I for one minute, so I aligned this datapack with those values.

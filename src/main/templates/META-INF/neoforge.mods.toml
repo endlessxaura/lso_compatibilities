@@ -139,3 +139,17 @@ This mod adds Legendary Survival Overhaul thirst and temperature data to items a
    versionRange="[${hexalia_version},)"
    ordering="BEFORE"
    side="BOTH"
+
+[[dependencies.${mod_id}]]
+   modId="minecolonies"
+   type="optional"
+   versionRange="[${minecolonies_version},)"
+   ordering="BEFORE"
+   side="BOTH"
+
+[[dependencies.${mod_id}]]
+   modId="immersive_armors"
+   type="optional"
+   versionRange="[${immersive_armors_version},)"
+   ordering="BEFORE"
+   side="BOTH"

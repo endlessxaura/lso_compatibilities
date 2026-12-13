@@ -9,4 +9,5 @@ public final class ModIds {
     public static final String EverythingCopper = "everythingcopper";
     public static final String Hexalia = "hexalia";
     public static final String Minecolonies = "minecolonies";
+    public static final String ImmersiveArmors = "immersive_armors";
 }

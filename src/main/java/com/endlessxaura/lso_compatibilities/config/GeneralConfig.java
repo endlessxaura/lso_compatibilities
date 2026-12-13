@@ -61,6 +61,11 @@ public class GeneralConfig {
 
     // Use these to emulate LSO's base armor values
     public static class Armor {
+        public static ArmorSetResistance leather = new ArmorSetResistance()
+            .withPiece(StandardNames.Helmet, 1f, 0)
+            .withPiece(StandardNames.Chestplate, 1.5f, 0)
+            .withPiece(StandardNames.Leggings, 1f, 0)
+            .withPiece(StandardNames.Boots, .5f, 0);
         public static ArmorSetResistance iron = new ArmorSetResistance()
             .withPiece(StandardNames.Helmet, 0, .5f)
             .withPiece(StandardNames.Chestplate, 0, 1f)
