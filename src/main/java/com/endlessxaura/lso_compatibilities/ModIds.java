@@ -8,4 +8,5 @@ public final class ModIds {
     public static final String TwilightForest = "twilightforest";
     public static final String EverythingCopper = "everythingcopper";
     public static final String Hexalia = "hexalia";
+    public static final String Minecolonies = "minecolonies";
 }
