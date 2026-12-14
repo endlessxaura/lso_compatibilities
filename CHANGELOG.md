@@ -12,7 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Immersive Armors mod support
 
 ### Changed
-- The hot soup was misconfigured. LSO's soups tend to be Hot Food I for one minute, so I aligned this datapack with those values.
+- The hot soup was misconfigured. LSO soups tend to be Hot Food I for one minute, so I aligned this datapack with those values.
 
 ## [2.0.0] - 2026-12-12
 

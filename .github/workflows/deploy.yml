@@ -2,15 +2,28 @@ name: Deploy
 
 on:
   workflow_dispatch:
+    inputs:
+      gitHub:
+        type: boolean
+        default: true
+      curseForge:
+        type: boolean
+        default: true
+      modrinth:
+        type: boolean
+        default: true
 
 jobs:
   build:
     uses: './.github/workflows/build.yml'
     secrets: inherit
-
-  deploy:
+  
+  read:
     needs: [build]
     runs-on: ubuntu-latest
+    outputs:
+      mod_version: ${{ steps.read_property.outputs.mod_version }}
+      changelog: ${{ steps.changelog_reader.outputs.changes }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -33,29 +46,48 @@ jobs:
           version: ${{ steps.read_property.outputs.mod_version }}
           path: ./CHANGELOG.md
 
+  deploy-github:
+    if: ${{ github.event.inputs.gitHub }}
+    needs: [build, read]
+    runs-on: ubuntu-latest
+    steps:
+
       - name: Pull Datapack
         id: fetch
         uses: actions/download-artifact@v8
         with:
-          name: lso_compatibilities_${{ steps.read_property.outputs.mod_version }}
+          name: lso_compatibilities_${{ needs.read.outputs.mod_version }}
           skip-decompress: true
 
-      # - name: Create GitHub release
-      #   uses: ncipollo/release-action@v1
-      #   with:
-      #     name: lso_compatibilities_${{ steps.read_property.outputs.mod_version }}.zip
-      #     tag: ${{ steps.read_property.outputs.mod_version }}
-      #     artifacts: "${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{ steps.read_property.outputs.mod_version }}.zip"
-      #     body: ${{ steps.changelog_reader.outputs.changes }}
-      #     token: ${{ secrets.LSO_COMPAT_GITHUB_TOKEN }}
+      - name: Create GitHub release
+        uses: ncipollo/release-action@v1
+        with:
+          name: lso_compatibilities_${{ needs.read.outputs.mod_version }}.zip
+          tag: ${{ needs.read.outputs.mod_version }}
+          artifacts: "${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{ needs.read.outputs.mod_version }}.zip"
+          body: ${{ needs.read.outputs.changelog }}
+          token: ${{ secrets.LSO_COMPAT_GITHUB_TOKEN }}
+
+  deploy-curse:
+    if: ${{ github.event.inputs.curseForge }}
+    needs: [build, read]
+    runs-on: ubuntu-latest
+    steps:
+
+      - name: Pull Datapack
+        id: fetch
+        uses: actions/download-artifact@v8
+        with:
+          name: lso_compatibilities_${{ needs.read.outputs.mod_version }}
+          skip-decompress: true
 
       - name: Upload to CurseForge
         run: >
           curl -H 'X-Api-Token: ${{ secrets.LSO_COMPATIBILITIES_TOKEN}}'
           -X POST  https://minecraft.curseforge.com/api/projects/1860491/upload-file
-          -F 'file=@${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{ steps.read_property.outputs.mod_version }}.zip'
+          -F 'file=@${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{ needs.read.outputs.mod_version }}.zip'
           -F 'metadata={
-            "changelog": "${{ steps.changelog_reader.outputs.changes }}",
+            "changelog": "${{ needs.read.outputs.changelog }}",
             "changelogType": "markdown",
             "gameVersionNames": ["1.21.1", "Neoforge"],
             "releaseType": "release",
@@ -115,16 +147,29 @@ jobs:
             }
           }'
 
+  deploy-modrinth:
+    if: ${{ github.event.inputs.modrinth }}
+    needs: [build, read]
+    runs-on: ubuntu-latest
+    steps:
+
+      - name: Pull Datapack
+        id: fetch
+        uses: actions/download-artifact@v8
+        with:
+          name: lso_compatibilities_${{ needs.read.outputs.mod_version }}
+          skip-decompress: true
+
       - name: 
         uses: cloudnode-pro/modrinth-publish@v2
         with:
           token: ${{ secrets.LSO_COMPATIBILITIES_TOKEN_MODRINTH }}
           project: 37JH2r5h
-          version: ${{ steps.read_property.outputs.mod_version }}
+          version: ${{ needs.read.outputs.mod_version }}
           loaders: '["datapack"]'
           game-versions: 1.21.1
-          files: "${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{ steps.read_property.outputs.mod_version }}.zip"
-          changelog: ${{ steps.changelog_reader.outputs.changes }}
+          files: "${{ steps.fetch.outputs.download-path }}/lso_compatibilities_${{ needs.read.outputs.mod_version }}.zip"
+          changelog: ${{ needs.read.outputs.changelog }}
           dependencies: |-
             [
               {
