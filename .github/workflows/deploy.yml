@@ -100,6 +100,16 @@ jobs:
                   "slug": "hexalia",
                   "projectId": 962878,
                   "type": "optionalDependency"
+                },
+                { 
+                  "slug": "minecolonies",
+                  "projectId": 245506,
+                  "type": "optionalDependency"
+                },
+                { 
+                  "slug": "immersive_armors",
+                  "projectId": 245506,
+                  "type": "optionalDependency"
                 }
               ]  
             }
@@ -150,6 +160,16 @@ jobs:
               {
                 "name": "Hexalia",
                 "project_id": "bkz5C0dQ",
+                "dependency_type": "optional"
+              },
+              {
+                "name": "Minecolonies",
+                "project_id": "sSr0QEGx",
+                "dependency_type": "optional"
+              },
+              {
+                "name": "Immersive Armors",
+                "project_id": "eE2Db4YU",
                 "dependency_type": "optional"
               }
             ]
