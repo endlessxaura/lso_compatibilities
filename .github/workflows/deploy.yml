@@ -139,8 +139,8 @@ jobs:
                   "type": "optionalDependency"
                 },
                 { 
-                  "slug": "immersive_armors",
-                  "projectId": 245506,
+                  "slug": "immersive-armors",
+                  "projectId": 580681,
                   "type": "optionalDependency"
                 }
               ]  
