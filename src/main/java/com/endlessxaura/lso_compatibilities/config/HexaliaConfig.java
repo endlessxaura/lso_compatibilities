@@ -19,7 +19,7 @@ public class HexaliaConfig {
         .withPiece("footwraps", .75f, 0f);
     public static NamedArmorSetResistance bloomwrapArmor = new NamedArmorSetResistance("bloomwrap")
         .withPiece("hat", 1, 1f)
-        .withPiece("robe", 1.5f, 1.5f)
+        .withPiece("robes", 1.5f, 1.5f)
         .withPiece("leggings", 1, 1f)
         .withPiece("boots", .5f, .5f);
     public static NamedArmorSetResistance moonweaveArmor = new NamedArmorSetResistance("moonweave")
